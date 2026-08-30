@@ -1,28 +1,33 @@
 import "./page.scss";
+
 import PageBackgroundSetter from "@/app/globals/components/background/PageBackgroundSetter";
-import { getTranslations } from "next-intl/server";
-import PreFooter from "@/app/globals/components/footer/PreFooter";
 
-type PageProps = {
-  params: Promise<{
-    locale: string;
-  }>;
-};
+import HeroAbout from "./components/HeroAbout";
+import IntroAbout from "./components/IntroAbout";
+import MotivationAbout from "./components/MotivationAbout";
+import AboutMarkerExperience from "./components/AboutMarkerExperience";
+import ColdNumbers from "./components/ColdNumbers";
+import { aboutData } from "@/app/globals/data/about.data";
 
-export default async function AboutPageSection({ params }: PageProps) {
-
-  const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "About" });
-
+export default async function AboutPageSection() {
   return (
     <main id="About">
-        <PageBackgroundSetter color="#f0f0f0" navMode="light" />
-        <section className="section__hero">
-            <div>
-              Hola
-            </div>
-        </section>
-        <PreFooter />
+      <PageBackgroundSetter
+        color="var(--color-primary-dark)"
+        navMode="dark"
+      />
+
+      <AboutMarkerExperience
+        desktopFramesBase="/about/marker/desktop/frame_"
+        mobileFramesBase="/about/marker/desktop/frame_"
+        frameCount={156}
+      >
+        <HeroAbout />
+        <IntroAbout />
+        <ColdNumbers items={aboutData.coldNumbers} />
+        <MotivationAbout />
+      </AboutMarkerExperience>
+      <section className="section__team"></section>
     </main>
   );
 }

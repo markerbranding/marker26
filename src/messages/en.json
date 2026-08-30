@@ -20,9 +20,27 @@
     "introP": "Nos especializamos en crear marcas a través del diseño de estrategias de posicionamiento para las empresas.",
     "recentProjectsPrefix": "Portfolio",
     "recentProjectsTitle": "Featured projects",
-    "recentProjectsCta": "Ver todos los proyectos"
+    "recentProjectsCta": "All projects",
+    "openProject": "Open project"
   },
-  
+  "ServiceWeb":{
+    "heroTitle": "Branding, publicidad y desarrollo web",
+    "heroSubtitle": "Creamos estrategias de marca para crecer tu negocio."
+  },
+  "About": {
+    "heroTitle": "Agencia especializada en branding y comunicación",
+    "heroSubtitle": "En Marker encontrarás a un equipo multidisciplinario.",
+    "heroDescription": "En Marker encontrarás a un equipo multidisciplinario apasionado por lo que hace y motivado por lo que puede lograr para tu marca.",
+    "heroPrimaryCta": "Más de nosotros",
+    "whatWeDoTitle": "Quiénes somos & qué hacemos",
+    "whatWeDoDescription": "Somos una agencia creativa que inicia en 2019 con la visión de ayudar a otras empresas a lograr un posicionamiento en el mercado, a través de una comunicación efectiva y relevante para su audiencia. Lo hacemos mediante estrategias que logren identificar y conocer al consumidor meta, los valores que persigue y desea obtener a cambio, y con ello podamos ayudar a las empresas a moldear su personalidad y oferta, logrando un mayor grado de atracción durante la etapa de compra.",
+    "motivationTitle": "Qué nos motiva",
+    "motivationDescription": [
+      "Los retos… y el branding lo es. Nos motiva encarar cada proyecto de forma independiente e integral porque ninguna marca es igual, desde su visión, valores, productos, servicios, hasta su operación y forma de hacer las cosas, todo forma parte de la ecuación para alcanzar un resultado exitoso.",
+      "Nos apasiona crear estrategias junto contigo, que te permitirán llamar la atención de aquellos en busca de lo que ofreces. Nuestro objetivo es ayudarte a que tus clientes obtengan la mejor versión de ti."
+    ]
+  },
+
   "HorizontalScroll": {
     "title": {
       "h2": "We build brands with clarity",
@@ -65,17 +83,59 @@
     "clientsTitle": "Nuestros clientes",
     "clientsSubtitle": "Marcas con las que hemos trabajado",
     "items":{
-      "linmex":{
-        "company": "Grupo Linmex, desarrollador inmobiliario"
-      },
-      "emeka":{
-        "company": "Emeká, desarrollador inmobiliario en el sureste mexicano"
+      "nonacsa":{
+        "company": "Nonacsa, una empresa especializada en sistemas de acero para la industria"
       },
       "altozano":{
-        "company": "Setgo, distribuidor de maltas para cerveza artesanal"
+        "company": "Altozano, una marca de desarrollos inmobiliarios en varias ubicaciones en México"
       },
       "nestea":{
-        "company": "Haustiere, especializados en el cuidado de mascotas"
+        "company": "Nestea, una marca de concentrados de té de limón"
+      },
+      "chapur":{
+        "company": "Gran Chapur, un corporativo yucateco de retail con más de 75 años"
+      },
+      "deliciosa":{
+        "company": "Concentrados Deliciosa, una marca de concentrados de horchata, horchata de coco, jamaica y tamarindo con más de 50 años en México"
+      },
+      "rivero":{
+        "company": "Avena Rivero, una marca de avena en hojuela y avena en polvo para licuados."
+      },
+      "proalmex":{
+        "company": "Proalmex, un corporativo de la industria alimenticia en México desde 1972 "
+      },
+      "iotam":{
+        "company": "Iotam, una empresa líder especializada en la fabricación y diseño de soluciones de hardware IoT de última generación"
+      },
+      "suhissa":{
+        "company": "Suhissa, una empresa que brinda tecnologías para una medición precisa de los procesos de agua de uso industrial, comercial y municipal"
+      },
+      "emeka":{
+        "company": "Emeká, un desarrollador inmobiliario en el sureste mexicano"
+      },
+      "linmex":{
+        "company": "Linmex, un desarrollador inmobiliario enfocaso en inversión inmobiliaria"
+      },
+      "grandmarina":{
+        "company": "Grand Marina Kinuh, un complejo turístico en Telchac Puerto conformado por una marina, villas y un restaurante"
+      },
+      "sany":{
+        "company": "Sany, una marca de ingeniería y venta de maquinaria vial y pesada en México, de origen Chino"
+      },
+      "fotoideas":{
+        "company": "Fotoideas, una empresa dedicada a la impresión de productos personalizados en México"
+      },
+      "mg":{
+        "company": "MG Promotora de Vivienda es una empresa de desarrollo inmobiliario en Yucatán, con más de 2000 viviendas entregadas y 18 años de experiencia."
+      },
+      "valiplas":{
+        "company": "Valiplas, una marca comercial mexicana de artículos de plástico para el hogar, limpieza y cocina."
+      },
+      "futfastcoins":{
+        "company": "Valiplas, una marca comercial mexicana de artículos de plástico para el hogar, limpieza y cocina."
+      },
+      "luxperpetua":{
+        "company": "Lux Perpetua, un centro de arte contemporáneo en Mérida, Yucatán, dedicado a exposiciones, artistas nacionales e internacionales y proyectos culturales"
       }
     }
   },
@@ -110,6 +170,7 @@
     "section": "Proyectos",
     "titleDescription": "Antecedentes",
     "titleWeDo": "Qué hicimos",
+    "titleYear": "Year",
     "titleChallenge": "El reto",
     "titleSolution": "La solución",
     "suhissa": {
@@ -252,22 +313,46 @@
     "sortOldest": "Oldest",
     "sortAZ": "A-Z",
     "empty": "No projects match these filters.",
-    "loadMore": "Load more projects"
+    "loadMore": "Load more projects",
+    "openProject": "Open project"
   },
   "PreFooter": {
     "title": "Contact us."
   },
   "Footer": {
-    "tagline": "Estudio de branding, marketing y web con base en Mérida, México.",
-    "navigationTitle": "Navegación",
-    "linkHome": "Inicio",
-    "linkProjects": "Proyectos",
-    "linkAbout": "Nosotros",
-    "linkContact": "Contacto",
-    "contactTitle": "Contacto",
-    "rights": "Todos los derechos reservados.",
-    "privacy": "Aviso de privacidad",
-    "terms": "Términos y condiciones"
+    "tagline": "Branding, marketing and web studio based in Mérida, Mexico.",
+    "contactTitle": "Contact",
+    "time": "Monday to Friday, 9:00 AM to 6:00 PM",
+    "address": "Periférico Norte. Calle 11 #306 x 12-A Santa Gertrudis Copó, C.P. 97305 Mérida, Yucatán. México.",
+    "newsletterTitle": "Newsletter",
+    "navigationTitle": "Menu",
+    "linkHome": "Home",
+    "linkProjects": "Projects",
+    "linkServices": "Services",
+    "linkAbout": "About",
+    "linkBlog": "Blog",
+    "linkContact": "Contact",
+    "servicesTitle": "Servicios",
+    "linkBranding": "Branding",
+    "linkIdentity": "Identidad de marca",
+    "linkWeb": "Desarrollo web",
+    "linkMarketing": "Marketing digital",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy notice",
+    "terms": "Terms and conditions"
+  },
+  "Newsletter": {
+    "emailLabel": "Email address",
+    "emailPlaceholder": "Your email address",
+    "submit": "Subscribe",
+    "loading": "Sending...",
+    "success": "Thank you! You're now subscribed to our newsletter.",
+    "errorRequired": "Enter your email address.",
+    "errorInvalid": "Enter a valid email address.",
+    "errorGeneric": "We couldn't complete your subscription. Please try again.",
+    "consent": "I agree to receive content and communications from Marker Branding.",
+    "errorConsent": "You must agree to receive communications to subscribe.",
+    "legal": "You can unsubscribe at any time. See our Privacy Policy to learn how we handle your data."
   },
   "ContactThankYou": {
     "title": "Thank you for reaching out!",

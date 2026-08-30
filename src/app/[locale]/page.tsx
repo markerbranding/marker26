@@ -63,7 +63,7 @@ export default async function HomePage({
   return (
     <main id="Home">
       
-      <PageBackgroundSetter color="#f0f0f0" navMode="light" />
+      <PageBackgroundSetter color="var(--color-initial)" navMode="light" />
 
       <HeroHomeV2 />
       <IntroHome />
@@ -97,7 +97,6 @@ export default async function HomePage({
       <ClientsHome />
       <TestimonialsSlider />
 
-      <PreFooter />
     </main>
   );
 }

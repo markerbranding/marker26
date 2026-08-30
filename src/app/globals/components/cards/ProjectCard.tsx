@@ -27,7 +27,7 @@ export default function ProjectCard({
   const href = `/${locale}/projects/${slug}`;
 
   return (
-    <article className={`card card${isNew ? " card--new" : ""}`}>
+    <article className={`card project-card card${isNew ? " card--new" : ""}`}>
       <Link href={href} className="project-card__link cardHover">
         <div className="project-card__thumb-wrapper">
           <Image

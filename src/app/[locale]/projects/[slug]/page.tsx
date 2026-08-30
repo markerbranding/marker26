@@ -67,14 +67,15 @@ export default async function ProjectDetailPage({params}: PageProps) {
     description: string;
     sector: string;
     intro?: string;
-    challenge: string;
-    solution: string;
+    challenge: string[];
+    solution: string[];
     weDo: string[];
   };
 
   const sectionLabel = t("section");
   const titleDescriptionLabel = t("titleDescription");
   const titleWeDoLabel = t("titleWeDo");
+  const titleYear = t("titleYear");
   const titleChallengeLabel = t("titleChallenge");
   const titleSolutionLabel = t("titleSolution");
 
@@ -102,29 +103,38 @@ export default async function ProjectDetailPage({params}: PageProps) {
       <section className="section__intro fadeInOut">
         <div className="column__2">
           <div className="col__left">
-            <h3 style={{color: project.color2}}>{titleWeDoLabel}</h3>
-            <ul role="list">
-              {data.weDo.map((item, index) => (
-                <li key={index} className="project__gallery-item">
-                    {item}
-                </li>
-              ))}
-            </ul>
+            <h3 style={{color: project.color2}}>{titleYear}</h3>
+            <p>{new Date(project.createdAt).getFullYear()}</p>
           </div>
           <div className="col__right">
             <h3 style={{color: project.color2}}>{titleChallengeLabel}</h3>
-            <p>{data.challenge}</p>
+            {data.challenge.map((paragraph, index) => (
+              <p key={index}>{paragraph}</p>
+            ))}
           </div>
         </div>
         <div className="column__1">
-          <Image
-            src={project.introImage}
-            alt={data.title}
-            width={1920}
-            height={1080}
-            priority
-            sizes="(min-width: 1024px) 100vw, 100vw"
-          />
+          
+          {project.introImage.map((block, index) => (
+            <div
+              key={index}
+              className={`project__gallery-row project__gallery-row--${block.layout}`}
+            >
+              {block.images.map((image, imageIndex) => (
+                <div
+                  key={imageIndex}
+                  className="project__gallery-item"
+                >
+                  <Image
+                    src={image}
+                    alt={`${data.title} – ${index + 1}-${imageIndex + 1}`}
+                    placeholder={image.blurDataURL ? "blur" : "empty"}
+                    sizes="(min-width: 1024px) 70vw, 100vw"
+                  />
+                </div>
+              ))}
+            </div>
+          ))}
         </div>
       </section>
 
@@ -142,26 +152,54 @@ export default async function ProjectDetailPage({params}: PageProps) {
             </div>
             <div className="col__right">
               <h3 style={{color: project.color2}}>{titleSolutionLabel}</h3>
-              <p>{data.solution}</p>
+              {data.solution.map((paragraph, index) => (
+              <p key={index}>
+                {paragraph}
+              </p>
+            ))}
             </div>
           </div>
       </section>
  
       <section className="section__gallery">
-        <ul role="list" className="fadeInOut">
-        {project.gallery.map((image, index) => (
-            <li key={index}>
-              <Image
-              src={image}
-              alt={`${data.title} – ${index + 1}`}
-              placeholder="blur"
-              sizes="(min-width: 1024px) 70vw, 100vw"
-              />
-            </li>
-        ))}
-        </ul>
+        <div className="project__gallery fadeInOut">
+
+          {project.gallery.map((block, index) => (
+            <div
+              key={index}
+              className={`project__gallery-row project__gallery-row--${block.layout}`}
+            >
+              {block.images.map((image, imageIndex) => (
+                <div
+                  key={imageIndex}
+                  className="project__gallery-item"
+                >
+                {typeof image === "string" && image.endsWith(".gif") ? (
+                  <img
+                    src={image}
+                    alt={`${data.title} – ${index + 1}-${imageIndex + 1}`}
+                    loading="lazy"
+                    style={{aspectRatio:"16/9", objectFit:"contain", backgroundColor:`${project.bgColorGif}`, width:"100%", height:"auto", maxHeight:"700px", paddingBlock:"100px"}}
+                  />
+                ) : (
+                  <Image
+                    src={image}
+                    alt={`${data.title} – ${index + 1}-${imageIndex + 1}`}
+                    placeholder={
+                      typeof image !== "string" && image.blurDataURL
+                        ? "blur"
+                        : "empty"
+                    }
+                    sizes="(min-width: 1024px) 70vw, 100vw"
+                  />
+                )}
+                </div>
+              ))}
+            </div>
+          ))}
+
+        </div>
       </section>
-      <PreFooter />
     </main>
   );
 }

@@ -8,6 +8,7 @@ import {usePathname, useRouter} from "next/navigation";
 import Logo from "@/app/globals/components/nav/Logo";
 import Svg from "@/app/globals/components/img/Svg";
 import Image from "next/image";
+import AnimatedButton from "@/app/globals/components/buttons/AnimatedButton";
 
 type Locale = "es" | "en";
 
@@ -46,9 +47,9 @@ export default function Nav() {
   const links = [
     {href: basePath, label: t("home")},
     {href: `${basePath}/projects`, label: t("projects")},
-    {href: `${basePath}/services`, label: t("services")},
+    //{href: `${basePath}/services`, label: t("services")},
     {href: `${basePath}/about`, label: t("about")},
-    {href: `${basePath}/blog`, label: t("blog")},
+    //{href: `${basePath}/blog`, label: t("blog")},
     {href: `${basePath}/contact`, label: t("contact")}
   ];
 
@@ -238,7 +239,7 @@ export default function Nav() {
                     <span className="nav__lang-flag">
                       <Image
                         src={option.flag}
-                        alt=""
+                        alt={option.label}
                         width={20}
                         height={20}
                       />
@@ -251,14 +252,7 @@ export default function Nav() {
                 ))}
             </div>
           </div>
-
-          <Link
-            href={`${basePath}/quote`}
-            className="nav__cta nav__cta--desktop"
-          >
-            {t("quote")}
-            <Svg variant="ArrowClassic" />
-          </Link>
+          <AnimatedButton label={t("quote")} href={`/${locale}/quote/`} className="btn__red" />
         </div>
 
         {/* MOBILE TOGGLE */}
@@ -324,7 +318,7 @@ export default function Nav() {
                 <span className="nav__lang-flag">
                   <Image
                     src={currentLocale.flag}
-                    alt=""
+                    alt={currentLocale.label}
                     width={20}
                     height={20}
                   />
@@ -355,7 +349,7 @@ export default function Nav() {
                       <span className="nav__lang-flag">
                         <Image
                           src={option.flag}
-                          alt=""
+                          alt={option.label}
                           width={20}
                           height={20}
                         />

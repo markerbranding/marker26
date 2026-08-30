@@ -138,7 +138,7 @@
         padding-top: calc((1 - var(--stack)) * 8vh + var(--stack) * 6rem);
         padding-bottom: calc((1 - var(--stack)) * 12vh + var(--stack) *3rem);
         .column__1{
-            &:first-child{
+            &.col__top{
                 h2{
                     padding-bottom: calc((1 - var(--stack)) * 2rem + var(--stack) * 1.5rem);
                     color: var(--color-gray);

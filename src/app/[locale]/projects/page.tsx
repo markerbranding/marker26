@@ -77,7 +77,6 @@ export default async function ProjectsPage({ params }: PageProps) {
         categories={categories}
         sectors={sectors}
       />
-      <PreFooter />
     </main>
   );
 }

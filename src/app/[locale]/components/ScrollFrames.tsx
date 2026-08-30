@@ -253,7 +253,7 @@ export default function ScrollFrames({
                   <div className="card__data">
                     <h3 className="service-card__title">{data.title}</h3>
                     <p className="service-card__excerpt">{data.excerpt}</p>
-                    <AnimatedButton label={data.cta} href={href} className="btn__gray" />
+                    {/* <AnimatedButton label={data.cta} href={href} className="btn__gray" /> */}
                   </div>
                 </article>
               );

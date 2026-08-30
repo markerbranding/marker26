@@ -1,0 +1,100 @@
+.accordion {
+  width: 100%;
+  display: grid;
+  .accordion__item {
+    border-bottom: 1px solid rgb( from var(--color-primary) r g b / 0.3 );
+    overflow: hidden;
+    background-color: transparent;
+    .accordion__trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--gap);
+      padding-left: 0;
+      padding-right: calc((1 - var(--stack)) * 1.5rem + var(--stack) * 0rem);
+      padding-block: calc((1 - var(--stack)) * 2rem + var(--stack) * 1.8rem);
+      border: 0;
+      cursor: pointer;
+      text-align: left;
+      background-color: inherit;
+      transition: filter 0.3s ease;
+      h3 {
+        font-size: var(--size-lg);
+        margin-bottom: 0;
+        color: var(--color-primary);
+        transition: color 0.3s ease;
+        text-transform: none;
+        letter-spacing: 0;
+        font-weight: 500;
+      }
+      .accordion__icon {
+        display: inline-flex;
+        width: 1.5rem;
+        height: 1.5rem;
+        align-items: center;
+        justify-content: center;
+        transform: rotate(0deg);
+        transition: transform 0.3s ease;
+        svg {
+          width: calc((1 - var(--stack)) * 1.5rem + var(--stack) * 1rem);
+          height: calc((1 - var(--stack)) * 1.5rem + var(--stack) * 1rem);
+          aspect-ratio: 1 / 1;
+          g {
+            path {
+              fill: var(--color-primary);
+            }
+          }
+        }
+      }
+      &[aria-expanded="true"] {
+        &:hover {
+          filter: unset;
+        }
+        h3 {
+          color: var(--color-primary);
+        }
+      }
+      &:hover {
+        h3{
+          color: var(--color-secondary-dark);
+        }
+      }
+    }
+    &.is-open {
+      .accordion__trigger {
+        h3{
+          color: var(--color-secondary-dark);
+        }
+        .accordion__icon {
+          transform: rotate(45deg);
+          svg{
+            g{
+                path{
+                    fill: var(--color-secondary-dark);
+                }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.accordion__panel {
+  overflow: hidden;
+  transition: max-height 320ms ease, opacity 220ms ease;
+  will-change: max-height, opacity;
+}
+
+.accordion__content {
+  padding: 0 18px 18px 18px;
+  padding-top: 0px;
+  padding-right: 0;
+  padding-left: 0;
+}
+
+.accordion__content p {
+    font-size: var(--size-md);
+    margin: 0;
+}

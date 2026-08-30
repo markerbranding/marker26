@@ -1,0 +1,28 @@
+import "./page.scss";
+import PageBackgroundSetter from "@/app/globals/components/background/PageBackgroundSetter";
+import { getTranslations } from "next-intl/server";
+import HeroAServiceWeb from "./components/HeroServiceWeb";
+import IntroServiceWeb from "./components/IntroServiceWeb";
+
+
+type PageProps = {
+  params: Promise<{
+    locale: string;
+  }>;
+};
+
+export default async function WebServicePage({ params }: PageProps) {
+
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "ServiceWeb" });
+
+  
+
+  return (
+    <main id="ServiceWeb">
+        <PageBackgroundSetter color="#262a2f" navMode="dark" />
+        <HeroAServiceWeb />
+        <IntroServiceWeb />
+    </main>
+  );
+}

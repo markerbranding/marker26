@@ -7,6 +7,8 @@ export type ServiceBase = {
   color: string;             // opcional: para usar en cards / detalle
   icon?: string;             // opcional: nombre de ícono o lo que uses
   featured?: boolean;        // opcional: para destacar alguno
+  heroImage?: string;
+  introImage?: string;
 };
 
 export const services: ServiceBase[] = [
@@ -28,6 +30,7 @@ export const services: ServiceBase[] = [
     key: "web",
     slug: "web",
     color: "#34c351",
+    heroImage: "/services/web/monitor_base_web_development_service.png",
   },
   {
     index: "04.",

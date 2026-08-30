@@ -5,6 +5,7 @@ import { useGsapCore } from "@/app/globals/lib/gsapClient";
 import { useIsomorphicLayoutEffect } from "@/app/globals/hooks/useIsomorphicLayoutEffect";
 import { useTranslations, useLocale } from "next-intl";
 import AnimatedButton from "@/app/globals/components/buttons/AnimatedButton";
+import CursorTooltip from "@/app/globals/components/cards/OnMouseOver";
 
 type Props = {
   children: React.ReactNode;
@@ -52,7 +53,11 @@ export default function RecentProjectsHomeClient({ children }: Props) {
 
   return (
     <section ref={rootRef} className="recent__projects">
-        <div className="column__1 fadeInOut">
+        <CursorTooltip
+            label={tHome("openProject")}
+            targetSelector=".project-card"
+        />
+        <div className="column__1 col__top fadeInOut">
             <h3 ref={h3Ref} className="prefix">{tHome("recentProjectsPrefix")}</h3>
             <h2>{tHome("recentProjectsTitle")}</h2>
         </div>

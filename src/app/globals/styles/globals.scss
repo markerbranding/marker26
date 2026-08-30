@@ -13,7 +13,7 @@
   --color-secondary-light: #629dcd;
 
   --color-accent: #c80025;
-  --color-accent-light: #f00c36;
+  --color-accent-light: #d61a30;
 
   --color-gray: #e0e0e0;
   --color-gray-light: #cbd5de;
@@ -21,10 +21,11 @@
 
   --color-white: #ebebeb;
   --color-black: #1a1a1a;
+  --color-initial: #f0f0f0;
 
   /* Mensajes */
-  --color-success: #70c13a;
-  --color-error: #e02f32;
+  --color-success: #27cf92;
+  --color-error: #e33014;
   --color-warning: #facd5c;
 
   --radius: 0.9rem;
@@ -119,6 +120,8 @@ main{
   background-color: var(--page-bg-color);
   transition: background-color 0.5s ease;
   min-height: 60vh;
+  margin-top: -70px;
+  padding-top: 70px;
   section {
     display: flex;
     flex-direction: column;
@@ -304,91 +307,6 @@ img {
   }
 }
 
-form {
-  width: 100%;
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  grid-template-rows: auto;
-  grid-column-gap: 2rem;
-  grid-row-gap: 1rem;
-  grid-auto-rows: auto;
-  label {
-    width: 100%;
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-items: flex-start;
-    justify-content: flex-start;
-    margin-bottom: 10px;
-    color: var(--color-white);
-    font-size: var(--size-xs);
-    span{
-      color: var(--color-accent);
-    }
-    &:nth-child(8), &:nth-child(9) {
-      grid-column-start: 1;
-      grid-column-end: 3;
-    }
-    input {
-      margin-top: 4px;
-      width: 100%;
-      color: var(--color-white);
-      font-size: var(--size-xs);
-      padding: 8px 14px;
-      border: 1px solid #ffffff25;
-      border-radius: 8px;
-      background-color: rgb(from var(--color-primary-dark) r g b / 0.5);
-      transition: background-color 0.2s ease, border-color 0.2s ease;
-      &:focus {
-        border-color: #ffffff50;
-        outline: none;
-        background-color: rgb(from var(--color-primary-dark) r g b / 0.8);
-      }
-    }
-    select{
-      margin-top: 4px;
-      width: 100%;
-      color: var(--color-white);
-      font-size: var(--size-xs);
-      padding: 8px 14px;
-      border: 1px solid #ffffff25;
-      border-radius: 8px;
-      background-color: rgb(from var(--color-primary-dark) r g b / 0.5);
-      transition: background-color 0.2s ease, border-color 0.2s ease;
-      &:focus {
-        border-color: #ffffff50;
-        outline: none;
-        background-color: rgb(from var(--color-primary-dark) r g b / 0.8);
-      }
-    }
-    textarea {
-      margin-top: 4px;
-      width: 100%;
-      color: var(--color-white);
-      font-size: var(--size-xs);
-      padding: 8px 14px;
-      border: 1px solid #ffffff25;
-      border-radius: 8px;
-      background-color: rgb(from var(--color-primary-dark) r g b / 0.5);
-      transition: background-color 0.2s ease, border-color 0.2s ease;
-      &:focus {
-        border-color: #ffffff50;
-        outline: none;
-        background-color: rgb(from var(--color-primary-dark) r g b / 0.8);
-      }
-    }
-  }
-  button {
-    background-color: var(--color-accent);
-    font-size: var(--size-sm);
-    color: var(--color-white);
-    padding: 12px 40px;
-    border-radius: 8px;
-    cursor: pointer;
-    width: fit-content !important;
-  }
-}
-
 .honeypot {
   position: absolute;
   left: -9999px;
@@ -455,13 +373,41 @@ body.dark{
 }
 
 .btn__wrapper {
-    width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    margin-top: calc((1 - var(--stack)) * 2rem + var(--stack) * 1rem);;
-    gap: calc((1 - var(--stack)) * 1rem + var(--stack) * 0.5rem);
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-top: calc((1 - var(--stack)) * 2rem + var(--stack) * 1rem);;
+  gap: calc((1 - var(--stack)) * 1rem + var(--stack) * 0.5rem);
+}
+
+.content__wrapper{
+  width: 100%;
+  height: auto;
+}
+
+.underline{
+  width: fit-content;
+  text-decoration: none;
+  display: inline-block;
+  position: relative;
+  transition: color 0.3s ease;
+  &::before{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    transition: width 0.3s ease-in-out;
+    background-color: var(--color-accent);
   }
+  &:hover{
+    &::before{
+      width: 100%;
+    }
+  }
+}
 
 
 
