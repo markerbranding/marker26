@@ -1,0 +1,47 @@
+.card {
+  position: relative;
+  overflow: hidden;
+  &.team-card {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    height: 100%;
+    .thumb {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 0.9 / 1;
+      overflow: hidden;
+      border-radius: var(--radius);
+      overflow: hidden;
+      height: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        object-position: center center;
+        transition: transform 0.3s ease-in-out, filter 0.3s ease-in-out;
+      }
+    }
+    .content {
+      padding-top: calc((1 - var(--stack)) * 1rem + var(--stack) * 0.8rem);
+      h3{
+        font-size: var(--size-xl);
+        margin-bottom: 0px;
+        color: var(--color-secondary-dark);
+        transition: color 0.3s ease;
+        margin-bottom: 0.3rem;
+      }
+      span{
+        color: var(--color-accent);
+      }
+      p{
+        font-size: var(--size-md);
+        color: var(--color-primary);
+        max-width: calc((1 - var(--stack)) * 90% + var(--stack) * 100%);
+      }
+    }
+  }
+}

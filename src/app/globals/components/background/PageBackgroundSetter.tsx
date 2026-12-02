@@ -1,45 +1,55 @@
 "use client";
 
-import { useEffect } from "react";
+import {useEffect} from "react";
 
 type Props = {
   color: string;
   navMode?: "light" | "dark";
 };
 
-export default function PageBackgroundSetter({ color, navMode }: Props) {
+export default function PageBackgroundSetter({
+  color,
+  navMode
+}: Props) {
+
   useEffect(() => {
+
     const root = document.documentElement;
-    const nav = document.querySelector("body");
-    const main = document.querySelector("main");
+    const body = document.body;
 
-    // Guardamos colores previos para restaurarlos
-    const prevColor = root.style.getPropertyValue("--page-bg-color");
+    /*
+     * ======================================
+     * BACKGROUND
+     * ======================================
+     */
 
-    // Aplicamos el nuevo color de fondo
-    root.style.setProperty("--page-bg-color", color);
+    root.style.setProperty(
+      "--page-bg-color",
+      color
+    );
 
-    // Manejo del nav según navMode
-    if (nav) {
-      // Quitamos clases anteriores si existían
-      nav.classList.remove("light", "dark");
+    /*
+     * ======================================
+     * NAV MODE
+     * ======================================
+     */
 
-      // Si se pasa navMode, agregamos la clase correspondiente
-      if (navMode) {
-        nav.classList.add(`${navMode}`);
-      }
+    body.classList.remove(
+      "light",
+      "dark"
+    );
+
+    if (navMode) {
+      body.classList.add(navMode);
     }
 
-    // Cleanup al cambiar de página
-    return () => {
-      if (prevColor) {
-        root.style.setProperty("--page-bg-color", prevColor);
-      }
+    /*
+     * No restauramos el color anterior.
+     *
+     * Cada página establece su propio
+     * color cuando se monta.
+     */
 
-      if (nav) {
-        nav.classList.remove("light", "dark");
-      }
-    };
   }, [color, navMode]);
 
   return null;

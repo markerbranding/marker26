@@ -5,7 +5,7 @@ import {useRef} from "react";
 import Link from "next/link";
 import {useLocale, useTranslations} from "next-intl";
 
-import "./Footer.css";
+import "./Footer.scss";
 
 import LogoPieMarker from "./Logo";
 import Svg from "@/app/globals/components/img/Svg";

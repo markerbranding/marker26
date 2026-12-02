@@ -58,7 +58,7 @@ export default function RecentProjectsHomeClient({ children }: Props) {
             targetSelector=".project-card"
         />
         <div className="column__1 col__top fadeInOut">
-            <h3 ref={h3Ref} className="prefix">{tHome("recentProjectsPrefix")}</h3>
+            <span ref={h3Ref} className="prefix">{tHome("recentProjectsPrefix")}</span>
             <h2>{tHome("recentProjectsTitle")}</h2>
         </div>
         <div className="column__1">

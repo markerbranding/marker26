@@ -45,7 +45,7 @@ export default function HeroHomeV2() {
     );
 
     const lightBg = rootStyles
-      .getPropertyValue("--page-bg-color")
+      .getPropertyValue("--color-initial")
       .trim();
 
     const darkBg = rootStyles
@@ -267,7 +267,7 @@ export default function HeroHomeV2() {
 
     /*
      * VIDEO INTERIOR
-     */
+     
 
     scrollTl.fromTo(
       video,
@@ -280,7 +280,7 @@ export default function HeroHomeV2() {
         duration: 1,
       },
       0
-    );
+    );*/
 
 
     /*
@@ -314,6 +314,8 @@ export default function HeroHomeV2() {
     };
   }, root);
 
+  
+
   return () => ctx.revert();
 }, [gsap, ScrollTrigger]);
 
@@ -335,7 +337,7 @@ export default function HeroHomeV2() {
                 {t("heroSubtitle")}
               </h2>
 
-              <div className="btn__wrapper">
+              <div className="btn__wrapper v2__buttons">
                 <AnimatedButton
                   label={t("heroPrimaryCta")}
                   href="/projects"

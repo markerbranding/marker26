@@ -179,6 +179,7 @@
     .section__clients{
         background-color: var(--color-primary-dark);
         padding-inline: var(--gap);
+        padding-block: var(--pad);
         .bg{
             position: absolute;
             width: 100%;

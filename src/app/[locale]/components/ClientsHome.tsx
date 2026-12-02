@@ -34,28 +34,6 @@ export default function ClientsHome() {
                 }
             });
             }, rootRef);
-
-            gsap.from(h3Ref.current, {
-                opacity: 0,
-                ease: "power4.out",
-                scrollTrigger: {
-                    trigger: h3Ref.current,
-                    start: "top 85%",
-                    end: "top 55%",
-                    scrub: true,
-                }
-            })
-
-            gsap.from(h2Ref.current, {
-                opacity: 0,
-                ease: "power4.out",
-                scrollTrigger: {
-                    trigger: h3Ref.current,
-                    start: "top 80%",
-                    end: "top 50%",
-                    scrub: true,
-                }
-            })
         
     
             return () => ctx.revert();
@@ -64,9 +42,11 @@ export default function ClientsHome() {
   return (
     <section className="section__clients" ref={rootRef}>
         <div ref={bgRef} className="bg" />
-        <div className="column__1">
-            <h3 ref={h3Ref} className="prefix">{t("clientsTitle")}</h3>
+        <div className="column__1 fadeInOut">
+            <span ref={h3Ref} className="prefix">{t("clientsTitle")}</span>
             <h2 ref={h2Ref}>{t("clientsSubtitle")}</h2>
+        </div>
+        <div className="column__1">
             <ul className="listado fadeCards">
             {clients.map((item) => {
                 const data = t.raw(`items.${item.key}`) as { company: string };

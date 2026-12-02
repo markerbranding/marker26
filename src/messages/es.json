@@ -32,7 +32,7 @@
   "About": {
     "heroTitle": "Agencia especializada en branding y comunicación",
     "heroSubtitle": "En Marker encontrarás a un equipo multidisciplinario.",
-    "heroDescription": "En Marker encontrarás a un equipo multidisciplinario apasionado por lo que hace y motivado por lo que puede lograr para tu marca. Motivado por lo que puede lograr para tu marca.",
+    "heroDescription": "En Marker encontrarás a un equipo multidisciplinario apasionado por lo que hace y motivado por lo que puede lograr para tu marca.",
     "heroPrimaryCta": "Más de nosotros",
     "whatWeDoTitle": "Quiénes somos & qué hacemos",
     "whatWeDoDescription": "Somos una agencia creativa que inicia en 2019 con la visión de ayudar a otras empresas a lograr un posicionamiento en el mercado, a través de una comunicación efectiva y relevante para su audiencia. Lo hacemos mediante estrategias que logren identificar y conocer al consumidor meta, los valores que persigue y desea obtener a cambio, y con ello podamos ayudar a las empresas a moldear su personalidad y oferta, logrando un mayor grado de atracción durante la etapa de compra.",
@@ -53,10 +53,29 @@
     "motivationTitle": "Motivación",
     "motivationSubtitle": "Qué nos motiva",
     "motivationDescription": [
-      "Los retos… y el branding lo es. Nos motiva encarar cada proyecto de forma independiente e integral porque ninguna marca es igual, desde su visión, valores, productos, servicios, hasta su operación y forma de hacer las cosas, todo forma parte de la ecuación para alcanzar un resultado exitoso.",
-      "Nos apasiona crear estrategias junto contigo, que te permitirán llamar la atención de aquellos en busca de lo que ofreces. Nuestro objetivo es ayudarte a que tus clientes obtengan la mejor versión de ti."
+      "Los retos… y el branding lo es. Nos motiva encarar cada proyecto de forma independiente e integral porque ninguna marca es igual, desde su visión, valores, productos, servicios, hasta su operación y forma de hacer las cosas, todo forma parte de la ecuación para alcanzar un resultado exitoso."
     ],
-    "motivationImageAlt": "Nuestra motivación como agencia de branding"
+    "motivationParagraph1": "Los retos… y el branding lo es. Nos motiva encarar cada proyecto de forma independiente e integral porque ninguna marca es igual, desde su visión, valores, productos, servicios, hasta su operación y forma de hacer las cosas, todo forma parte de la ecuación para alcanzar un resultado exitoso.",
+    "motivationParagraph2": "Los retos… y el branding lo es. Nos motiva encarar cada proyecto de forma independiente e integral porque ninguna marca es igual, desde su visión, valores.",
+    "motivationImageAlt": "Nuestra motivación como agencia de branding",
+    "teamTitle": "Marker es liderado por",
+    "team":{
+      "miguel": {
+        "name": "Miguel Espinosa",
+        "position": "Director creativo",
+        "description": "Diseñador gráfico y director creativo con más de 15 años de experiencia en el desarrollo de marcas, diseño de identidad corporativa, diseño web y marketing digital."
+      },
+      "oswaldo": {
+        "name": "Oswaldo Ancona",
+        "position": "Director administrativo",
+        "description": "Diseñador gráfico y director de proyectos con más de 10 años de experiencia en el desarrollo de marcas, diseño de identidad corporativa, diseño web y marketing digital."
+      },
+      "adibe": {
+        "name": "Adibe Mena",
+        "position": "Directora de marketing",
+        "description": "Diseñador gráfico y director de proyectos con más de 10 años de experiencia en el desarrollo de marcas, diseño de identidad corporativa, diseño web y marketing digital."
+      }
+    }
   },
   "Contact":{
     "heroTitle": "Contáctanos, estamos para ayudarte",

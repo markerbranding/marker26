@@ -110,7 +110,7 @@ export default function IntroHome() {
   return (
     <section className="section__intro" ref={rootRef}>
       <div className="column__1 fadeInOut">
-        <h3 className="prefix">{t("introTitle")}</h3>
+        <span className="prefix">{t("introTitle")}</span>
       </div>
 
       <div className={`column__1`}>

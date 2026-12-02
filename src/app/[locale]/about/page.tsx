@@ -8,6 +8,7 @@ import MotivationAbout from "./components/MotivationAbout";
 import AboutMarkerExperience from "./components/AboutMarkerExperience";
 import ColdNumbers from "./components/ColdNumbers";
 import { aboutData } from "@/app/globals/data/about.data";
+import TeamList from "./components/TeamList";
 
 export default async function AboutPageSection() {
   return (
@@ -27,7 +28,8 @@ export default async function AboutPageSection() {
         <ColdNumbers items={aboutData.coldNumbers} />
         <MotivationAbout />
       </AboutMarkerExperience>
-      <section className="section__team"></section>
+      <TeamList />
+      
     </main>
   );
 }

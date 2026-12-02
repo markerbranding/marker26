@@ -232,7 +232,7 @@ export default function ScrollFrames({
           <div className="services__list">
             <article className="service-card service-card-title">
               <div className="card__data">
-                <h3 className="prefix">{tServices("sectionTitle")}</h3>
+                <span className="prefix">{tServices("sectionTitle")}</span>
                 <h2>{tServices("sectionSubtitle")}</h2>
               </div>
             </article>

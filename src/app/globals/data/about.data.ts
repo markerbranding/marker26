@@ -1,5 +1,5 @@
 import markerImage from "@public/about/marcador.png";
-import heroImg from "@public/about/about_hero_b.jpg";
+import heroImg from "@public/about/about_hero_c.jpg";
 import motivationImg from "@public/about/about_motivation.jpg";
 
 export type ColdNumberBase = {
@@ -21,6 +21,21 @@ export const aboutData = {
   motivation: {
     image: motivationImg,
   },
+
+  team: [
+    {
+      key: "miguel",
+      thumbnail: "/about/team/miguel_espinosa.jpg",
+    },
+    {
+      key: "oswaldo",
+      thumbnail: "/about/team/oswaldo_ancona.jpg",
+    },
+    {
+      key: "adibe",
+      thumbnail: "/about/team/adibe_mena.jpg",
+    }
+  ],
 
   coldNumbers: [
     {

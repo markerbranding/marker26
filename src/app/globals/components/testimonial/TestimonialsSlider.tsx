@@ -83,9 +83,9 @@ export default function TestimonialsSlider({
   return (
     <section className={`section__testimonials ${className}`}>
       <div className="column__2">
-        <div className="col__left">
-          {!hideHeader && <h3>{t("title")}</h3>}
-          {!hideHeader && <h2>{t("subtitle")}</h2>}
+        <div className="col__left fadeInOut">
+          <span className="prefix">{t("title")}</span>
+          <h2>{t("subtitle")}</h2>
         </div>
 
         <div className="col__right">
@@ -165,7 +165,7 @@ export default function TestimonialsSlider({
 
           return (
             <SplideSlide key={item.key}>
-              <div className="testimonial__card">
+              <div className="testimonial__card card">
                 <div className="testimonial__card__wrapper">
                   <div className="testimonial__card__left">
                     <Image

@@ -11,6 +11,7 @@
   --color-secondary: #0682e5;
   --color-secondary-dark: #064478;
   --color-secondary-light: #629dcd;
+  --color-secondary-lighter: #9dbbd4;
 
   --color-accent: #c80025;
   --color-accent-light: #d61a30;
@@ -217,12 +218,10 @@ h2 {
 h3 {
   font-family: var(--font-primary);
   font-weight: 400;
-  font-size: var(--size-sm);
+  font-size: var(--size-md);
   line-height: 1.2;
-  margin-bottom: 0.4em;
+  margin-bottom: calc((1 - var(--stack)) * 0.5rem + var(--stack) * 0.4rem);
   color: var(--color-secondary);
-  text-transform: uppercase;
-  letter-spacing: 0.05rem;
 }
 
 h4 {
@@ -273,6 +272,18 @@ img {
   width: 100%;
   height: auto;
   object-fit: cover;
+}
+
+.prefix {
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-size: var(--size-sm);
+  line-height: 1.2;
+  display: block;
+  margin-bottom: calc((1 - var(--stack)) * 0.5rem + var(--stack) * 0.4rem);
+  color: var(--color-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05rem;
 }
 
 /*  Componentes  */

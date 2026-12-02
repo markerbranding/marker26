@@ -577,6 +577,11 @@ export default function AboutMarkerExperience({
               );
 
 
+            const canvasRect = canvas.getBoundingClientRect();
+            const SAFE_GUTTER = 24;
+
+            const maxHorizontalTravel = Math.max(0, (rootWidth - canvasRect.width) / 2 - SAFE_GUTTER);
+
             const rawAnchors:
               MarkerAnchor[] =
               elements
@@ -622,44 +627,12 @@ export default function AboutMarkerExperience({
                             * Ancho visual real del marker.
                             */
 
-                            const canvasRect =
-                            canvas.getBoundingClientRect();
-
-
-                            /*
-                            * Espacio máximo disponible desde
-                            * el centro antes de que el marker
-                            * toque cualquiera de los bordes.
-                            *
-                            * Dejamos además un pequeño margen.
-                            */
-
-                            const SAFE_GUTTER =
-                            24;
-
-                            const maxHorizontalTravel =
-                            Math.max(
-                                0,
-                                (
-                                rootWidth -
-                                canvasRect.width
-                                ) / 2 -
-                                SAFE_GUTTER
-                            );
+                            
 
 
                             return {
-                            y,
-
-                            x:
-                                (
-                                normalizedX /
-                                100
-                                ) *
-                                maxHorizontalTravel *
-                                movementScale
-                        };
-                    }
+                              y, x:(normalizedX / 100) * maxHorizontalTravel * movementScale};
+                            }
                 )
                 .sort(
                   (a, b) =>
@@ -1119,21 +1092,38 @@ export default function AboutMarkerExperience({
 
         const st =
           ScrollTrigger.create({
+            trigger: root,
+            start: "top top",
+            end: "bottom bottom",
+            invalidateOnRefresh: true,
+            onRefresh(self) {
+              /*
+              * Reconstruimos las coordenadas
+              * con las posiciones actuales.
+              */
 
-            trigger:
-              root,
+              buildStablePath();
 
-            start:
-              "top top",
+              /*
+              * Reiniciamos DrawSVG para que
+              * recalcule la nueva longitud.
+              */
 
-            end:
-              "bottom bottom",
+              gsap.set(strokePath, {
+                drawSVG: "0% 0%",
+                visibility: "hidden"
+              });
+
+              /*
+              * Volvemos a colocar el marcador
+              * y el trazo en su posición actual.
+              */
+
+              renderExperience(self.progress);
+            },
 
             onUpdate(self) {
-
-              renderExperience(
-                self.progress
-              );
+              renderExperience(self.progress);
             }
           });
 
@@ -1210,6 +1200,25 @@ export default function AboutMarkerExperience({
         );
 
 
+
+        /*
+        * ======================================
+        * OBSERVAR CAMBIOS EN ABOUT
+        * ======================================
+        */
+
+        const resizeObserver =
+          new ResizeObserver(() => {
+
+            handleResize();
+
+          });
+
+        resizeObserver.observe(root);
+
+
+
+
         /*
          * ======================================
          * CLEANUP
@@ -1222,12 +1231,13 @@ export default function AboutMarkerExperience({
             "resize",
             handleResize
           );
-
+          
 
           cancelAnimationFrame(
             resizeRAF
           );
 
+          resizeObserver.disconnect();
 
           st.kill();
         };

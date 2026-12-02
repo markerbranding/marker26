@@ -10,6 +10,7 @@ const BATCH_SELECTORS = [
   ".fadeInOut h3",
   ".fadeInOut h4",
   ".fadeInOut p",
+  ".fadeInOut span",
   ".fadeInOut li",
   ".fadeInOut picture",
   ".fadeInOut img",

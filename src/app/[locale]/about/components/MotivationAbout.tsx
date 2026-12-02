@@ -50,11 +50,11 @@ export default function MotivationAbout() {
   }, [gsap]);
 
   return (
-    <section className="section__motivation" ref={rootRef} data-marker-x="0">
+    <section className="section__motivation" ref={rootRef} data-marker-x="80">
         <div className="column__2">
             <div className="col__left">
                 <div className="content__wrapper">
-                    <h3 className="title">{t("motivationTitle")}</h3>
+                    <p className="prefix">{t("motivationTitle")}</p>
                     <div className="description">
                     {(t.raw("motivationDescription") as string[]).map(
                         (paragraph, index) => (
@@ -62,6 +62,14 @@ export default function MotivationAbout() {
                         )
                     )}
                     </div>
+                </div>
+                <div className="post__description listado x2">
+                    <p>
+                        {t("motivationParagraph1")}
+                    </p>
+                    <p>
+                        {t("motivationParagraph2")}
+                    </p>
                 </div>
             </div>
 

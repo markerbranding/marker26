@@ -110,7 +110,7 @@ export default function ColdNumbers({ items }: ColdNumbersProps) {
   return (
     <section className="section__numbers" data-marker-x="0">
         <div className="column__1">
-            <h3 className="prefix">Al servicio de las empresas</h3>
+            <p className="prefix">Al servicio de las empresas</p>
             <ul
             role="list"
             ref={wrapperRef}

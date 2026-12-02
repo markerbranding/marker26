@@ -4,8 +4,7 @@ import { useRef } from "react";
 import { useTranslations } from "next-intl";
 import { useGsapCore } from "@/app/globals/lib/gsapClient";
 import { useIsomorphicLayoutEffect } from "@/app/globals/hooks/useIsomorphicLayoutEffect";
-import LogoStrip from "@/app/globals/components/logos/LogoStrip";
-import Svg from "@/app/globals/components/img/Svg";
+
 
 export default function IntroAbout() {
   const t = useTranslations("About");
@@ -110,7 +109,7 @@ export default function IntroAbout() {
   return (
     <section className="section__intro" ref={rootRef} data-marker-x="100">
       <div className="column__1 fadeInOut">
-        <h3 className="prefix">{t("whatWeDoTitle")}</h3>
+        <p className="prefix">{t("whatWeDoTitle")}</p>
       </div>
       <div className={`column__1`}>
         <h2 className="split">{t("whatWeDoDescription")}</h2>

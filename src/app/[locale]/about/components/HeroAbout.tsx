@@ -172,19 +172,25 @@ export default function HeroAbout() {
       <div className="column__2 col__top">
         <div className="col__left">
           <div className="content__wrapper">
-            <div>
+            <div className="block__top">
               <h1 className="hero__title">
                 {t("heroTitle")}
               </h1>
               <h2 className="hero__subtitle">
                 {t("heroSubtitle")}
               </h2>
-              <AnimatedButton
-                label={t("heroPrimaryCta")}
-                href="/projects"
-              />
+              <div className="btn__wrapper">
+                <AnimatedButton
+                  label={t("heroPrimaryCta")}
+                  href="/projects"
+                />
+                <AnimatedButton
+                  label={t("heroPrimaryCta")}
+                  href="/projects"
+                />
+              </div>
             </div>
-            <div>
+            <div className="block__bottom">
               <p className="hero__description">
                 {t("heroDescription")}
               </p>
