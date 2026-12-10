@@ -15,7 +15,7 @@ import {
 
 import {useTranslations} from "next-intl";
 
-import "./filter.css";
+import "./filter.scss";
 
 import ProjectCard, {
   type ProjectCardProps
@@ -918,12 +918,7 @@ export default function ProjectsFilterGrid({
       className="section__projects"
       ref={rootRef}
     >
-      <CursorTooltip
-        label={tList(
-          "openProject"
-        )}
-        targetSelector=".project-card"
-      />
+      <CursorTooltip targetSelector=".project-card" />
 
       {/* =========================
           FILTROS

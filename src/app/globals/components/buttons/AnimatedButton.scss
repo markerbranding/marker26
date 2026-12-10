@@ -9,7 +9,7 @@
     padding-block: 0.5em;
     padding-inline: 1.4rem;
     padding-right: 3.2rem;
-    font-size: var(--size-md);
+    font-size: var(--size-xs);
     font-weight: 500;
     line-height: 1.5;
     text-decoration: none;
@@ -22,24 +22,15 @@
     cursor: pointer;
 
     .btn__text {
-        display: inline-flex; // ← flex para que los chars queden en fila
+        display: inline-flex;
         align-items: center;
-
-        &--bottom {
-            position: absolute;
-            left: 1.4rem !important;
-            inset: 0;
-            display: inline-flex;
-            align-items: center;
-            justify-content: flex-start;
-        }
     }
 
     .icon__wrapper{
         background-color: var(--color-white);
         position: absolute;
         right: 0.8rem;
-        width: calc((1 - var(--stack)) * 2rem + var(--stack) * 1.8rem);
+        width: calc((1 - var(--stack)) * 1.6rem + var(--stack) * 1.4rem);
         border-radius: 100px;
         height: auto;
         aspect-ratio: 1 / 1;
@@ -49,7 +40,7 @@
         transform: scale(0.2) rotate(180deg);
         transition: transform 0.3s ease-in-out;
         svg{
-            width: calc((1 - var(--stack)) * 1.2rem + var(--stack) * 1rem);
+            width: calc((1 - var(--stack)) * 1rem + var(--stack) * 0.8rem);
             height: auto;
             aspect-ratio: 1 / 1;
             transform: scale(0);
@@ -60,28 +51,52 @@
         }
     }
 
-    // La máscara: cada letra tiene su contenedor con overflow hidden
     .char-mask {
         display: inline-block;
-        overflow: hidden; // ← clip por letra
-        line-height: 1.5; // debe coincidir con el line-height del botón
+        overflow: hidden;
+        line-height: 1.5;
     }
 
-    // El char animable
     .char {
         display: inline-block;
-        // Estado inicial del bottom: abajo (lo setea GSAP con fromTo)
+        position: relative;
     }
-    
-    &:hover{
-        .icon__wrapper{
+
+    .char__copy {
+        position: absolute;
+        top: 120%;
+        left: 0;
+    }
+
+    @media (min-width: 1024px) {
+        .char {
+            transition: transform 0.35s ease-in-out var(--char-delay);
+        }
+
+        &:hover .char {
+            transform: translateY(-120%);
+        }
+
+    }
+
+    &:hover .icon__wrapper {
+        transform: scale(1);
+
+        svg {
             transform: scale(1);
-            svg{
+        }
+    }
+
+    @media (width < 1024px) {
+        &.btn--animated .icon__wrapper {
+            transform: scale(1);
+
+            svg {
                 transform: scale(1);
             }
         }
-        
     }
+
     &__gray{
         background-color: var(--color-gray-light);
         color: var(--color-primary);

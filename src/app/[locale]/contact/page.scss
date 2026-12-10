@@ -5,7 +5,7 @@
         padding-inline: 0%;
         z-index: 1;
         padding-top: calc((1 - var(--stack)) * calc(60px + 6vh) + var(--stack) * calc(60px + 4rem));
-        padding-inline: var(--gap);
+        padding-inline: var(--inline);
         padding-bottom: 0;
         .column__2{
             .col__left{
@@ -45,7 +45,7 @@
     }
     .section__form{
         padding-top: calc((1 - var(--stack)) * 6rem + var(--stack) * 4rem);
-        padding-inline: var(--gap);
+        padding-inline: var(--inline);
         padding-bottom: var(--pad);
         .column__2{
             .col__left{
@@ -237,7 +237,7 @@
     }
 
     .section__faq{
-        padding-inline: var(--gap);
+        padding-inline: var(--inline);
         padding-bottom: var(--pad);
         background-color: rgb(from var(--color-gray) r g b / 0.5);
         .column__2{

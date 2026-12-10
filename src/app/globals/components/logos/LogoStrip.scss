@@ -36,7 +36,7 @@
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 4rem; // espacio entre logos
+    gap: calc((1 - var(--stack)) * 4rem + var(--stack) * 1.5rem); // espacio entre logos
     padding-right: 4rem; // para que el gap también aplique entre sets
   }
 
@@ -51,7 +51,7 @@
     aspect-ratio: unset;
     svg {
       aspect-ratio: unset;
-      height: 7rem;
+      height: calc((1 - var(--stack)) * 7rem + var(--stack) * 5rem);
       width: 100%;
       object-fit: contain;
       opacity: 1;

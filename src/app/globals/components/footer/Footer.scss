@@ -16,7 +16,7 @@
 
 .footer {
   padding-top: calc((1 - var(--stack)) * 6rem + var(--stack) * 4rem);
-  padding-inline: var(--gap);
+  padding-inline: var(--inline);
   background-color: var(--color-primary-dark);
   color: #15171d;
   font-size: var(--size-sm);
@@ -328,11 +328,23 @@
 
 
 
+@media only screen and (max-width: 1024px) {
+
+  .footer{
+    position: relative;
+  }
+
+}
+
+
+
+
+
 
 /* Responsive */
 @media (max-width: 768px) {
   .footer {
-    padding: 3rem 4vw 2rem;
+    padding-top: 3rem;
   }
 
   .footer__inner {

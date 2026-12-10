@@ -27,40 +27,42 @@ export default function Footer() {
   const basePath = `/${locale}`;
 
   useIsomorphicLayoutEffect(() => {
-  if (!triggerRef.current || !footerInnerRef.current) return;
-  if (!gsap || !ScrollTrigger) return;
+    if (!triggerRef.current || !footerInnerRef.current) return;
+    if (!gsap || !ScrollTrigger) return;
 
-  const trigger = triggerRef.current;
-  const footerInner = footerInnerRef.current;
+    const trigger = triggerRef.current;
+    const footerInner = footerInnerRef.current;
 
-  const ctx = gsap.context(() => {
-    gsap.fromTo(
-      footerInner,
-      {
-        y: 180
-      },
-      {
-        y: 0,
-        ease: "none",
-        scrollTrigger: {
-          trigger,
-          start: "top bottom",
-          end: () => {
-            const footerHeight = footerRef.current?.offsetHeight || 0;
-            const viewportHeight = window.innerHeight;
-            const endPosition = viewportHeight - footerHeight;
-            return `top ${endPosition}px`;
-          },
-          scrub: true,
-          invalidateOnRefresh: true,
-          // markers: true
+    const media = gsap.matchMedia();
+
+    media.add("(min-width: 1024px)", () => {
+      gsap.fromTo(
+        footerInner,
+        {
+          y: 180
+        },
+        {
+          y: 0,
+          ease: "none",
+          scrollTrigger: {
+            trigger,
+            start: "top bottom",
+            end: () => {
+              const footerHeight = footerRef.current?.offsetHeight || 0;
+              const viewportHeight = window.innerHeight;
+              const endPosition = viewportHeight - footerHeight;
+              return `top ${endPosition}px`;
+            },
+            scrub: true,
+            invalidateOnRefresh: true,
+            // markers: true
+          }
         }
-      }
-    );
-  });
+      );
+    });
 
-  return () => ctx.revert();
-}, [gsap, ScrollTrigger]);
+    return () => media.revert();
+  }, [gsap, ScrollTrigger]);
 
   return (
   <>

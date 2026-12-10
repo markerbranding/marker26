@@ -4,18 +4,17 @@ import "./OnMouseOver.scss";
 import {useEffect, useRef} from "react";
 import {usePathname} from "next/navigation";
 import {useGsapCore} from "@/app/globals/lib/gsapClient";
-import Svg from "@/app/globals/components/img/Svg";
+import type {AnimationItem} from "lottie-web";
 
 type CursorTooltipProps = {
-  label?: string;
   targetSelector?: string;
 };
 
 export default function CursorTooltip({
-  label = "Abrir proyecto",
   targetSelector = ".card",
 }: CursorTooltipProps) {
   const tooltipRef = useRef<HTMLDivElement | null>(null);
+  const eyeRef = useRef<AnimationItem | null>(null);
 
   const {gsap} = useGsapCore();
   const pathname = usePathname();
@@ -59,6 +58,7 @@ export default function CursorTooltip({
     if (!tooltip || !gsap) return;
 
     isVisible.current = false;
+    eyeRef.current?.stop();
 
     gsap.killTweensOf(tooltip);
 
@@ -78,9 +78,43 @@ export default function CursorTooltip({
     if (!gsap || !tooltipRef.current) return;
 
     const tooltip = tooltipRef.current;
+    const canHover = window.matchMedia("(any-hover: hover)");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let loadingEye = false;
+    let disposed = false;
+
+    const playEye = () => {
+      if (eyeRef.current) {
+        if (!reducedMotion.matches) eyeRef.current.play();
+        return;
+      }
+
+      if (loadingEye) return;
+      loadingEye = true;
+
+      import("lottie-web/build/player/lottie_light")
+        .then(({default: lottie}) => {
+          if (disposed) return;
+
+          eyeRef.current = lottie.loadAnimation({
+            container: tooltip,
+            renderer: "svg",
+            path: "/icons/tooltip/eye.json",
+            // Solo se repite el tramo Eye_Blinks del archivo.
+            initialSegment: [0, 85],
+            loop: true,
+            autoplay: false,
+          });
+
+          if (isVisible.current && !reducedMotion.matches) eyeRef.current.play();
+        })
+        .catch(() => {
+          loadingEye = false;
+        });
+    };
 
     gsap.set(tooltip, {
-      autoAlpha: 0,
+      autoAlpha: 1,
       scale: 0.8,
       xPercent: 0,
       yPercent: 0,
@@ -165,14 +199,17 @@ export default function CursorTooltip({
      */
 
     const showTooltip = () => {
+      if (isVisible.current || !canHover.matches) return;
+
       isVisible.current = true;
+      playEye();
 
       gsap.killTweensOf(tooltip);
 
       gsap.to(tooltip, {
         autoAlpha: 1,
         scale: 1,
-        duration: 0.5,
+        duration: 0.3,
         ease: "power3.out",
         overwrite: true,
       });
@@ -188,6 +225,7 @@ export default function CursorTooltip({
       immediate = false
     ) => {
       isVisible.current = false;
+      eyeRef.current?.stop();
 
       gsap.killTweensOf(tooltip);
 
@@ -427,6 +465,11 @@ export default function CursorTooltip({
     );
 
     return () => {
+      disposed = true;
+      isVisible.current = false;
+      eyeRef.current?.destroy();
+      eyeRef.current = null;
+
       cancelAnimationFrame(
         rafRef.current
       );
@@ -475,6 +518,7 @@ export default function CursorTooltip({
     <div
       ref={tooltipRef}
       className="cursor-tooltip"
+      aria-hidden="true"
       style={{
         position: "fixed",
         top: 0,
@@ -482,10 +526,6 @@ export default function CursorTooltip({
         pointerEvents: "none",
         zIndex: 9999,
       }}
-    >
-      <span>{label}</span>
-
-      <Svg variant="ArrowClassic" />
-    </div>
+    />
   );
 }

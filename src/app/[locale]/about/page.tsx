@@ -14,8 +14,8 @@ export default async function AboutPageSection() {
   return (
     <main id="About">
       <PageBackgroundSetter
-        color="var(--color-primary-dark)"
-        navMode="dark"
+        color="var(--color-initial)"
+        navMode="light"
       />
 
       <AboutMarkerExperience

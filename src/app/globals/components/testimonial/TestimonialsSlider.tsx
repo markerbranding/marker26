@@ -157,7 +157,13 @@ export default function TestimonialsSlider({
           easing: "cubic-bezier(0.22, 1, 0.36, 1)",
           padding: "25vw",
           focus: "center",
-          breakpoints: { 1024: { perPage: 1, padding: "10vw" } },
+          breakpoints: {
+            1024: {
+              perPage: 1,
+              padding: "5vw",
+              gap: "5vw",
+            }
+          },
         }}
       >
         {testimonials.map((item) => {
@@ -166,8 +172,8 @@ export default function TestimonialsSlider({
           return (
             <SplideSlide key={item.key}>
               <div className="testimonial__card card">
-                <div className="testimonial__card__wrapper">
-                  <div className="testimonial__card__left">
+                <div className="testimonial__card__wrapper column__2">
+                  <div className="testimonial__card__left col__left">
                     <Image
                       src={item.logo}
                       alt={item.company}
@@ -183,7 +189,7 @@ export default function TestimonialsSlider({
                     </div>
                   </div>
 
-                  <div className="testimonial__card__right">
+                  <div className="testimonial__card__right col__right">
                     <QuoteImage />
                     <blockquote className="testimonial__card__quote">
                       {data.quote}{"”"}

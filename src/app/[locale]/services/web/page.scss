@@ -100,7 +100,7 @@
         z-index: 1;
         padding-top: calc((1 - var(--stack)) * 16vh + var(--stack) * 6rem);
         padding-bottom: calc((1 - var(--stack)) * 8vh + var(--stack) *3rem);
-        padding-inline: var(--gap);
+        padding-inline: var(--inline);
         background-color: var(--color-gray);
         &::after{
             content: "";

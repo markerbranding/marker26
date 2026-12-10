@@ -53,10 +53,7 @@ export default function RecentProjectsHomeClient({ children }: Props) {
 
   return (
     <section ref={rootRef} className="recent__projects">
-        <CursorTooltip
-            label={tHome("openProject")}
-            targetSelector=".project-card"
-        />
+        <CursorTooltip targetSelector=".project-card" />
         <div className="column__1 col__top fadeInOut">
             <span ref={h3Ref} className="prefix">{tHome("recentProjectsPrefix")}</span>
             <h2>{tHome("recentProjectsTitle")}</h2>

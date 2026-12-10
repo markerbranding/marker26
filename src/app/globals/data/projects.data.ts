@@ -380,7 +380,7 @@ export const projects: ProjectBase[] = [
     sectorKey: "real-estate",
     createdAt: "2024-11-01",
     featuredInGrid: false,
-    featuredInHome: false,
+    featuredInHome: true,
     homeOrder: 1
   },
   {
@@ -443,7 +443,7 @@ export const projects: ProjectBase[] = [
     sectorKey: "padel",
     createdAt: "2023-11-01",
     featuredInGrid: false,
-    featuredInHome: false,
+    featuredInHome: true,
     homeOrder: 1
   },
   {

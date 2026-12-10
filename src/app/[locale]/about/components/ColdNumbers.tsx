@@ -27,15 +27,15 @@ export default function ColdNumbers({ items }: ColdNumbersProps) {
 
   const wrapperRef = React.useRef<HTMLUListElement | null>(null);
 
-  const { gsap, ScrollTrigger } = useGsapCore();
+  const { gsap } = useGsapCore();
+  const countSignature = JSON.stringify(items.map(({ key, number }) => [key, number]));
 
   const STEP = 1;
   const MIN_DURATION = 0.6;
   const MAX_DURATION = 1.6;
 
   useIsomorphicLayoutEffect(() => {
-    if (!wrapperRef.current || !gsap || !ScrollTrigger) return;
-    if (!items.length) return;
+    if (!wrapperRef.current) return;
 
     const root = wrapperRef.current;
 
@@ -50,7 +50,9 @@ export default function ColdNumbers({ items }: ColdNumbersProps) {
         const targetStr = el.getAttribute("data-count") ?? "0";
         const target = Number(targetStr);
 
-        if (!Number.isFinite(target)) return;
+        const card = el.closest<HTMLElement>(".card");
+
+        if (!card || !Number.isFinite(target)) return;
 
         const duration = clamp(
           target / 40,
@@ -71,50 +73,41 @@ export default function ColdNumbers({ items }: ColdNumbersProps) {
           el.textContent = String(safe);
         };
 
-        obj.value = 0;
         render();
 
-        ScrollTrigger.create({
-          trigger: el,
-          start: "top 85%",
-          once: true,
-
-          onEnter: () => {
-            gsap.to(obj, {
-              value: target,
-              duration,
-              ease: "power2.out",
-
-              onUpdate: render,
-
-              onComplete: () => {
-                el.textContent = String(target);
-              },
-            });
+        gsap.timeline({
+          scrollTrigger: {
+            trigger: card,
+            start: "top 85%",
+            toggleActions: "play none none none",
           },
-        });
+        })
+          .from(card, { opacity: 0, y: 50, duration: 0.7, ease: "power3.out" })
+          .to(obj, {
+            value: target,
+            duration,
+            ease: "power2.out",
+            onUpdate: render,
+            onComplete: () => {
+              el.textContent = String(target);
+            },
+          }, 0);
       });
-
-      ScrollTrigger.refresh();
-
-      window.dispatchEvent(
-        new CustomEvent("gsap:component-ready")
-      );
     }, root);
 
     return () => ctx.revert();
-  }, [gsap, ScrollTrigger, items]);
+  }, [gsap, countSignature]);
 
   if (!items.length) return null;
 
   return (
-    <section className="section__numbers" data-marker-x="0">
+    <section className="section__numbers" data-marker-x="-10">
         <div className="column__1">
-            <p className="prefix">Al servicio de las empresas</p>
+            {/*<p className="prefix">Al servicio de las empresas</p>*/}
             <ul
             role="list"
             ref={wrapperRef}
-            className="cold__numbers__list fadeCards"
+            className="cold__numbers__list"
             >
             {items.map((item) => (
                 <li key={item.key} className="card">
@@ -142,7 +135,9 @@ export default function ColdNumbers({ items }: ColdNumbersProps) {
                         </h4>
                         <h3>{t(`${item.key}.title`)}</h3>
                     </div>
-                    <p>{t(`${item.key}.description`)}</p>
+                    <div className="data__text__value">
+                      <p>{t(`${item.key}.description`)}</p>
+                    </div>
                 </li>
             ))}
             </ul>

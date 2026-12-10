@@ -8,7 +8,7 @@
   }
 
   .column__2{
-    padding-inline: var(--gap);
+    padding-inline: var(--inline);
     .col__left{
       --left: 65;
     }
@@ -21,10 +21,10 @@
         width: fit-content;
         height: fit-content;
         display: flex;
-        gap: 2rem;
+        gap: calc((1 - var(--stack)) * 2rem + var(--stack) * 1.6rem);
         .btn__arrow{
-          width: 3rem;
-          height: 3rem;
+          width: calc((1 - var(--stack)) * 2.8rem + var(--stack) * 2.3rem);
+          height: calc((1 - var(--stack)) * 2.8rem + var(--stack) * 2.3rem);
           aspect-ratio: 1 / 1;
           display: flex;
           align-items: center;
@@ -59,7 +59,7 @@
 
 
   .splide{
-    padding-top: clamp(3rem, 5vh, 7rem);
+    padding-top: calc((1 - var(--stack)) * clamp(3rem, 5vh, 7rem) + var(--stack) * clamp(1rem, 3vh, 3rem));
     ul.splide__pagination{
       position: relative;
       bottom: 0;
@@ -92,7 +92,7 @@
           .testimonial__card {
             border: 0px solid rgba(255,255,255,0.4);
             border-radius: var(--radius);
-            padding: clamp(2rem, 4vw, 4rem);
+            padding: calc((1 - var(--stack)) * clamp(2rem, 4vw, 4rem) + var(--stack) * clamp(1rem, 2vw, 2rem));
             background-color: #fbfbfb;/*e0e4e8*/
             height: 100%;
             .testimonial__card__wrapper{
@@ -102,6 +102,7 @@
               justify-content: center;
               flex-wrap: wrap;
               gap: var(--gap);
+              padding: 0;
               .testimonial__card__left {
                 flex: 25 1 0;
                 img {
@@ -161,4 +162,39 @@
   .splide__arrow {
     border-radius: 999px;
   }
+}
+
+
+@media (max-width: 1024px) {
+
+  .section__testimonials{
+    .column__2{
+      gap: 0rem;
+      .col__right{
+        align-items: flex-start;
+      }
+    }
+    .splide{
+      .splide__track{
+       ul.splide__list{
+        li.splide__slide{
+          .testimonial__card{
+            .testimonial__card__wrapper{
+              flex-direction: column-reverse;
+              .testimonial__card__right{
+                padding-left: 0;
+              }
+              .testimonial__card__left{
+                img{
+                  width: clamp(3rem, 3vw, 4rem) !important;
+                }
+              }
+            }
+          }
+        }
+       } 
+      }
+    }
+  } 
+
 }

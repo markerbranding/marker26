@@ -14,7 +14,7 @@ export default async function RecentProjectsHome({ locale }: Props) {
   const featured = projects
     .filter((p) => p.featuredInHome)
     .sort((a, b) => (a.homeOrder ?? 999) - (b.homeOrder ?? 999))
-    .slice(0, 6);
+    .slice(0, 5);
 
   const featuredCards = featured.map((project) => {
     const data = tProjects.raw(project.slug) as {

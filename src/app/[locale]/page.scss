@@ -43,7 +43,7 @@
         z-index: 1;
         .column__2{
             padding-top: calc((1 - var(--stack)) * calc(60px + 15vh) + var(--stack) * calc(60px + 4rem));
-            padding-inline: var(--gap);
+            padding-inline: var(--inline);
             padding-bottom: calc((1 - var(--stack)) * 6rem + var(--stack) * 4rem);
             position: sticky;
             top: 60px;
@@ -83,14 +83,14 @@
         }
         .col__bottom{
             overflow: hidden;
-            padding-inline: calc((1 - var(--stack)) * var(--gap) + var(--stack) * 0rem);
+            padding-inline: calc((1 - var(--stack)) * var(--inline) + var(--stack) * 0rem);
             transform-origin: top center;
             video{
                 width: 100%;
                 height: auto;
                 overflow: hidden;
                 aspect-ratio: 16/9;
-                border-radius: var(--radius) var(--radius) 0 0;
+                //border-radius: var(--radius) var(--radius) 0 0;
             }
         }
     }
@@ -101,7 +101,7 @@
         z-index: 1;
         padding-top: calc((1 - var(--stack)) * 16vh + var(--stack) * 6rem);
         padding-bottom: calc((1 - var(--stack)) * 8vh + var(--stack) *3rem);
-        padding-inline: var(--gap);
+        padding-inline: var(--inline);
         background-color: var(--color-primary-dark);
         .column__1{
             z-index: 1;
@@ -109,7 +109,7 @@
             h2{
                 color: var(--color-gray);
                 font-weight: 400;
-                font-size: var(--size-sp1);
+                font-size: calc((1 - var(--stack)) * var(--size-sp1) + var(--stack) * var(--size-2xl));
                 line-height: 1.2;
             }
             p{
@@ -117,13 +117,13 @@
                 color: var(--color-gray);
                 line-height: 1.2;
                 font-weight: 300;
-                font-size: var(--size-sp2);
+                font-size: calc((1 - var(--stack)) * var(--size-sp2) + var(--stack) * var(--size-lg));
                 max-width: calc((1 - var(--stack)) * 65% + var(--stack) * 100%);
             }
             &.logo__strip{
                 padding-top: calc((1 - var(--stack)) * 2rem + var(--stack) * 1.5rem);
                 h4{
-                    font-size: var(--size-lg);
+                    font-size: calc((1 - var(--stack)) * var(--size-lg) + var(--stack) * var(--size-md));
                     color: var(--color-gray-dark);
                     font-weight: 300;
                 }
@@ -134,7 +134,7 @@
 
     .recent__projects{
         background-color: var(--color-primary-dark);
-        padding-inline: var(--gap);
+        padding-inline: var(--inline);
         padding-top: calc((1 - var(--stack)) * 8vh + var(--stack) * 6rem);
         padding-bottom: calc((1 - var(--stack)) * 12vh + var(--stack) *3rem);
         .column__1{
@@ -145,6 +145,33 @@
                 }
             }
             .listado{
+                width: 100%;
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+                gap: 1.5rem;
+
+                > .card:first-child{
+                    grid-column: 1 / span 2;
+                    grid-row: 1 / span 2;
+                }
+
+                @media (max-width: 1024px){
+                    grid-template-columns: repeat(2, minmax(0, 1fr));
+                    gap: 2rem;
+
+                    > .card:first-child{
+                        grid-row: auto;
+                    }
+                }
+
+                @media (max-width: 768px){
+                    grid-template-columns: minmax(0, 1fr);
+                    gap: 1rem;
+
+                    > .card:first-child{
+                        grid-column: auto;
+                    }
+                }
+
                 .card{
                     a{
                         .project-card__content{
@@ -178,7 +205,7 @@
 
     .section__clients{
         background-color: var(--color-primary-dark);
-        padding-inline: var(--gap);
+        padding-inline: var(--inline);
         padding-block: var(--pad);
         .bg{
             position: absolute;
@@ -187,30 +214,23 @@
             top: 0;
             right: 0;
             background-color: var(--page-bg-color);
-            transform-origin: right center  ;
+            transform-origin: right center;
+            border-top-left-radius: 5vw;
         }
         .column__1{
             ul.listado{
                 padding-top: clamp(3rem, 5vh, 7rem);
                 grid-template-columns: var(--grid6);
-                gap: 2rem;
+                gap: 1.5rem;
                 li.client__card{
                     list-style: none;
                     border: 0px solid var(--color-gray);
                     padding: 18%;
-                    border-radius: var(--radius);
-                    background-color: #d5d5d550;
+                    //border-radius: var(--radius);
+                    background-color: #ffffff50;
                 }
             }
         }
     }
 
 }
-
-
-
-
-
-
-
-

@@ -5,319 +5,134 @@ import {useTranslations} from "next-intl";
 import AnimatedButton from "@/app/globals/components/buttons/AnimatedButton";
 import {useGsapCore} from "@/app/globals/lib/gsapClient";
 import {useIsomorphicLayoutEffect} from "@/app/globals/hooks/useIsomorphicLayoutEffect";
+import Link from "next/link";
 
 import "./HeroHomeV2.scss";
+
+const tabletQuery = "(max-width: 1024px)";
 
 export default function HeroHomeV2() {
   const t = useTranslations("Home");
 
   const rootRef = useRef<HTMLElement | null>(null);
+  const mediaTrackRef = useRef<HTMLDivElement | null>(null);
   const videoFrameRef = useRef<HTMLDivElement | null>(null);
   const titleRef = useRef<HTMLDivElement | null>(null);
   const descriptionRef = useRef<HTMLDivElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
 
-  const {gsap, ScrollTrigger} = useGsapCore();
+  const {gsap} = useGsapCore();
 
   useIsomorphicLayoutEffect(() => {
-  if (!rootRef.current) return;
-  if (!videoFrameRef.current) return;
-  if (!titleRef.current) return;
-  if (!descriptionRef.current) return;
-  if (!videoRef.current) return;
-  if (!gsap || !ScrollTrigger) return;
+    const root = rootRef.current;
+    const mediaTrack = mediaTrackRef.current;
+    const videoFrame = videoFrameRef.current;
+    const title = titleRef.current;
+    const description = descriptionRef.current;
+    const video = videoRef.current;
 
-  const root = rootRef.current;
-  const videoFrame = videoFrameRef.current;
-  const title = titleRef.current;
-  const description = descriptionRef.current;
-  const video = videoRef.current;
+    if (!root || !mediaTrack || !videoFrame || !title || !description || !video) return;
 
-  const ctx = gsap.context(() => {
-    /*
-     * ==================================
-     * COLORES REALES DESDE CSS VARIABLES
-     * ==================================
-     */
+    const rootStyles = getComputedStyle(root);
+    const lightBg = rootStyles.getPropertyValue("--color-initial").trim();
+    const darkBg = rootStyles.getPropertyValue("--color-primary-dark").trim();
 
-    const rootStyles = getComputedStyle(
-      document.documentElement
-    );
+    const ctx = gsap.context(() => {
+      // La entrada vive en los elementos interiores para que el scroll
+      // pueda animar sus contenedores de forma independiente.
+      gsap.timeline({defaults: {ease: "power3.out"}})
+        .from(".hero-v2__eyebrow", {opacity: 0, y: 20, duration: 0.6})
+        .from(".hero-v2__title", {opacity: 0, y: 35, duration: 0.9}, "-=0.35")
+        .from(".v2__buttons", {opacity: 0, y: 20, duration: 0.7}, "-=0.5")
+        .from(".hero-v2__description", {opacity: 0, y: 25, duration: 0.8}, "-=0.45")
+        .from(videoFrame, {opacity: 0, scale: 0.92, duration: 1.1}, "-=0.75");
+    }, root);
 
-    const lightBg = rootStyles
-      .getPropertyValue("--color-initial")
-      .trim();
+    const media = gsap.matchMedia();
+    let previousTablet: boolean | undefined;
 
-    const darkBg = rootStyles
-      .getPropertyValue("--color-primary-dark")
-      .trim();
+    media.add({
+      viewport: "(min-width: 0px)",
+      tablet: tabletQuery,
+      mobile: "(max-width: 768px)",
+    }, ({conditions}) => {
+      const tablet = Boolean(conditions?.tablet);
+      const mobile = Boolean(conditions?.mobile);
 
+      if (previousTablet !== undefined && previousTablet !== tablet) {
+        // Vuelve a evaluar los <source> cuando cambia el formato del video.
+        video.load();
+      }
+      previousTablet = tablet;
 
-    /*
-     * ==================================
-     * ESTADOS BASE DEL SCROLL
-     * ==================================
-     *
-     * Los dejamos explícitos para evitar
-     * que ScrollTrigger tome estados de
-     * la animación de entrada.
-     */
-
-    gsap.set(description, {
-      opacity: 1,
-      x: 0,
-      filter: "blur(0px)",
-    });
-
-    gsap.set(title, {
-      opacity: 1,
-      x: 0,
-      y: 0,
-      filter: "blur(0px)",
-    });
-
-    gsap.set(root, {
-      backgroundColor: lightBg,
-    });
-
-
-    /*
-     * ==================================
-     * ENTRADA INICIAL
-     * ==================================
-     */
-
-    const intro = gsap.timeline({
-      defaults: {
-        ease: "power3.out",
-      },
-    });
-
-    intro
-      .from(".hero-v2__eyebrow", {
-        opacity: 0,
-        y: 20,
-        duration: 0.6,
-      })
-      .from(
-        ".hero-v2__title",
-        {
-          opacity: 0,
-          y: 35,
-          duration: 0.9,
+      const scrollTl = gsap.timeline({
+        defaults: {ease: "none"},
+        scrollTrigger: {
+          trigger: tablet ? mediaTrack : root,
+          start: tablet ? "clamp(top 90%)" : "top 70px",
+          end: tablet ? "top 20%" : "bottom bottom",
+          scrub: true,
+          invalidateOnRefresh: true,
         },
-        "-=0.35"
-      )
-      .from(
-        ".hero-v2__buttons",
-        {
-          opacity: 0,
-          y: 20,
-          duration: 0.7,
-        },
-        "-=0.5"
-      )
+      });
 
-      /*
-       * IMPORTANTE:
-       *
-       * Animamos el P interior,
-       * NO descriptionRef.
-       */
-      .from(
-        ".hero-v2__description",
-        {
-          opacity: 0,
-          y: 25,
-          duration: 0.8,
-        },
-        "-=0.45"
-      )
+      const frameSize = (property: string) =>
+        getComputedStyle(videoFrame).getPropertyValue(property).trim();
 
-      .from(
+      scrollTl.fromTo(
         videoFrame,
         {
-          opacity: 0,
-          scale: 0.92,
-          duration: 1.1,
+          width: () => frameSize("--hero-video-width"),
+          ...(!tablet && {height: () => frameSize("--hero-video-height")}),
         },
-        "-=0.75"
+        {width: "100%", ...(!tablet && {height: "100svh"}), duration: 1},
+        0
       );
 
+      const blur = mobile ? "blur(0px)" : tablet ? "blur(3px)" : "blur(5px)";
 
-    /*
-     * ==================================
-     * SCROLL PRINCIPAL
-     * ==================================
-     */
+      scrollTl.fromTo(
+        description,
+        {opacity: 1, x: 0, y: 0, filter: "blur(0px)"},
+        {
+          opacity: 0,
+          x: mobile ? 0 : tablet ? -64 : -200,
+          y: mobile ? -16 : 0,
+          filter: blur,
+          duration: 0.3,
+          immediateRender: false,
+          ease: "power3.inOut",
+        },
+        0.05
+      );
 
-    const scrollTl = gsap.timeline({
-      scrollTrigger: {
-        trigger: root,
-        start: "top top",
-        end: "bottom bottom",
-        scrub: true,
-        invalidateOnRefresh: true,
+      scrollTl.fromTo(
+        title,
+        {opacity: 1, x: 0, y: 0, filter: "blur(0px)"},
+        {
+          opacity: 0,
+          x: tablet ? 0 : -20,
+          y: mobile ? -24 : tablet ? -70 : -150,
+          filter: blur,
+          duration: 0.3,
+          immediateRender: false,
+        },
+        0.05
+      );
 
-        // markers: true,
-      },
+      scrollTl.fromTo(
+        root,
+        {backgroundColor: lightBg},
+        {backgroundColor: darkBg, duration: 0.75},
+        0.25
+      );
     });
 
-
-    /*
-     * VIDEO
-     */
-
-    scrollTl.fromTo(
-      videoFrame,
-      {
-        width: "52%",
-        height: "70svh",
-      },
-      {
-        width: "100%",
-        height: "100svh",
-        ease: "none",
-        duration: 1,
-      },
-      0
-    );
-
-
-    /*
-     * DESCRIPCIÓN
-     *
-     * Usamos fromTo explícito.
-     * Así al regresar hacia arriba
-     * SIEMPRE termina exactamente en:
-     *
-     * opacity 1
-     * x 0
-     * blur 0
-     */
-
-    scrollTl.fromTo(
-      description,
-      {
-        opacity: 1,
-        x: 0,
-        filter: "blur(0px)",
-      },
-      {
-        opacity: 0,
-        x: -200,
-        filter: "blur(5px)",
-        ease: "none",
-        duration: 0.3,
-        immediateRender: false,
-      },
-      0.05
-    );
-
-
-    /*
-     * TITLE
-     */
-
-    scrollTl.fromTo(
-      title,
-      {
-        opacity: 1,
-        x: 0,
-        y: 0,
-        filter: "blur(0px)",
-      },
-      {
-        opacity: 0,
-        x: -20,
-        y: -150,
-        filter: "blur(5px)",
-        ease: "none",
-        duration: 0.3,
-        immediateRender: false,
-      },
-      0.05
-    );
-
-
-    /*
-     * ==================================
-     * CAMBIO DE FONDO
-     * ==================================
-     *
-     * Claro → oscuro al bajar.
-     * Oscuro → claro automáticamente
-     * al regresar.
-     */
-
-    scrollTl.fromTo(
-      root,
-      {
-        backgroundColor: lightBg,
-      },
-      {
-        backgroundColor: darkBg,
-        ease: "none",
-        duration: 0.75,
-        immediateRender: false,
-      },
-      0.25
-    );
-
-
-    /*
-     * VIDEO INTERIOR
-     
-
-    scrollTl.fromTo(
-      video,
-      {
-        scale: 1,
-      },
-      {
-        scale: 1,
-        ease: "none",
-        duration: 1,
-      },
-      0
-    );*/
-
-
-    /*
-     * ==================================
-     * RESIZE
-     * ==================================
-     */
-
-    let resizeRAF = 0;
-
-    const handleResize = () => {
-      cancelAnimationFrame(resizeRAF);
-
-      resizeRAF = requestAnimationFrame(() => {
-        ScrollTrigger.refresh();
-      });
-    };
-
-    window.addEventListener(
-      "resize",
-      handleResize
-    );
-
     return () => {
-      window.removeEventListener(
-        "resize",
-        handleResize
-      );
-
-      cancelAnimationFrame(resizeRAF);
+      media.revert();
+      ctx.revert();
     };
-  }, root);
-
-  
-
-  return () => ctx.revert();
-}, [gsap, ScrollTrigger]);
+  }, [gsap]);
 
   return (
     <section className="section__hero-v2" ref={rootRef}>
@@ -343,11 +158,7 @@ export default function HeroHomeV2() {
                   href="/projects"
                 />
 
-                <AnimatedButton
-                  label={t("heroSecondaryCta")}
-                  href="/projects"
-                  className="btn__gray"
-                />
+                
               </div>
             </div>
           </div>
@@ -364,6 +175,12 @@ export default function HeroHomeV2() {
             <p className="hero-v2__description">
               {t("heroDescription")}
             </p>
+            <Link href="/projects" className="underline">Ver proyectos</Link>
+            {/*<AnimatedButton
+              label={t("heroSecondaryCta")}
+              href="/projects"
+              className="btn__gray"
+            />*/}
           </div>
 
           <div className="col__right" />
@@ -374,7 +191,7 @@ export default function HeroHomeV2() {
           VIDEO STICKY
       ========================== */}
 
-      <div className="hero-v2__media-track">
+      <div className="hero-v2__media-track" ref={mediaTrackRef}>
         <div className="hero-v2__media-sticky">
           <div
             className="hero-v2__video-frame"
@@ -391,7 +208,7 @@ export default function HeroHomeV2() {
               <source
                 src="/home/videos/marker-reel-mobile.mp4"
                 type="video/mp4"
-                media="(max-width: 1024px)"
+                media={tabletQuery}
               />
 
               <source
