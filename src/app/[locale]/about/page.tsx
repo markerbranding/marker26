@@ -9,8 +9,12 @@ import AboutMarkerExperience from "./components/AboutMarkerExperience";
 import ColdNumbers from "./components/ColdNumbers";
 import { aboutData } from "@/app/globals/data/about.data";
 import TeamList from "./components/TeamList";
+import DivisorAbout from "./components/DivisorAbout";
 
 export default async function AboutPageSection() {
+  // Cambia esta ruta cuando esté lista la secuencia vertical para tablet y móvil.
+  const mobileMarkerFrames = "/about/marker/desktop/frame_";
+
   return (
     <main id="About">
       <PageBackgroundSetter
@@ -20,12 +24,13 @@ export default async function AboutPageSection() {
 
       <AboutMarkerExperience
         desktopFramesBase="/about/marker/desktop/frame_"
-        mobileFramesBase="/about/marker/desktop/frame_"
+        mobileFramesBase={mobileMarkerFrames}
         frameCount={156}
       >
         <HeroAbout />
         <IntroAbout />
         <ColdNumbers items={aboutData.coldNumbers} />
+        <DivisorAbout />
         <MotivationAbout />
       </AboutMarkerExperience>
       <TeamList />

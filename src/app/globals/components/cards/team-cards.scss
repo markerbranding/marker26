@@ -30,17 +30,17 @@
       h3{
         font-size: var(--size-xl);
         margin-bottom: 0px;
-        color: var(--color-white);
+        color: var(--color-secondary-dark);
         transition: color 0.3s ease;
         margin-bottom: 0.3rem;
       }
       span{
-        color: var(--color-gray);
+        color: var(--color-primary);
         opacity: 0.8;
       }
       p{
         font-size: var(--size-md);
-        color: var(--color-white);
+        color: var(--color-primary);
         max-width: calc((1 - var(--stack)) * 90% + var(--stack) * 100%);
       }
     }

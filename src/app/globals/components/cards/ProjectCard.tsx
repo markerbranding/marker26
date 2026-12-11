@@ -42,7 +42,7 @@ export default function ProjectCard({
 
         <div className="project-card__content">
           <span className="project-card__category">{category}</span>
-          <h2 className="project-card__title">{client}</h2>
+          <h3 className="project-card__title">{client}</h3>
           <p className="project-card__description">{cardDescription}</p>
         </div>
       </Link>

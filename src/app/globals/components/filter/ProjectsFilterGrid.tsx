@@ -23,7 +23,7 @@ import ProjectCard, {
 
 import {useGsapCore} from "@/app/globals/lib/gsapClient";
 import {useIsomorphicLayoutEffect} from "@/app/globals/hooks/useIsomorphicLayoutEffect";
-import CursorTooltip from "../cards/OnMouseOver";
+//import CursorTooltip from "../cards/OnMouseOver";
 
 export type ProjectCardWithMeta =
   ProjectCardProps & {
@@ -918,7 +918,7 @@ export default function ProjectsFilterGrid({
       className="section__projects"
       ref={rootRef}
     >
-      <CursorTooltip targetSelector=".project-card" />
+      {/*<CursorTooltip targetSelector=".project-card" />*/}
 
       {/* =========================
           FILTROS

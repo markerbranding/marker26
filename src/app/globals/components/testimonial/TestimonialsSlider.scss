@@ -66,10 +66,9 @@
       margin-top: 3rem;
       li{
         .splide__pagination__page{
-          width: 2.5rem;
-          height: 0.4rem;
-          border-radius: 10px;
+          
           opacity: 1;
+          cursor: pointer;
           &:focus{
             outline: none;
           }
@@ -91,7 +90,7 @@
           will-change: filter, transform;   
           .testimonial__card {
             border: 0px solid rgba(255,255,255,0.4);
-            border-radius: var(--radius);
+            border-top-left-radius: 3vw;
             padding: calc((1 - var(--stack)) * clamp(2rem, 4vw, 4rem) + var(--stack) * clamp(1rem, 2vw, 2rem));
             background-color: #fbfbfb;/*e0e4e8*/
             height: 100%;

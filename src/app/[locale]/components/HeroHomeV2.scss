@@ -139,7 +139,7 @@
             }
 
             .hero-v2__main {
-                padding-top: clamp(7rem, 12svh, 10rem);
+                padding-top: calc((1 - var(--stack)) * clamp(7rem, 12svh, 10rem) + var(--stack) * 3rem);
 
                 .hero-v2__title {
                     max-width: 18ch;
@@ -192,12 +192,4 @@
     }
 }
 
-@media (max-width: 768px) {
-    .section__hero-v2 {
-        .hero-v2__content {
-            .hero-v2__main {
-                padding-top: clamp(5.5rem, 12svh, 8rem);
-            }
-        }
-    }
-}
+

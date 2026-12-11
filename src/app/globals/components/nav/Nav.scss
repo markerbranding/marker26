@@ -181,8 +181,14 @@
         color: var(--color-primary);
         white-space: nowrap;
         .nav__lang-flag {
-            font-size: 1.05rem;
-            line-height: 1;
+            --flag-size: 1rem;
+            flex: 0 0 auto;
+
+            img {
+                display: block;
+                width: var(--flag-size);
+                height: var(--flag-size);
+            }
         }
         .nav__lang-label {
             line-height: 1;
@@ -201,6 +207,7 @@
         .nav__lang-chevron {
             width: 0.5rem;
             height: 0.5rem;
+            flex-shrink: 0;
             border-right: 2px solid currentColor;
             border-bottom: 2px solid currentColor;
             transform: translateY(-2px) rotate(45deg);
@@ -212,12 +219,7 @@
             background-color: #ffffff97;
         }
         .nav__lang-flag{
-            font-size: 0;
-            img{
-                height: calc((1 - var(--stack)) * 1.3rem + var(--stack) * 1rem);
-                width: auto;
-                aspect-ratio: 1 / 1;
-            }
+            --flag-size: calc((1 - var(--stack)) * 1.3rem + var(--stack) * 1rem);
         }
     }
     .nav__lang-options {
@@ -256,13 +258,6 @@
             visibility: visible;
             transform: translateY(0);
             pointer-events: auto;
-            .nav__lang-flag{
-                img{
-                    height: 1rem;
-                    width: auto;
-                    aspect-ratio: 1 / 1;
-                }
-            }
         }
     }
 }

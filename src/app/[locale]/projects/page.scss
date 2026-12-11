@@ -4,11 +4,6 @@
         padding-top: calc((1 - var(--stack)) * 8rem + var(--stack) * 4rem);
         padding-inline: var(--inline);
         .column__1{
-            h1{
-                font-weight: 400;
-                color: var(--color-primary-light);
-                opacity: 0.8;
-            }
             h2{
                 font-size: var(--size-sp1);
                 color: var(--color-primary);

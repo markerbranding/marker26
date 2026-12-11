@@ -114,7 +114,7 @@ export default function CursorTooltip({
     };
 
     gsap.set(tooltip, {
-      autoAlpha: 1,
+      autoAlpha: 0,
       scale: 0.8,
       xPercent: 0,
       yPercent: 0,
@@ -240,8 +240,8 @@ export default function CursorTooltip({
 
       gsap.to(tooltip, {
         autoAlpha: 0,
-        scale: 0.5,
-        duration: 0.5,
+        scale: 0,
+        duration: 0.3,
         ease: "power2.out",
         overwrite: true,
       });

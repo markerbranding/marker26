@@ -135,7 +135,7 @@
     .recent__projects{
         background-color: var(--color-primary-dark);
         padding-inline: var(--inline);
-        padding-top: calc((1 - var(--stack)) * 8vh + var(--stack) * 6rem);
+        padding-top: calc((1 - var(--stack)) * 8vh + var(--stack) * 0rem);
         padding-bottom: calc((1 - var(--stack)) * 12vh + var(--stack) *3rem);
         .column__1{
             &.col__top{
@@ -156,7 +156,7 @@
 
                 @media (max-width: 1024px){
                     grid-template-columns: repeat(2, minmax(0, 1fr));
-                    gap: 2rem;
+                    gap: 1.5rem;
 
                     > .card:first-child{
                         grid-row: auto;
@@ -179,7 +179,7 @@
                                 color: var(--color-secondary-light);
                                 opacity: 0.7;
                             }
-                            h2{
+                            h3{
                                 color: var(--color-gray);
                             }
                             p{
@@ -231,6 +231,51 @@
                 }
             }
         }
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+
+    #Home{
+
+        .recent__projects{
+            .column__1{
+                .listado{
+                    gap: 1rem;
+                    .project-card{
+                        padding: 1rem;
+                        background-color: #ffffff12;
+                        border-radius: 6px;
+                        .project-card__link{
+                            display: grid;
+                            grid-template-columns: 40% 60%;
+                            gap: 1rem;
+                        }
+                    }
+                }
+            }
+        }
+
     }
 
 }

@@ -1,6 +1,7 @@
 import markerImage from "@public/about/marcador.png";
 import heroImg from "@public/about/about_hero_c.jpg";
 import motivationImg from "@public/about/about_motivation.jpg";
+import divisor from "@public/about/prueba.jpg";
 
 export type ColdNumberBase = {
   key: string;
@@ -20,6 +21,10 @@ export const aboutData = {
 
   motivation: {
     image: motivationImg,
+  },
+
+  divisor: {
+    image: divisor,
   },
 
   team: [

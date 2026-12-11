@@ -228,9 +228,9 @@ export default function ScrollFrames({
   return (
     <section className={`section__services ${className}`}>
       <div className="column__2" ref={containerRef}>
-        <div className="col__left scroll-video__services fadeInOut" ref={leftRef}>
-          <div className="services__list">
-            <article className="service-card service-card-title">
+        <div className="col__left scroll-video__services" ref={leftRef}>
+          <div className="services__list fadeCards">
+            <article className="service-card service-card-title card">
               <div className="card__data">
                 <span className="prefix">{tServices("sectionTitle")}</span>
                 <h2>{tServices("sectionSubtitle")}</h2>
@@ -246,12 +246,15 @@ export default function ScrollFrames({
               const href = `/${locale}/services/${service.slug}`;
 
               return (
-                <article key={service.key} className="service-card">
+                <article key={service.key} className="service-card card">
                   <div className="card__index">
                     <span>{service.index}</span>
                   </div>
                   <div className="card__data">
-                    <h3 className="service-card__title">{data.title}</h3>
+                    <h3 className="service-card__title">
+                      <span className="title__index">{service.index}</span>
+                      {data.title}
+                    </h3>
                     <p className="service-card__excerpt">{data.excerpt}</p>
                     {/* <AnimatedButton label={data.cta} href={href} className="btn__gray" /> */}
                   </div>

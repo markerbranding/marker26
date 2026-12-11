@@ -45,7 +45,7 @@ export default function AboutMarkerExperience({
   children,
 
   desktopFramesBase = "/about/marker/desktop/frame_",
-  mobileFramesBase = "/about/marker/mobile/frame_",
+  mobileFramesBase = desktopFramesBase,
 
   frameCount = 156,
   frameExtension = "webp",
@@ -55,7 +55,7 @@ export default function AboutMarkerExperience({
   mobileLastFrame,
 
   desktopMovementScale = 1,
-  mobileMovementScale = 0.5,
+  mobileMovementScale = 1,
 
   markerTipX = 0.492,
   markerTipY = 0.96
@@ -95,6 +95,7 @@ export default function AboutMarkerExperience({
 
   const [framesReady, setFramesReady] =
     useState(false);
+  const [framesBase, setFramesBase] = useState<string>();
 
 
   const {gsap, ScrollTrigger} =
@@ -194,26 +195,24 @@ export default function AboutMarkerExperience({
    */
 
   useEffect(() => {
+    const responsiveLayout = window.matchMedia("(max-width: 1024px)");
+    const updateFramesBase = () => {
+      setFramesBase(responsiveLayout.matches ? mobileFramesBase : desktopFramesBase);
+    };
 
-    let cancelled =
-      false;
+    updateFramesBase();
+    responsiveLayout.addEventListener("change", updateFramesBase);
+    return () => responsiveLayout.removeEventListener("change", updateFramesBase);
+  }, [desktopFramesBase, mobileFramesBase]);
 
+  useEffect(() => {
+    if (!framesBase) return;
+
+    let cancelled = false;
 
     setFramesReady(false);
-
     framesRef.current = [];
     currentFrameRef.current = -1;
-
-
-    const mobile =
-      window.innerWidth <= 1024;
-
-
-    const base =
-      mobile
-        ? mobileFramesBase
-        : desktopFramesBase;
-
 
     const images:
       HTMLImageElement[] =
@@ -259,7 +258,7 @@ export default function AboutMarkerExperience({
 
       image.src =
         getFramePath(
-          base,
+          framesBase,
           i + 1
         );
 
@@ -331,8 +330,7 @@ export default function AboutMarkerExperience({
     };
 
   }, [
-    desktopFramesBase,
-    mobileFramesBase,
+    framesBase,
     frameCount,
     getFramePath,
     drawFrame
@@ -372,6 +370,11 @@ export default function AboutMarkerExperience({
     const marker =
       markerRef.current;
 
+    const sticky = marker.parentElement;
+    if (!sticky) return;
+
+    const heroMarkerStart = root.querySelector(".section__hero .col__right");
+
     const guidePath =
       guidePathRef.current;
 
@@ -404,6 +407,11 @@ export default function AboutMarkerExperience({
 
           canvas.height =
             firstFrame.naturalHeight;
+
+          root.style.setProperty(
+            "--about-marker-height-ratio",
+            String(firstFrame.naturalHeight / firstFrame.naturalWidth)
+          );
         }
 
 
@@ -416,34 +424,10 @@ export default function AboutMarkerExperience({
          * ======================================
          */
 
-        const mobile =
-          window.innerWidth <= 1024;
+        const responsiveLayout = window.matchMedia("(max-width: 1024px)");
 
 
-        const requestedLastFrame =
-          mobile
-            ? (
-              mobileLastFrame ??
-              frameCount - 1
-            )
-            : (
-              desktopLastFrame ??
-              frameCount - 1
-            );
-
-
-        const lastFrame =
-          gsap.utils.clamp(
-            0,
-            frameCount - 1,
-            requestedLastFrame
-          );
-
-
-        const movementScale =
-          mobile
-            ? mobileMovementScale
-            : desktopMovementScale;
+        let lastFrame = frameCount - 1;
 
 
         /*
@@ -461,27 +445,8 @@ export default function AboutMarkerExperience({
         let endY =
           0;
 
-
-        /*
-         * ======================================
-         * PUNTA EN VIEWPORT
-         * ======================================
-         */
-
-        const getMarkerTipViewportY =
-          () => {
-
-            const rect =
-              canvas.getBoundingClientRect();
-
-
-            return (
-              rect.top +
-              rect.height *
-                markerTipY
-            );
-          };
-
+        let compactTipOffset = 0;
+        let compactMarkerOffset = 0;
 
         /*
          * ======================================
@@ -539,15 +504,28 @@ export default function AboutMarkerExperience({
              * ==================================
              */
 
-            const tipViewportY =
-              getMarkerTipViewportY();
+            const compact = responsiveLayout.matches;
+            const requestedLastFrame = compact ? mobileLastFrame : desktopLastFrame;
+            lastFrame = gsap.utils.clamp(0, frameCount - 1, requestedLastFrame ?? frameCount - 1);
+            const canvasRect = canvas.getBoundingClientRect();
+            const centeredTipOffset =
+              (sticky.clientHeight - canvasRect.height) / 2 + canvasRect.height * markerTipY;
+            const heroStartY = compact && heroMarkerStart
+              ? heroMarkerStart.getBoundingClientRect().top - rootRect.top + canvasRect.height * markerTipY
+              : centeredTipOffset;
+
+            compactTipOffset = Math.min(centeredTipOffset, heroStartY);
+            compactMarkerOffset = compactTipOffset - centeredTipOffset;
+            const tipViewportY = compact
+              ? compactTipOffset
+              : sticky.getBoundingClientRect().top + centeredTipOffset;
 
 
             startY =
               gsap.utils.clamp(
                 0,
                 rootHeight,
-                tipViewportY
+                compact ? heroStartY : tipViewportY
               );
 
 
@@ -577,68 +555,45 @@ export default function AboutMarkerExperience({
               );
 
 
-            const canvasRect = canvas.getBoundingClientRect();
-            const SAFE_GUTTER = 24;
+            const safeGutter = compact ? 8 : 24;
+            const movementScale = compact ? mobileMovementScale : desktopMovementScale;
+            const maxHorizontalTravel = Math.max(
+              0,
+              (rootWidth - canvasRect.width) / 2 - safeGutter
+            );
 
-            const maxHorizontalTravel = Math.max(0, (rootWidth - canvasRect.width) / 2 - SAFE_GUTTER);
+            const getMarkerSide = (styles: CSSStyleDeclaration) => {
+              const side = styles.getPropertyValue("--marker-side").trim();
+              return side === "-1" ? -1 : side === "0" ? 0 : 1;
+            };
 
-            const rawAnchors:
-              MarkerAnchor[] =
-              elements
-                .map(
-                  (element) => {
+            const rawAnchors: MarkerAnchor[] = elements.flatMap((element, index) => {
+              const rect = element.getBoundingClientRect();
+              const top = rect.top - rootRect.top;
 
-                    const rect =
-                      element.getBoundingClientRect();
+              if (compact) {
+                const styles = getComputedStyle(element);
+                const side = getMarkerSide(styles);
+                const x = side * maxHorizontalTravel * movementScale;
+                const next = elements[index + 1];
+                const changesSide = next && side !== getMarkerSide(getComputedStyle(next));
+                const exitOffset = changesSide ? canvasRect.height * markerTipY : 0;
 
+                // El giro empieza cuando el cuerpo del marcador ya salió del bloque.
+                return [
+                  { y: top + (parseFloat(styles.paddingTop) || 0), x },
+                  { y: top + rect.height + exitOffset, x },
+                ];
+              }
 
-                    const y =
-                      (
-                        rect.top -
-                        rootRect.top
-                      ) +
-                      rect.height / 2;
+              const rawX = Number(element.dataset.markerX ?? 0);
+              const normalizedX = gsap.utils.clamp(-100, 100, Number.isFinite(rawX) ? rawX : 0);
 
-
-                        const rawX =
-                            Number(
-                                element.dataset.markerX ??
-                                0
-                            );
-
-
-                            /*
-                            * -100 → extremo izquierdo
-                            *    0 → centro
-                            * +100 → extremo derecho
-                            */
-
-                            const normalizedX =
-                            gsap.utils.clamp(
-                                -100,
-                                100,
-                                Number.isFinite(rawX)
-                                ? rawX
-                                : 0
-                            );
-
-
-                            /*
-                            * Ancho visual real del marker.
-                            */
-
-                            
-
-
-                            return {
-                              y, x:(normalizedX / 100) * maxHorizontalTravel * movementScale};
-                            }
-                )
-                .sort(
-                  (a, b) =>
-                    a.y -
-                    b.y
-                );
+              return [{
+                y: top + rect.height / 2,
+                x: (normalizedX / 100) * maxHorizontalTravel * movementScale,
+              }];
+            }).sort((a, b) => a.y - b.y);
 
 
             /*
@@ -965,10 +920,10 @@ export default function AboutMarkerExperience({
               root.getBoundingClientRect();
 
 
-            const tipViewportY =
-              canvasRect.top +
-              canvasRect.height *
-                markerTipY;
+            const compact = responsiveLayout.matches;
+            const tipViewportY = compact
+              ? sticky.getBoundingClientRect().top + compactTipOffset
+              : canvasRect.top + canvasRect.height * markerTipY;
 
 
             const tipInsideRootY =
@@ -1078,7 +1033,9 @@ export default function AboutMarkerExperience({
               {
                 x:
                   pathOffsetFromCenter -
-                  markerTipOffsetX
+                  markerTipOffsetX,
+                y: compact ? compactMarkerOffset + Math.max(0, startY - tipInsideRootY) : 0,
+                visibility: "visible"
               }
             );
           };
@@ -1247,6 +1204,7 @@ export default function AboutMarkerExperience({
 
     return () => {
       ctx.revert();
+      root.style.removeProperty("--about-marker-height-ratio");
     };
 
   }, [

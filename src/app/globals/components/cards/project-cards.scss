@@ -15,7 +15,7 @@
         }
       }
       .project-card__content{
-        h2{
+        h3{
           color: var(--color-secondary);
         }
       }
@@ -41,6 +41,7 @@
     }
     .project-card__content {
       padding: 0rem;
+      width: 100%;
       span{
         font-size: var(--size-2xs);
         text-transform: uppercase;
@@ -48,8 +49,8 @@
         margin-bottom: 0rem;
         color: var(--color-primary-light);
       }
-      h2{
-        font-size: var(--size-md);
+      h3{
+        font-size: calc((1 - var(--stack)) * var(--size-md) + var(--stack) * var(--size-lg));
         margin-bottom: 0px;
         color: var(--color-primary);
         transition: color 0.3s ease;
@@ -68,4 +69,37 @@
       }
     }
   }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 1024px) {
+
+  .card {
+    .project-card__link {
+      &:hover{
+        .project-card__thumb-wrapper{
+          img{
+            transform: scale(1);
+            filter: unset;
+          }
+        }
+        .project-card__content{
+          h3{
+            color: var(--color-primary);
+          }
+        }
+      }
+    }
+  }
+
 }

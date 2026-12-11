@@ -67,15 +67,14 @@
                     width: 100%;
                     height: 100%;
                     aspect-ratio: 1.5 / 1;
-                    border-radius: var(--radius) 0 0 var(--radius);
                     border-bottom-left-radius: 8vw;
-                    background-color: var(--color-gray);
+                    background: #9BB7CE;
+                    background: linear-gradient(190deg, rgba(155, 183, 206, 1) 0%, rgb(74, 89, 106) 100%);
                 }
                 img{
                     width: 100%;
                     height: 100%;
                     aspect-ratio: 1 / 1;
-                    border-radius: var(--radius) 0 0 var(--radius);
                     border-bottom-left-radius: 8vw;
                     opacity: 0;
                 }
@@ -112,7 +111,7 @@
         margin-top: var(--pad);
         padding-top: 0;
         padding-inline: var(--inline);
-        margin-bottom: calc(var(--pad));
+        margin-bottom: 0;
         //overflow: hidden;
         border-block: 1px solid rgb(from var(--color-primary) r g b / 0.2);
         .column__1{
@@ -226,13 +225,32 @@
         }
     }
 
+    .section__divisor{
+        padding-block: 0;
+        padding-inline: var(--inline);
+        font-size: 0;
+        background-color: var(--color-accent-dark);
+        .column__1{
+            .img__wrapper{
+                width: 100%;
+                height: auto;
+                img{
+                    width: 100%;
+                    height: 100%;
+                    aspect-ratio: 2.2 / 1;
+                    //filter: grayscale(1);
+                }
+            }
+        }
+    }
+
     .section__motivation{
-        padding-top: var(--pad);
+        padding-top: calc(var(--pad) * 1.5);
         padding-bottom: calc(var(--pad) * 1.5);
         .column__2{
             padding-left: var(--inline);
             .col__left{
-                --left: 55;
+                --left: 60;
                 justify-content: center;
                 .prefix{
                     color: var(--color-secondary);
@@ -242,17 +260,20 @@
                     p{
                         font-size: var(--size-3xl);
                         line-height: 1.3;
+                        font-weight: 500;
+                        color: var(--color-primary);
                     }
                 }
                 .post__description{
-                    //padding-right: calc((1 - var(--stack)) * 30% + var(--stack) * 0%);
+                    padding-right: calc((1 - var(--stack)) * 20% + var(--stack) * 0%);
                     p{
-                        font-size: var(--size-lg);
+                        font-size: var(--size-xl);
+                        line-height: 1.3;
                     }
                 }
             }
             .col__right{
-                --right: 45;
+                --right: 40;
                 align-items: flex-end;
                 .img__wrapper{
                     width: 100%;
@@ -273,13 +294,12 @@
 
     .section__team{
         height: auto;
-        padding-block: var(--pad);
+        padding-top: 0;
+        padding-bottom: var(--pad);
         padding-inline: var(--inline);
-        background-color: var(--color-secondary-dark);
+        
         .column__1{
-            &:first-child{
-                padding-bottom: calc((1 - var(--stack)) * 2rem + var(--stack) * 1.5rem);
-            }
+            
             .prefix{
                 color: var(--color-white);
             }
@@ -393,4 +413,103 @@
 
   pointer-events: none;
   user-select: none;
+}
+
+
+@media (max-width: 1024px) {
+    #About .about-marker-experience {
+        --about-marker-width: clamp(5rem, 14vw, 10rem);
+        --about-marker-lane: calc(var(--about-marker-width) + 1rem);
+        --about-marker-height-ratio: 1.2;
+        --about-marker-turn: calc(var(--about-marker-width) * max(1.65, var(--about-marker-height-ratio)) + 2rem);
+
+        .about-marker-experience__sticky {
+            height: 100dvh;
+        }
+
+        .about-marker-experience__marker {
+            visibility: hidden;
+        }
+
+        .about-marker-experience__canvas {
+            width: min(var(--about-marker-width), calc(80dvh / var(--about-marker-height-ratio)));
+            height: auto;
+        }
+
+        .about-marker-experience__stroke {
+            stroke-width: 4;
+        }
+
+        .section__intro,
+        .section__motivation .column__2 {
+            padding-inline: var(--inline) var(--about-marker-lane);
+        }
+
+        .section__hero .col__top,
+        .section__motivation .column__2 {
+            .col__left,
+            .col__right {
+                flex-basis: 100%;
+            }
+        }
+
+        .section__hero {
+            --marker-side: 0;
+            margin-bottom: max(var(--pad), var(--about-marker-turn));
+        }
+
+        .section__hero .col__top {
+            padding-inline: var(--inline);
+            gap: clamp(1.5rem, 4vw, 3rem);
+
+            .col__left {
+                padding-left: 0;
+
+                .content__wrapper {
+                    height: auto;
+                    gap: clamp(1.5rem, 4vw, 3rem);
+                }
+            }
+        }
+
+        .section__intro .column__1 {
+            padding-right: 0;
+        }
+
+        .section__numbers,
+        .section__divisor {
+            --marker-side: -1;
+            padding-inline: var(--about-marker-lane) var(--inline);
+        }
+
+        .section__numbers {
+            margin-top: max(var(--pad), var(--about-marker-turn));
+
+            .column__1 ul.cold__numbers__list li {
+                padding-block: clamp(1.5rem, 5vw, 3rem);
+                gap: 1rem;
+
+                .data__text__wrapper {
+                    flex-wrap: wrap;
+                    gap: 0.5rem;
+
+                    h4 {
+                        font-size: clamp(2.5rem, 7vw, 4.25rem);
+                    }
+                }
+
+                .data__text__value p {
+                    font-size: var(--size-md);
+                }
+            }
+        }
+
+        .section__motivation {
+            padding-top: max(calc(var(--pad) * 1.5), var(--about-marker-turn));
+
+            .column__2 .col__right .img__wrapper {
+                padding-right: 0;
+            }
+        }
+    }
 }
