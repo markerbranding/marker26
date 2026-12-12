@@ -6,7 +6,7 @@
         z-index: 1;
         padding-top: calc((1 - var(--stack)) * calc(60px + 6vh) + var(--stack) * calc(60px + 4rem));
         padding-inline: var(--inline);
-        padding-bottom: 0;
+        padding-bottom: var(--pad);
         .column__2{
             .col__left{
                 --left: 55;
@@ -41,6 +41,7 @@
         padding-top: calc((1 - var(--stack)) * 6rem + var(--stack) * 4rem);
         padding-inline: var(--inline);
         padding-bottom: var(--pad);
+        background-color: rgb(from var(--color-gray) r g b / 0.5);
         .column__2{
             .col__left{
                 --left: 40;
@@ -108,9 +109,9 @@
                             color: var(--color-primary);
                             font-size: var(--size-xs);
                             padding: calc((1 - var(--stack)) * 0.9rem + var(--stack) * 0.5rem);
-                            border: 1px solid #00000040;
-                            border-radius: 10px;
-                            background-color: #ffffff6d;
+                            border: 1px solid #00000015;
+                            //border-radius: 0px;
+                            background-color: #ffffff9a;
                             transition: background-color 0.2s ease, border-color 0.2s ease;
                             &:focus {
                                 border-color: var(--color-secondary);
@@ -125,9 +126,9 @@
                             color: var(--color-primary);
                             font-size: var(--size-xs);
                             padding: calc((1 - var(--stack)) * 0.9rem + var(--stack) * 0.5rem);
-                            border: 1px solid #00000040;
-                            border-radius: 8px;
-                            background-color: #ffffff6d;
+                            border: 1px solid #00000015;
+                            //border-radius: 8px;
+                            background-color: #ffffff9a;
                             transition: background-color 0.2s ease, border-color 0.2s ease;
                             &:focus {
                                 border-color: var(--color-secondary);
@@ -142,9 +143,9 @@
                             color: var(--color-primary);
                             font-size: var(--size-xs);
                             padding: calc((1 - var(--stack)) * 0.9rem + var(--stack) * 0.5rem);
-                            border: 1px solid #00000040;
-                            border-radius: 8px;
-                            background-color: #ffffff6d;
+                            border: 1px solid #00000015;
+                            //border-radius: 8px;
+                            background-color: #ffffff9a;
                             transition: background-color 0.2s ease, border-color 0.2s ease;
                             &:focus {
                                 border-color: var(--color-secondary);
@@ -233,7 +234,7 @@
     .section__faq{
         padding-inline: var(--inline);
         padding-bottom: var(--pad);
-        background-color: rgb(from var(--color-gray) r g b / 0.5);
+        //background-color: rgb(from var(--color-gray) r g b / 0.5);
         .column__2{
             .col__left{
                 --left: 40;

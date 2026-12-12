@@ -160,11 +160,11 @@
       width: 100%;
       display: flex;
       flex-direction: column;
-      gap: var(--gap);
+      gap: calc((1 - var(--stack)) * 1.5rem + var(--stack) * 1rem);
       .project__gallery-row {
         width: 100%;
         display: grid;
-        gap: var(--gap);
+        gap: calc((1 - var(--stack)) * 1.5rem + var(--stack) * 1rem);
         .project__gallery-item {
           width: 100%;
           overflow: hidden;
@@ -173,7 +173,7 @@
             width: 100%;
             height: auto;
             aspect-ratio: unset;
-            border-radius: var(--radius);
+            //border-radius: var(--radius);
           }
         }
         &.project__gallery-row--full {

@@ -9,8 +9,9 @@
     cursor: pointer;
     &:hover{
       .project-card__thumb-wrapper{
+        transform: scale(0.95);
         img{
-          transform: scale(1.08);
+          transform: scale(1.2);
           filter: brightness(0.5);
         }
       }
@@ -31,6 +32,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      transition: transform 0.3s ease-in-out;
       img {
         height: 100%;
         width: 100%;
@@ -88,6 +90,7 @@
     .project-card__link {
       &:hover{
         .project-card__thumb-wrapper{
+          transform: scale(1);
           img{
             transform: scale(1);
             filter: unset;

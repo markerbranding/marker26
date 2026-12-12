@@ -4,6 +4,7 @@ import {
   type ReactNode,
   useCallback,
   useEffect,
+  useId,
   useRef,
   useState
 } from "react";
@@ -60,6 +61,7 @@ export default function AboutMarkerExperience({
   markerTipX = 0.492,
   markerTipY = 0.96
 }: Props) {
+  const inkPatternId = useId();
 
   /*
    * ==========================================
@@ -1247,6 +1249,30 @@ export default function AboutMarkerExperience({
         preserveAspectRatio="none"
         aria-hidden="true"
       >
+        <defs>
+          <pattern
+            id={inkPatternId}
+            patternUnits="userSpaceOnUse"
+            width="13"
+            height="17"
+            patternTransform="rotate(17)"
+          >
+            <path
+              fill="#b51e1e"
+              fillRule="evenodd"
+              d="M0 0h13v17H0z
+                 M1 2.2l.7-.6.5 3-.7 1.1z
+                 M5.5 1l.7.3-.2 2.1-.6-.3z
+                 M9.7 3.4l.8.2-.6 3.8-.6-.6z
+                 M3.3 7l.9-.3-.3 3.6-.8.5z
+                 M7.3 7.8l.7-.6.2 2.4-.7.4z
+                 M11.4 9.8l.7-.2-.5 2.8-.7.4z
+                 M1.2 12.7l.6-.3.5 2.3-.8.7z
+                 M5.8 12.4l.7-.2-.2 4-.7-.5z
+                 M9 14.3l1-.6-.1 1.6-.8.4z"
+            />
+          </pattern>
+        </defs>
 
         <path
           ref={guidePathRef}
@@ -1257,6 +1283,7 @@ export default function AboutMarkerExperience({
         <path
           ref={strokePathRef}
           className="about-marker-experience__stroke"
+          stroke={`url(#${inkPatternId}) #b51e1e`}
         />
 
       </svg>

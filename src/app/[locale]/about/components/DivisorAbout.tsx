@@ -50,7 +50,7 @@ export default function DivisorAbout() {
   }, [gsap]);
 
   return (
-    <section className="section__divisor" ref={rootRef} data-marker-x="10">
+    <section className="section__divisor" ref={rootRef} data-marker-x="-30">
         <div className="column__1">
             <div className="img__wrapper">
                 <Image

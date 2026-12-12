@@ -50,6 +50,19 @@ export default function ContactPageSection() {
           </div>
         </div>
       </section>
+
+      <section className="section__map">
+        <div className="column__1">
+          <GoogleMap
+            lat={21.036468953204736}
+            lng={-89.59254426409605}
+            zoom={15}
+            markerWidth={50}
+            markerHeight={50}
+            markerSrc="/icons/map/marker.svg"
+          />
+        </div>
+      </section>
       
       <section className="section__faq">
         <div className="column__2">
@@ -68,18 +81,7 @@ export default function ContactPageSection() {
         </div>
       </section>
 
-      <section className="section__map">
-        <div className="column__1">
-          <GoogleMap
-            lat={21.036468953204736}
-            lng={-89.59254426409605}
-            zoom={15}
-            markerWidth={50}
-            markerHeight={50}
-            markerSrc="/icons/map/marker.svg"
-          />
-        </div>
-      </section>
+      
 
     </main>
   );

@@ -29,7 +29,7 @@
     .icon__wrapper{
         background-color: var(--color-white);
         position: absolute;
-        right: 0.8rem;
+        right: calc((1 - var(--stack)) * 0.8rem + var(--stack) * 0.2rem);
         width: calc((1 - var(--stack)) * 1.6rem + var(--stack) * 1.4rem);
         border-radius: 100px;
         height: auto;

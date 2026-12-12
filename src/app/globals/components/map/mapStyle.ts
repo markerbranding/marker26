@@ -1,17 +1,10 @@
-const mapStyle: google.maps.MapTypeStyle[] = 
-[
+const mapStyle: google.maps.MapTypeStyle[] = [
     {
         "featureType": "all",
         "elementType": "labels.text.fill",
         "stylers": [
             {
-                "saturation": 36
-            },
-            {
-                "color": "#000000"
-            },
-            {
-                "lightness": 40
+                "color": "#636c70"
             }
         ]
     },
@@ -23,10 +16,7 @@ const mapStyle: google.maps.MapTypeStyle[] =
                 "visibility": "on"
             },
             {
-                "color": "#000000"
-            },
-            {
-                "lightness": 16
+                "color": "#131719"
             }
         ]
     },
@@ -44,10 +34,7 @@ const mapStyle: google.maps.MapTypeStyle[] =
         "elementType": "geometry.fill",
         "stylers": [
             {
-                "color": "#000000"
-            },
-            {
-                "lightness": 20
+                "color": "#1c2225"
             }
         ]
     },
@@ -56,10 +43,7 @@ const mapStyle: google.maps.MapTypeStyle[] =
         "elementType": "geometry.stroke",
         "stylers": [
             {
-                "color": "#000000"
-            },
-            {
-                "lightness": 17
+                "color": "#30383c"
             },
             {
                 "weight": 1.2
@@ -71,10 +55,7 @@ const mapStyle: google.maps.MapTypeStyle[] =
         "elementType": "geometry",
         "stylers": [
             {
-                "color": "#000000"
-            },
-            {
-                "lightness": 20
+                "color": "#161a1c"
             }
         ]
     },
@@ -83,10 +64,7 @@ const mapStyle: google.maps.MapTypeStyle[] =
         "elementType": "geometry",
         "stylers": [
             {
-                "color": "#000000"
-            },
-            {
-                "lightness": 21
+                "color": "#1c2225"
             }
         ]
     },
@@ -95,10 +73,7 @@ const mapStyle: google.maps.MapTypeStyle[] =
         "elementType": "geometry.fill",
         "stylers": [
             {
-                "color": "#000000"
-            },
-            {
-                "lightness": 17
+                "color": "#293135"
             }
         ]
     },
@@ -107,10 +82,7 @@ const mapStyle: google.maps.MapTypeStyle[] =
         "elementType": "geometry.stroke",
         "stylers": [
             {
-                "color": "#000000"
-            },
-            {
-                "lightness": 29
+                "color": "#333d41"
             },
             {
                 "weight": 0.2
@@ -122,10 +94,7 @@ const mapStyle: google.maps.MapTypeStyle[] =
         "elementType": "geometry",
         "stylers": [
             {
-                "color": "#000000"
-            },
-            {
-                "lightness": 18
+                "color": "#242c30"
             }
         ]
     },
@@ -134,10 +103,7 @@ const mapStyle: google.maps.MapTypeStyle[] =
         "elementType": "geometry",
         "stylers": [
             {
-                "color": "#000000"
-            },
-            {
-                "lightness": 16
+                "color": "#20272a"
             }
         ]
     },
@@ -146,10 +112,7 @@ const mapStyle: google.maps.MapTypeStyle[] =
         "elementType": "geometry",
         "stylers": [
             {
-                "color": "#000000"
-            },
-            {
-                "lightness": 19
+                "color": "#232a2d"
             }
         ]
     },
@@ -158,14 +121,24 @@ const mapStyle: google.maps.MapTypeStyle[] =
         "elementType": "geometry",
         "stylers": [
             {
-                "color": "#000000"
-            },
-            {
-                "lightness": 17
+                "color": "#101416"
             }
         ]
+    },
+    {
+        "featureType": "road",
+        "elementType": "labels.text.fill",
+        "stylers": [
+            { "color": "#51595b" }
+        ]
+    },
+    {
+        "featureType": "administrative.neighborhood",
+        "elementType": "labels.text.fill",
+        "stylers": [
+            { "color": "#51595b" }
+        ]
     }
-]
-;
+];
 
 export default mapStyle;

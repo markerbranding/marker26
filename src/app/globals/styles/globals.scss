@@ -461,6 +461,10 @@ body.dark{
     flex-direction: column;
     gap: 10px;
   }
+
+  .btn__wrapper {
+    width: fit-content !important;
+  }
 }
 
 

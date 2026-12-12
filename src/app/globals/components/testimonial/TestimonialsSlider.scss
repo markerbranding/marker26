@@ -23,8 +23,8 @@
         display: flex;
         gap: calc((1 - var(--stack)) * 2rem + var(--stack) * 1.6rem);
         .btn__arrow{
-          width: calc((1 - var(--stack)) * 2.8rem + var(--stack) * 2.3rem);
-          height: calc((1 - var(--stack)) * 2.8rem + var(--stack) * 2.3rem);
+          width: calc((1 - var(--stack)) * 2.8rem + var(--stack) * 2rem);
+          height: calc((1 - var(--stack)) * 2.8rem + var(--stack) * 2rem);
           aspect-ratio: 1 / 1;
           display: flex;
           align-items: center;
@@ -63,7 +63,7 @@
     ul.splide__pagination{
       position: relative;
       bottom: 0;
-      margin-top: 3rem;
+      margin-top: calc((1 - var(--stack)) * 3rem + var(--stack) * 1rem);
       li{
         .splide__pagination__page{
           

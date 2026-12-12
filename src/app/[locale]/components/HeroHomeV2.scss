@@ -116,13 +116,12 @@
 
 @media (max-width: 1024px) {
     .section__hero-v2 {
-        --hero-video-width: 90%;
-
+        --hero-video-width: 100%;
         min-height: 0;
 
         .hero-v2__content {
             min-height: 0;
-            padding-inline: calc((100% - var(--hero-video-width)) / 2);
+            padding-inline: 5%;
             padding-bottom: clamp(1.5rem, 5svh, 3rem);
 
             .hero-v2__main,
@@ -166,20 +165,18 @@
             position: relative;
             inset: auto;
             width: 100%;
+            background-color: var(--color-primary-dark);
 
 
             .hero-v2__media-sticky {
                 position: relative;
                 height: auto;
-                aspect-ratio: 16 / 9;
-
                 .hero-v2__video-frame {
                     position: relative;
                     inset: auto;
                     height: auto;
                     aspect-ratio: 16 / 9;
-                    margin-inline: auto;
-                    transform-origin: center top;
+                    will-change: auto;
 
                     video {
                         position: absolute;

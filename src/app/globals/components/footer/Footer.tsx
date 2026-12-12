@@ -35,7 +35,7 @@ export default function Footer() {
 
     const media = gsap.matchMedia();
 
-    media.add("(min-width: 1024px)", () => {
+    media.add("(width > 1024px)", () => {
       gsap.fromTo(
         footerInner,
         {

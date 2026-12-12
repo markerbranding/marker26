@@ -15,7 +15,6 @@ export default function HeroHomeV2() {
   const t = useTranslations("Home");
 
   const rootRef = useRef<HTMLElement | null>(null);
-  const mediaTrackRef = useRef<HTMLDivElement | null>(null);
   const videoFrameRef = useRef<HTMLDivElement | null>(null);
   const titleRef = useRef<HTMLDivElement | null>(null);
   const descriptionRef = useRef<HTMLDivElement | null>(null);
@@ -25,19 +24,24 @@ export default function HeroHomeV2() {
 
   useIsomorphicLayoutEffect(() => {
     const root = rootRef.current;
-    const mediaTrack = mediaTrackRef.current;
     const videoFrame = videoFrameRef.current;
     const title = titleRef.current;
     const description = descriptionRef.current;
     const video = videoRef.current;
 
-    if (!root || !mediaTrack || !videoFrame || !title || !description || !video) return;
+    if (!root || !videoFrame || !title || !description || !video) return;
 
-    const rootStyles = getComputedStyle(root);
-    const lightBg = rootStyles.getPropertyValue("--color-initial").trim();
-    const darkBg = rootStyles.getPropertyValue("--color-primary-dark").trim();
+    const videoMedia = window.matchMedia(tabletQuery);
+    const reloadVideo = () => video.load();
+    videoMedia.addEventListener("change", reloadVideo);
 
-    const ctx = gsap.context(() => {
+    const media = gsap.matchMedia(root);
+
+    media.add("(width > 1024px)", () => {
+      const rootStyles = getComputedStyle(root);
+      const lightBg = rootStyles.getPropertyValue("--color-initial").trim();
+      const darkBg = rootStyles.getPropertyValue("--color-primary-dark").trim();
+
       // La entrada vive en los elementos interiores para que el scroll
       // pueda animar sus contenedores de forma independiente.
       gsap.timeline({defaults: {ease: "power3.out"}})
@@ -46,31 +50,13 @@ export default function HeroHomeV2() {
         .from(".v2__buttons", {opacity: 0, y: 20, duration: 0.7}, "-=0.5")
         .from(".hero-v2__description", {opacity: 0, y: 25, duration: 0.8}, "-=0.45")
         .from(videoFrame, {opacity: 0, scale: 0.92, duration: 1.1}, "-=0.75");
-    }, root);
-
-    const media = gsap.matchMedia();
-    let previousTablet: boolean | undefined;
-
-    media.add({
-      viewport: "(min-width: 0px)",
-      tablet: tabletQuery,
-      mobile: "(max-width: 768px)",
-    }, ({conditions}) => {
-      const tablet = Boolean(conditions?.tablet);
-      const mobile = Boolean(conditions?.mobile);
-
-      if (previousTablet !== undefined && previousTablet !== tablet) {
-        // Vuelve a evaluar los <source> cuando cambia el formato del video.
-        video.load();
-      }
-      previousTablet = tablet;
 
       const scrollTl = gsap.timeline({
         defaults: {ease: "none"},
         scrollTrigger: {
-          trigger: tablet ? mediaTrack : root,
-          start: tablet ? "clamp(top 90%)" : "top 70px",
-          end: tablet ? "top 20%" : "bottom bottom",
+          trigger: root,
+          start: "top 70px",
+          end: "bottom bottom",
           scrub: true,
           invalidateOnRefresh: true,
         },
@@ -83,22 +69,19 @@ export default function HeroHomeV2() {
         videoFrame,
         {
           width: () => frameSize("--hero-video-width"),
-          ...(!tablet && {height: () => frameSize("--hero-video-height")}),
+          height: () => frameSize("--hero-video-height"),
         },
-        {width: "100%", ...(!tablet && {height: "100svh"}), duration: 1},
+        {width: "100%", height: "100svh", duration: 1},
         0
       );
-
-      const blur = mobile ? "blur(0px)" : tablet ? "blur(3px)" : "blur(5px)";
 
       scrollTl.fromTo(
         description,
         {opacity: 1, x: 0, y: 0, filter: "blur(0px)"},
         {
           opacity: 0,
-          x: mobile ? 0 : tablet ? -64 : -200,
-          y: mobile ? -16 : 0,
-          filter: blur,
+          x: -200,
+          filter: "blur(5px)",
           duration: 0.3,
           immediateRender: false,
           ease: "power3.inOut",
@@ -111,9 +94,9 @@ export default function HeroHomeV2() {
         {opacity: 1, x: 0, y: 0, filter: "blur(0px)"},
         {
           opacity: 0,
-          x: tablet ? 0 : -20,
-          y: mobile ? -24 : tablet ? -70 : -150,
-          filter: blur,
+          x: -20,
+          y: -150,
+          filter: "blur(5px)",
           duration: 0.3,
           immediateRender: false,
         },
@@ -130,7 +113,7 @@ export default function HeroHomeV2() {
 
     return () => {
       media.revert();
-      ctx.revert();
+      videoMedia.removeEventListener("change", reloadVideo);
     };
   }, [gsap]);
 
@@ -191,7 +174,7 @@ export default function HeroHomeV2() {
           VIDEO STICKY
       ========================== */}
 
-      <div className="hero-v2__media-track" ref={mediaTrackRef}>
+      <div className="hero-v2__media-track">
         <div className="hero-v2__media-sticky">
           <div
             className="hero-v2__video-frame"

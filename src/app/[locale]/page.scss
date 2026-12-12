@@ -99,7 +99,7 @@
         position: relative;
         overflow: hidden;
         z-index: 1;
-        padding-top: calc((1 - var(--stack)) * 16vh + var(--stack) * 6rem);
+        padding-top: calc((1 - var(--stack)) * 16vh + var(--stack) * 4rem);
         padding-bottom: calc((1 - var(--stack)) * 8vh + var(--stack) *3rem);
         padding-inline: var(--inline);
         background-color: var(--color-primary-dark);
@@ -206,7 +206,8 @@
     .section__clients{
         background-color: var(--color-primary-dark);
         padding-inline: var(--inline);
-        padding-block: var(--pad);
+        padding-top: var(--pad);
+        padding-bottom: calc((1 - var(--stack)) * var(--pad) + var(--stack) * 0rem);
         .bg{
             position: absolute;
             width: 100%;

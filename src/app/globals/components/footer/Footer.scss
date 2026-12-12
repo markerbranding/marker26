@@ -21,19 +21,16 @@
   color: #15171d;
   font-size: var(--size-sm);
   z-index: 0;
-  bottom: 0;
   width: 100%;
   height: auto;
   overflow: hidden;
-  position: sticky;
-  bottom: 0px;
+  position: relative;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   align-items: stretch;
   .footer__inner {
     width: 100%;
-    will-change: transform;
     display: flex;
     flex-direction: column;
     align-items: stretch;
@@ -328,12 +325,15 @@
 
 
 
-@media only screen and (max-width: 1024px) {
+@media (width > 1024px) {
+  .footer {
+    position: sticky;
+    bottom: 0;
 
-  .footer{
-    position: relative;
+    .footer__inner {
+      will-change: transform;
+    }
   }
-
 }
 
 
