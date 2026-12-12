@@ -107,20 +107,20 @@ export default function Nav() {
    */
   useEffect(() => {
     const handleScroll = () => {
-      const current = window.scrollY;
+      const scroller = document.scrollingElement ?? document.documentElement;
+      const maxScroll = Math.max(0, scroller.scrollHeight - scroller.clientHeight);
+      const current = Math.min(maxScroll, Math.max(0, window.scrollY));
       const diff = current - lastScrollY.current;
 
-      if (current < 80) {
+      if (isOpen || current < 80) {
+        setIsHidden(false);
+      } else if (diff > 5) {
+        setIsHidden(true);
+        setIsLangOpen(false);
+      } else if (diff < -5) {
         setIsHidden(false);
       } else {
-        if (diff > 5) {
-          setIsHidden(true);
-          setIsLangOpen(false);
-        }
-
-        if (diff < -5) {
-          setIsHidden(false);
-        }
+        return;
       }
 
       lastScrollY.current = current;
@@ -133,12 +133,12 @@ export default function Nav() {
     return () => {
       window.removeEventListener("scroll", handleScroll);
     };
-  }, []);
+  }, [isOpen]);
 
   return (
     <header
       className={`site__header ${
-        isHidden ? "site__header--hidden" : ""
+        isHidden && !isOpen ? "site__header--hidden" : ""
       }`}
     >
       <nav>
@@ -265,6 +265,7 @@ export default function Nav() {
             setIsOpen((prev) => !prev)
           }
           aria-label="Abrir menú"
+          aria-expanded={isOpen}
         >
           <span />
           <span />

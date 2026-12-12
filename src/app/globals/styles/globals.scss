@@ -81,6 +81,7 @@
 @media (max-width: 1024px) {
   :root {
     --stack: 1;
+    --inline: 1rem;
   }
 }
 
@@ -446,6 +447,15 @@ body.dark{
 
 /*  Tableta  */
 @media only screen and (max-width: 1024px) {
+  html {
+    overflow: visible;
+  }
+
+  .btn__wa {
+    bottom: max(4rem, calc(env(safe-area-inset-bottom, 0px) + 1rem));
+    right: max(1rem, env(safe-area-inset-right, 0px));
+  }
+
   :root{
     --radius: 15px;
     --grid3: repeat(3, 1fr);

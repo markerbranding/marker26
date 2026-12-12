@@ -1,7 +1,7 @@
 // app/[locale]/layout.tsx
 import "@/app/globals/styles/globals.scss";
 import type { ReactNode } from "react";
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { NextIntlClientProvider } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -18,6 +18,12 @@ import WAButton from "../globals/components/nav/WhatsApp";
 export const metadata: Metadata = {
   title: "Marker",
   description: "Marker branding, marketing y web",
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
 };
 
 const myFont = localFont({

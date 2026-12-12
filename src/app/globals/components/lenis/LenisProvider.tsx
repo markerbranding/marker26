@@ -31,6 +31,7 @@ export default function LenisProvider({children}: LenisProviderProps) {
 
   useEffect(() => {
     if (typeof window === "undefined") return;
+    const desktopPointer = window.matchMedia("(width > 1024px) and (pointer: fine)");
 
     function startLenis() {
       if (lenisRef.current) return; // Ya está activo
@@ -67,25 +68,19 @@ export default function LenisProvider({children}: LenisProviderProps) {
       setLenis(null);
     }
 
-    // Activar/desactivar según resolución
-    function handleResize() {
-      const isDesktop = window.innerWidth > 1024;
-
-      if (isDesktop) {
+    function syncLenis() {
+      if (desktopPointer.matches) {
         startLenis();
       } else {
         stopLenis();
       }
     }
 
-    // Ejecutar al cargar
-    handleResize();
-
-    // Escuchar cambios de tamaño
-    window.addEventListener("resize", handleResize);
+    syncLenis();
+    desktopPointer.addEventListener("change", syncLenis);
 
     return () => {
-      window.removeEventListener("resize", handleResize);
+      desktopPointer.removeEventListener("change", syncLenis);
       stopLenis();
     };
   }, []);

@@ -325,6 +325,14 @@
 
 
 
+@media (max-width: 1024px) {
+  .footer {
+    padding-left: max(var(--inline), env(safe-area-inset-left, 0px));
+    padding-right: max(var(--inline), env(safe-area-inset-right, 0px));
+    padding-bottom: env(safe-area-max-inset-bottom, env(safe-area-inset-bottom, 0px));
+  }
+}
+
 @media (width > 1024px) {
   .footer {
     position: sticky;
