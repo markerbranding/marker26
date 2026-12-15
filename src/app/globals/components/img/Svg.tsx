@@ -330,6 +330,12 @@ const Svg = ({ variant, ...props }: Props) => {
           </g>
         </svg>
       );
+    case "Cross":
+      return (
+        <svg viewBox="0 0 16 16" fill="none" {...props}>
+          <path d="m4 4 8 8m0-8-8 8" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+        </svg>
+      );
     case "plus":
       return (
         <svg

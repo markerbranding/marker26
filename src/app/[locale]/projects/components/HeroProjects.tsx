@@ -2,6 +2,7 @@
 
 import {useRef} from "react";
 import {useTranslations} from "next-intl";
+import {prepareHeroIntro} from "@/app/globals/lib/heroIntro";
 import {useGsapCore} from "@/app/globals/lib/gsapClient";
 import {useIsomorphicLayoutEffect} from "@/app/globals/hooks/useIsomorphicLayoutEffect";
 
@@ -11,7 +12,7 @@ export default function HeroProjects() {
     const {gsap} = useGsapCore();
 
   useIsomorphicLayoutEffect(() => {
-    if (!rootRef.current) return;
+    if (!rootRef.current || !prepareHeroIntro(rootRef.current)) return;
 
     const ctx = gsap.context(() => {
         gsap.from(".hero__title", {
@@ -34,10 +35,10 @@ export default function HeroProjects() {
   }, [gsap]);
 
   return (
-    <section className="section__hero" ref={rootRef}>
+    <section className="section__hero" ref={rootRef} data-hero-intro="all">
       <div className="column__1 col__top">
-        <h1 className="hero__title">{t("heroTitle")}</h1>
-        <h2 className="hero__subtitle">{t("heroSubtitle")}</h2>
+        <h1 className="hero__title" data-hero-intro-item>{t("heroTitle")}</h1>
+        <h2 className="hero__subtitle" data-hero-intro-item>{t("heroSubtitle")}</h2>
       </div>
     </section>
   );

@@ -2,6 +2,7 @@
 
 import {useRef} from "react";
 import {useTranslations, useLocale} from "next-intl";
+import {prepareHeroIntro} from "@/app/globals/lib/heroIntro";
 import {useGsapCore} from "@/app/globals/lib/gsapClient";
 import {useIsomorphicLayoutEffect} from "@/app/globals/hooks/useIsomorphicLayoutEffect";
 import AnimatedButton from "@/app/globals/components/buttons/AnimatedButton";
@@ -11,10 +12,10 @@ export default function HeroContact() {
   const rootRef = useRef<HTMLElement | null>(null);
   const locale = useLocale();
 
-  const {gsap, ScrollTrigger} = useGsapCore();
+  const {gsap} = useGsapCore();
 
   useIsomorphicLayoutEffect(() => {
-    if (!rootRef.current) return;
+    if (!rootRef.current || !prepareHeroIntro(rootRef.current)) return;
 
     const ctx = gsap.context(() => {
 
@@ -49,17 +50,17 @@ export default function HeroContact() {
   }, [gsap]);
 
   return (
-    <section className="section__hero" ref={rootRef}>
+    <section className="section__hero" ref={rootRef} data-hero-intro="all">
         <div className="column__2">
             <div className="col__left">
-                <h1 className="hero__title">
+                <h1 className="hero__title" data-hero-intro-item>
                     {t("heroTitle")}
                 </h1>
 
-                <h2 className="hero__subtitle">
+                <h2 className="hero__subtitle" data-hero-intro-item>
                     {t("heroSubtitle")}
                 </h2>
-                <div className="btn__wrapper">
+                <div className="btn__wrapper" data-hero-intro-item>
                     <AnimatedButton
                         label={t("heroCta1")}
                         href={`/${locale}/quote/`}

@@ -312,46 +312,399 @@
     "titleYear": "Inicio del proyecto",
     "titleChallenge": "Qué necesitaba resolverse",
     "titleSolution": "Proceso creativo",
+    "aboutProjectLabel": "Sobre el proyecto",
+    "projectSector": "Sector",
+    "projectDisciplines": "Disciplinas",
+    "projectYear": "Año",
+    "projectLogo": "Logotipo de {client}",
+    "disciplineLabels": {
+      "brand-strategy": "Estrategia de marca",
+      "naming": "Naming",
+      "logo-design": "Diseño de logotipo",
+      "visual-identity": "Identidad visual",
+      "web-design": "Diseño web",
+      "corporate-website": "Sitio web corporativo",
+      "ecommerce": "Comercio electrónico",
+      "landing-page": "Landing page",
+      "web-development": "Desarrollo web",
+      "signage": "Diseño de señalización",
+      "social-media-design": "Diseño para redes sociales"
+    },
     "suhissa": {
       "category": "Branding",
       "sector": "Industrial",
       "client": "Suhissa",
       "cardDescription": "Rebranding para una empresa del sector tecnológico hidráulico",
-      "title": "Estrategia de marca y rebranding",
-      "description": "Suhissa es una empresa líder a nivel nacional en la implementación de tecnologías para la medición de flujos, con 15 años de servicio continuo, encargada de la asesoría y elaboración de proyectos de ingeniería hidráulica, integrando productos y servicios para brindar soluciones innovadoras en el manejo de las aguas nacionales y procesos industriales.",
-      "weDo": ["Rediseño de logo", "Identidad corporativa"],
-      "challenge": [
-        "A pesar de ser una empresa enfocada a brindar soluciones tecnológicas para el sector industrial a nivel nacional, con un alcance importante y clientes que son referencia en sus respectivos mercados, Suhissa seguía recibiendo llamadas de particulares por error, buscando piezas a granel para sus instalaciones en casa, servicio que no era parte de su oferta.",
-        "La razón de que se diera esta confusión, radicaba principalmente en que su mensaje no era del todo claro, era general y ambiguo. Era necesario una reestructuración en su comunicación, tanto en el fondo como en la forma."
-        ],
-      "solution": [
-        "Al comienzo del proceso de investigación, el logo original - una representación figurativa de una gota - nunca formó parte de aquello que sufriría alguna modificación o actualización, sin embargo, conforme se avanzaba en la estrategia, resultaba cada vez mas evidente que este no representaba aquello que hacían de Suhissa especial. Su aporte no era el agua, sino la medición de esta a través de tecnología en software y hardware, así como válvulas y precisión telemétrica.",
-        "El problema fue más evidente cuando decidimos usar su logo original sobre un garrafón de agua o una lavandería, a modo de ejemplo de como no estaba enfocado en lo que ellos realmente hacían, pues ese logo podría funcionar bien en los dos ejemplos anteriores.",
-        "Lo importante era representar en primer lugar a la tecnología detrás para la medición del agua, por tal motivo se abstraen conceptos como los sistemas de medición (código) y telemetría, el mundo como medio donde se mide, la sonrisa de un buen servicio ofrecido, fortaleza detectada durante el proceso de investigación, y como elemento secundario pero aún relevante, la gota de agua. Con estos 4 elementos se crea un nuevo logo, desde donde se extiende para dar lugar a una identidad moderna, tecnológica y sobre todo, industrial."
-        ],
-      "metaTitle": "Estrategia de marca para Suhissa",
-      "metaDescription": "Proyecto de identidad y sistema visual para Marker."
+      "disciplines": [
+        "Estrategia de marca",
+        "Diseño de logo",
+        "Identidad visual"
+      ],
+      "description": "Desarrollamos una estrategia de marca y una nueva identidad visual para Suhissa, empresa especializada en ingeniería hidráulica, con el objetivo de comunicar su perfil tecnológico y consolidar su posicionamiento dentro del sector industrial.",
+      "concepts": {
+        "systems": "Sistemas",
+        "world": "Mundo",
+        "service": "Servicio",
+        "water": "Agua"
+      },
+      "editorial": {
+        "concept": "Durante el proceso de investigación identificamos que el verdadero diferenciador de Suhissa no radicaba en el agua, sino en la tecnología que permite medirla. Este hallazgo dio origen al replanteamiento de su identidad visual.",
+        "identity": "El nuevo símbolo reúne cuatro conceptos: los sistemas de medición, el mundo como ámbito de aplicación, la vocación de servicio y el agua. De su integración surge un lenguaje visual de carácter tecnológico e industrial."
+      },
+      "aboutProject": [
+        "Suhissa es una empresa mexicana especializada en tecnologías para la medición de flujos y el desarrollo de soluciones de ingeniería hidráulica para el sector industrial.",
+        "A pesar de su trayectoria y alcance nacional, existía una desconexión entre la especialización de la empresa y la percepción de su marca. Su comunicación generaba confusión, llegando a atraer solicitudes de particulares que buscaban productos para instalaciones domésticas, ajenos a su oferta de servicios.",
+        "Durante el proceso de investigación identificamos que su identidad visual, representada por una gota de agua, contribuía a esta percepción. Aunque su rediseño no estaba contemplado inicialmente, el análisis reveló la necesidad de reconsiderar el símbolo desde su significado.",
+        "El verdadero valor de Suhissa no radica en el agua, sino en la tecnología que permite medirla, monitorearla y gestionarla con precisión.",
+        "A partir de este hallazgo desarrollamos un símbolo que integra referencias a los sistemas de medición y telemetría, el mundo como ámbito de aplicación, la vocación de servicio y el agua como elemento de continuidad con la identidad anterior.",
+        "El resultado es una identidad de carácter tecnológico e industrial, concebida para comunicar con mayor claridad la especialización de Suhissa y reflejar la naturaleza de las soluciones que ofrece."
+      ],
+      "metaTitle": "Suhissa — Estrategia de marca y rebranding | Marker",
+      "metaDescription": "Estrategia de marca y rediseño de identidad visual para Suhissa, empresa especializada en tecnologías de medición e ingeniería hidráulica industrial."
     },
     "ravelos": {
       "category": "Branding",
       "sector": "Restaurante",
       "client": "Ravelos",
-      "cardDescription": "Rebranding para una empresa del sector restaurantero",
-      "title": "Rediseño de identidad de marca para restaurante Ravelos",
-      "description": "Ravelo’s es un restaurante de carnitas michoacanas ubicado en Mérida, Yucatán. Fue fundada en el año 2005 y desde entonces deleita los paladares de todos sus comensales y asiduos clientes.",
-      "weDo": ["Rediseño de logo", "Identidad corporativa"],
-      "challenge": [
-        "El logo usado anteriormente se conformaba por la ilustración de un pequeño cerdo con gorro de chef, una personalidad alegre y divertida. Si bien estas características son adecuadas a la personalidad del restaurante, presentaba varias complicaciones para ser reproducida en diversos sustratos y formatos.",
-        "Debido a la saturación de sus elementos no era fácil de aplicar de manera consistente entre los uniformes del personal, en señalizaciones para las sucursales, o en las cajas para las motos de reparto a domicilio. La cantidad de textos en el logo, forzaban al restaurante a utilizar la imagen en un tamaño poco flexible o funcional. Por último, algunos elementos del logo anterior fueron tomados de distintas fuentes y gráficos de libre uso."
-        ],
-      "solution": [
-        "Por su posicionamiento e historia con la marca, decidimos continuar con el personaje del cerdito, pero con un trazo y acabado propios de la marca, con identidad y un estilo bien definido.",
-        "A su vez, la expresión del personaje es de felicidad por estar disfrutando unos tacos en Ravelo’s, mientras su pose tirado en el suelo emula al de una persona riendo pero con cierto esfuerzo, como cuando hemos comido demasiado y estamos tan llenos pero quisiéramos poder seguir experimentando el sabor de cada nuevo bocado.",
-        "Por último, se remata con una tipografía alegre, legible, con personalidad y peso, que complementan muy bien el trazo grueso del imagotipo."
-        ],
-      "metaTitle": "Rediseño de identidad para el restaurante Ravelos",
-      "metaDescription": "Descripción para Ravelos."
+      "cardDescription": "Rediseño de identidad visual para un restaurante de carnitas michoacanas",
+      "disciplines": [
+        "Diseño de logotipo",
+        "Identidad visual"
+      ],
+      "description": "Fundado en 2005 en Mérida, Yucatán, Ravelo’s es un restaurante especializado en carnitas michoacanas. El proyecto de rebranding buscó renovar su identidad visual, conservando la personalidad alegre y cercana que caracteriza a la marca, mediante un sistema gráfico más distintivo, versátil y funcional.",
+      "concepts": {
+        "pig": "Cerdito",
+        "fun": "Diversión",
+        "satisfaction": "A gusto / Lleno"
+      },
+      "editorial": {
+        "concept": "El cerdito que acompañaba a Ravelo’s desde su identidad anterior era un elemento importante de su personalidad. Decidimos conservarlo y reinterpretarlo a partir de una experiencia familiar para sus comensales: la alegría de disfrutar una buena comida y esa sensación de satisfacción que nos deja un último bocado.",
+        "identity": "El carácter expresivo del personaje encuentra su equilibrio en una tipografía de trazos gruesos, formas amigables y gran legibilidad. Juntos conforman una identidad con personalidad propia, capaz de adaptarse a los distintos espacios y puntos de contacto del restaurante, desde sus empaques y uniformes hasta la señalización de sus sucursales."
+      },
+      "aboutProject": [
+        "Ravelo’s es un restaurante de carnitas michoacanas fundado en 2005 en Mérida, Yucatán. Su identidad visual tenía como protagonista a un pequeño cerdo con gorro de chef, un personaje alegre y divertido que acompañaba la personalidad de la marca.",
+        "Aunque el personaje era adecuado para el restaurante, la complejidad de su ilustración y la cantidad de elementos que integraban el logotipo dificultaban su reproducción en diferentes formatos y sustratos. Su aplicación en uniformes, señalización y vehículos de reparto requería una solución gráfica más sencilla y flexible.",
+        "El reto consistía en evolucionar la identidad sin perder el vínculo que el personaje había construido con la marca a lo largo de los años. En lugar de sustituirlo, decidimos desarrollar una nueva ilustración con un estilo propio, prescindiendo de los recursos gráficos genéricos presentes en la identidad anterior.",
+        "La conceptualización del personaje parte de una experiencia cotidiana: haber disfrutado tanto una comida que, aun estando satisfechos, quisiéramos seguir comiendo. Su expresión de felicidad y su postura relajada evocan ese momento con humor, trasladando al personaje una sensación reconocible para los comensales.",
+        "La ilustración se complementa con una tipografía de carácter alegre, buen peso visual y formas que dialogan con el trazo del personaje. La relación entre ambos elementos permite conservar la expresividad de la marca sin comprometer su legibilidad.",
+        "El resultado es una identidad visual más definida y versátil, que conserva el espíritu original de Ravelo’s y lo expresa mediante un lenguaje gráfico propio, concebido para acompañar la experiencia del restaurante dentro y fuera de sus sucursales."
+      ],
+      "metaTitle": "Ravelos — Diseño de logotipo e identidad visual | Marker",
+      "metaDescription": "Rebranding de Ravelo’s, restaurante de carnitas michoacanas en Mérida, Yucatán. Rediseño de logotipo, personaje de marca e identidad visual por Marker."
     },
+    "armarius": {
+      "category": "Branding",
+      "sector": "Fábrica de muebles",
+      "client": "Armarius",
+      "cardDescription": "Rebranding para una empresa especializada en diseño y fabricación de mobiliario",
+      "disciplines": [
+        "Diseño de logotipo",
+        "Identidad visual",
+        "Diseño web"
+      ],
+      "description": "Armarius es una empresa yucateca especializada en el diseño, fabricación e instalación de cocinas integrales, clósets y puertas. Tras consolidar su presencia en el sector inmobiliario, el proyecto de rebranding buscó recuperar la atención del mercado residencial mediante una identidad más distintiva, elegante y cercana a sus clientes particulares.",
+      "concepts": {
+        "three-products": "Tres productos",
+        "integral": "Integrales",
+        "elegance": "Elegantes"
+      },
+      "editorial": {
+        "concept": "La identidad anterior de Armarius poseía una sencillez adecuada para su giro, pero carecía de un elemento gráfico que facilitara su reconocimiento. Encontramos en la inicial de su nombre la oportunidad de sintetizar sus tres principales líneas de productos y construir un símbolo propio, sin renunciar a la esencia de la marca.",
+        "identity": "El nuevo símbolo y la estilización del logotipo dan lugar a una firma visual que encuentra su carácter en la sencillez de sus formas. Esta misma cualidad se traslada al resto de la identidad, estableciendo un lenguaje gráfico coherente con el diseño y la estética del mobiliario que fabrica Armarius."
+      },
+      "aboutProject": [
+        "Armarius es una fábrica de cocinas integrales, clósets y puertas establecida en Mérida, Yucatán, desde 2013. La empresa ofrece servicios de diseño, fabricación e instalación de mobiliario y carpintería, atendiendo tanto a clientes particulares como a constructoras y desarrolladores inmobiliarios.",
+        "Durante sus primeros años, Armarius orientó su oferta al mercado residencial. A partir de 2015, la incorporación de clientes del sector inmobiliario impulsó su crecimiento y le permitió convertirse en proveedor de importantes desarrollos de la región. Sin embargo, esta evolución comercial fue desplazando gradualmente la atención hacia los clientes particulares.",
+        "El proyecto surgió de la necesidad de recuperar presencia en el mercado residencial, acompañando este objetivo con una renovación de su identidad visual, sus materiales de comunicación y su sitio web.",
+        "El logotipo anterior contaba con una composición sencilla y apropiada para la naturaleza de la empresa, aunque carecía de un elemento distintivo que potenciara su reconocimiento. La intención no era transformar radicalmente su imagen, sino enriquecerla a partir de sus propias cualidades.",
+        "La propuesta parte de una estilización de los caracteres del logotipo y de la construcción de un símbolo basado en la letra A. Su composición integra referencias a las tres principales líneas de productos de Armarius: cocinas integrales, clósets y puertas. El descriptivo de la marca también se actualizó para comunicar con mayor claridad estas especialidades.",
+        "A partir de la nueva firma se desarrollaron las principales aplicaciones gráficas de la empresa, construyendo una identidad que conserva la sencillez de su versión original, pero incorpora elementos propios que le permiten expresarse con mayor personalidad y consistencia."
+      ],
+      "metaTitle": "Armarius — Diseño de logotipo e identidad visual | Marker",
+      "metaDescription": "Rebranding, diseño de logotipo, identidad visual y diseño web para Armarius, fábrica de cocinas integrales, clósets y puertas en Mérida, Yucatán."
+    },
+    "anchor-apparel": {
+      "category": "Branding",
+      "sector": "Imprenta",
+      "client": "Anchor Apparel",
+      "cardDescription": "Rebranding para una empresa de fabricación y exportación de prendas de vestir",
+      "disciplines": [
+        "Diseño de logotipo",
+        "Identidad visual"
+      ],
+      "description": "Con más de 25 años de trayectoria al momento del proyecto, Anchor Apparel se especializa en la fabricación y exportación de prendas de vestir hacia Estados Unidos. El relanzamiento de la marca buscó acompañar su cambio de nombre con una identidad más contemporánea y casual, capaz de reflejar tanto la calidad de sus productos como su filosofía de servicio.",
+      "concepts": {
+        "anchor": "Ancla",
+        "service": "Servicio",
+        "human": "Humano"
+      },
+      "editorial": {
+        "concept": "El ancla era una referencia que debía permanecer en la nueva identidad, aunque su significado tradicional poco tenía que ver con la actividad de la empresa. El reto creativo consistió en reinterpretar este elemento a partir de una de las cualidades más importantes de Anchor Apparel: su compromiso con la satisfacción de las personas.",
+        "identity": "Una sonrisa integrada en la forma del ancla transforma un símbolo tradicional en una expresión de carácter humano. Su sencillez gráfica permite construir una identidad casual y reconocible, cuyo lenguaje visual transmite la cercanía y la actitud de servicio que distinguen a la empresa."
+      },
+      "aboutProject": [
+        "Anchor Apparel es una empresa mexicana dedicada a la fabricación y exportación de prendas de vestir, entre ellas camisetas, sombreros, suéteres y uniformes escolares y deportivos. Su proximidad geográfica con Estados Unidos le permite ofrecer ventajas competitivas en los costos de producción y distribución frente a fabricantes de otros mercados.",
+        "Más allá de estas ventajas, la empresa se distingue por el cuidado de sus procesos de fabricación, sus estándares de calidad y la atención que brinda a sus clientes. Estas cualidades constituyeron un punto de partida importante para el desarrollo de su nueva identidad.",
+        "Anteriormente conocida como Anchor Export, la empresa buscaba relanzar su marca con una imagen más fresca, moderna y casual. Su identidad visual no había sido actualizada desde su fundación y requería una renovación acorde con sus aspiraciones comerciales en el mercado estadounidense.",
+        "El cambio de nombre a Anchor Apparel permitió orientar el significado de la marca hacia su actividad principal: vestir a las personas. Sin embargo, conservar la referencia gráfica al ancla representaba un reto, pues su asociación habitual con el mundo marítimo no correspondía directamente con los conceptos que se buscaban comunicar.",
+        "La solución surgió al explorar una de las fortalezas de la empresa: su capacidad de ofrecer productos de calidad acompañados de un servicio amigable. Mediante una reinterpretación de las formas del ancla, incorporamos una sonrisa que añade al símbolo una dimensión humana y expresa la satisfacción como parte de la personalidad de la marca.",
+        "La nueva identidad se extendió a los materiales gráficos necesarios para su actividad comercial y a un manual de uso de marca, estableciendo las bases para mantener una comunicación visual consistente en futuras aplicaciones."
+      ],
+      "metaTitle": "Anchor Apparel — Diseño de logotipo e identidad visual | Marker",
+      "metaDescription": "Rebranding y diseño de identidad visual para Anchor Apparel, empresa mexicana especializada en la fabricación y exportación de prendas de vestir hacia Estados Unidos."
+    },
+    "avica": {
+      "category": "Branding",
+      "sector": "Inmobiliario",
+      "client": "Avica",
+      "cardDescription": "Naming e identidad visual para una desarrolladora inmobiliaria",
+      "disciplines": [
+        "Naming",
+        "Diseño de logotipo",
+        "Identidad visual",
+        "Diseño web"
+      ],
+      "description": "Avica nace en 2013 como una desarrolladora inmobiliaria con el propósito de ofrecer alternativas de vivienda al alcance de un amplio sector de la población yucateca. Desde el inicio de sus operaciones participamos en la creación de su marca, desarrollando un nombre y una identidad visual inspirados en la naturaleza de su actividad.",
+      "concepts": {
+        "housing": "Vivienda",
+        "building": "Edificación",
+        "processes": "Procesos"
+      },
+      "editorial": {
+        "concept": "La construcción de una vivienda es el resultado de una sucesión ordenada de etapas, donde la conclusión de un proceso permite dar inicio al siguiente. Esta lógica constructiva se convirtió en el punto de partida para desarrollar un símbolo que representara no solamente el producto final, sino también el proceso que le da forma.",
+        "identity": "Una serie de líneas superpuestas construye gradualmente la silueta de una vivienda, mientras su composición ascendente introduce una referencia al crecimiento. El símbolo sintetiza la actividad de Avica mediante una estructura geométrica sencilla, estableciendo una relación directa entre la identidad de la marca y su manera de construir."
+      },
+      "aboutProject": [
+        "Avica es una desarrolladora inmobiliaria que inicia operaciones en Mérida, Yucatán, en 2013, con la intención de ofrecer alternativas de vivienda accesibles para un amplio sector de la población. Sus primeros proyectos se concentraron en el poniente de la ciudad, ampliando posteriormente su presencia hacia otras zonas de Mérida y Quintana Roo.",
+        "Nuestra colaboración con la empresa comenzó desde su nacimiento, cuando aún no contaba con un nombre ni con una identidad visual que le permitiera presentarse ante el mercado inmobiliario.",
+        "El proceso de naming dio lugar a Avica, un nombre breve, sencillo y memorable, construido a partir de conceptos relacionados con la actividad de la empresa: arquitectura de viviendas, ingeniería y construcción de ambientes.",
+        "Para el desarrollo de su identidad visual encontramos una oportunidad en la propia lógica de la construcción. Una vivienda no surge como un elemento aislado, sino como el resultado de una secuencia de procesos que deben ejecutarse de manera ordenada, donde cada etapa se apoya en la anterior.",
+        "Esta idea se tradujo en una composición gráfica de líneas superpuestas que, al integrarse, construyen la silueta de una casa. La disposición ascendente de sus elementos incorpora también una referencia al crecimiento, aportando un segundo significado al símbolo.",
+        "La sencillez del conjunto permitió establecer una identidad visual con un carácter definido, vinculada tanto a la actividad inmobiliaria como a los procesos que hacen posible cada proyecto. La colaboración con Avica se extendió posteriormente al diseño de su sitio web."
+      ],
+      "metaTitle": "Avica — Naming, diseño de logotipo e identidad visual | Marker",
+      "metaDescription": "Creación de nombre, diseño de logotipo, identidad visual y diseño web para Avica, desarrolladora inmobiliaria de Mérida, Yucatán."
+    },
+    "fitpadel": {
+      "category": "Branding",
+      "sector": "Deportivo",
+      "client": "Fitpádel",
+      "cardDescription": "Estrategia de marca, naming e identidad visual para un club de pádel",
+      "disciplines": [
+        "Estrategia de marca",
+        "Naming",
+        "Diseño de logotipo",
+        "Identidad visual"
+      ],
+      "description": "Fitpádel nace con el propósito de acercar el pádel a nuevas generaciones, ofreciendo instalaciones de calidad a precios accesibles. Desarrollamos una estrategia de marca, un nombre y una identidad visual que presentan este deporte como una alternativa atractiva para llevar una vida activa, saludable y social.",
+      "concepts": {
+        "court": "Cancha",
+        "perspective": "Perspectiva",
+        "movement": "Movimiento"
+      },
+      "editorial": {
+        "concept": "El nombre Fitpádel reúne dos ideas que definen la esencia de la marca: la práctica del pádel y el interés por un estilo de vida saludable. Para su expresión gráfica encontramos en la geometría de la propia cancha un elemento sencillo, reconocible y con posibilidades de transmitir movimiento.",
+        "identity": "El trazo rectangular adquiere dinamismo al presentarse en perspectiva, convirtiéndose en un recurso que interactúa con imágenes, textos y otros elementos de la composición. La combinación de azul y verde refuerza el vínculo visual con las canchas Adidas, mientras el juego de planos aporta profundidad y energía a la identidad."
+      },
+      "aboutProject": [
+        "Fitpádel surge con la intención de acercar la práctica del pádel a un público joven, especialmente en sectores de la población donde el acceso a instalaciones deportivas de calidad puede resultar limitado. Su propuesta combina canchas certificadas por Adidas, entrenadores capacitados y precios accesibles.",
+        "Al tratarse de una empresa de nueva creación, el proyecto requería establecer las bases de su marca, desde la definición de sus diferenciadores y su estrategia de comunicación hasta la creación de un nombre y una identidad visual.",
+        "Uno de los principales objetivos era presentar el pádel no solamente como una disciplina deportiva, sino como una actividad recreativa y social capaz de contribuir a un estilo de vida saludable. Esta perspectiva permitió orientar la personalidad de la marca hacia un público joven y activo.",
+        "De esta idea surge Fitpádel, un nombre que vincula directamente el deporte con el bienestar físico. Su sencillez facilita la comprensión de la propuesta y establece un punto de partida claro para el desarrollo de su comunicación.",
+        "La identidad visual toma como referencia los colores azul y verde de las canchas Adidas e incorpora un elemento gráfico inspirado en su geometría rectangular. Al modificar su perspectiva, la forma adquiere una sensación de movimiento que responde al carácter dinámico de la marca.",
+        "Este recurso se convierte en un elemento recurrente del sistema visual. Su interacción con fotografías, textos y distintos planos de composición permite construir una identidad flexible y enérgica, concebida para conectar con las nuevas generaciones de jugadores."
+      ],
+      "metaTitle": "Fitpádel — Estrategia de marca, naming e identidad visual | Marker",
+      "metaDescription": "Proyecto de branding para Fitpádel: estrategia de posicionamiento, naming, diseño de logotipo e identidad visual para una marca enfocada en acercar el pádel a nuevas generaciones."
+    },
+    "fotoideas": {
+      "category": "Branding",
+      "sector": "Imprenta",
+      "client": "Fotoideas",
+      "cardDescription": "Identidad visual para una plataforma de impresión fotográfica y personalización de productos",
+      "disciplines": [
+        "Diseño de logotipo",
+        "Identidad visual"
+      ],
+      "description": "En una época en la que gran parte de nuestros recuerdos permanece almacenada en dispositivos digitales, Fotoideas propone una manera sencilla de convertir fotografías en objetos tangibles. Desarrollamos una identidad visual para su plataforma de impresión y personalización de productos en línea, con entregas a domicilio en todo México.",
+      "concepts": {
+        "photography": "Fotografía",
+        "digital-platform": "Plataforma digital",
+        "location": "Ubicación"
+      },
+      "editorial": {
+        "concept": "La experiencia de Fotoideas se resume en tres acciones: seleccionar una fotografía, personalizar un producto desde una plataforma digital y recibirlo en casa. Encontramos en esta secuencia la oportunidad de construir un símbolo que integrara los principales atributos del servicio mediante elementos gráficos familiares para el usuario.",
+        "identity": "Una cámara fotográfica, la silueta de una pantalla y un marcador de ubicación se integran en una sola composición. La síntesis de estos elementos da lugar a un símbolo que comunica la naturaleza digital del servicio sin perder de vista su propósito: transformar imágenes en objetos que forman parte de nuestra vida cotidiana."
+      },
+      "aboutProject": [
+        "Fotoideas nace como una alternativa a los servicios tradicionales de impresión fotográfica, en un contexto donde la digitalización de las imágenes ha transformado la manera en que conservamos y compartimos nuestros recuerdos.",
+        "A través de una plataforma en línea, los usuarios pueden cargar sus fotografías y solicitar su impresión en papel o utilizarlas para personalizar distintos productos, desde lienzos y tazas hasta almohadas y playeras, con entrega a domicilio en cualquier parte de México.",
+        "La empresa contaba previamente con una marca para sus establecimientos físicos. Sin embargo, esta identidad no comunicaba con suficiente claridad las características de un servicio concebido para funcionar en un entorno digital.",
+        "El proyecto buscó desarrollar una identidad capaz de sintetizar las ventajas de esta nueva experiencia: la facilidad de seleccionar imágenes, la posibilidad de personalizar productos desde cualquier lugar y la comodidad de recibirlos en casa.",
+        "Para construir el símbolo se recurrió a tres referencias visuales directamente relacionadas con el servicio: una cámara fotográfica, una pantalla como representación de la plataforma digital y un marcador de ubicación asociado a la entrega del producto.",
+        "La integración de estos conceptos en una sola composición gráfica permitió establecer una identidad vinculada a la experiencia del usuario, cuyo significado responde tanto a la naturaleza del negocio como a la manera en que las personas interactúan con él."
+      ],
+      "metaTitle": "Fotoideas — Diseño de logotipo e identidad visual | Marker",
+      "metaDescription": "Diseño de logotipo e identidad visual para Fotoideas, plataforma mexicana de impresión fotográfica y personalización de productos en línea con entrega a domicilio."
+    },
+    "grand-marina-kinuh": {
+      "category": "Branding",
+      "sector": "Náutico",
+      "client": "Grand Marina Kinuh",
+      "cardDescription": "Estrategia de posicionamiento e identidad visual para un destino náutico en la costa yucateca",
+      "disciplines": [
+        "Estrategia de marca",
+        "Identidad visual"
+      ],
+      "description": "Ubicada en Telchac Puerto, Yucatán, Grand Marina Kinuh reúne experiencias náuticas, gastronómicas y de hospedaje en un mismo destino. El proyecto de branding buscó articular esta diversidad de servicios bajo una visión de marca compartida, estableciendo las bases para comunicar su propuesta de valor con mayor claridad y conectar con sus distintas audiencias.",
+      "editorial": {
+        "concept": "El valor de Grand Marina Kinuh trasciende su infraestructura. El reto consistió en encontrar aquello que da sentido al conjunto de experiencias que ofrece y convertirlo en un eje de comunicación capaz de orientar tanto la relación con sus visitantes como la manera en que su propio equipo entiende y representa la marca.",
+        "identity": "La evolución visual de Grand Marina Kinuh parte del reconocimiento de una identidad que ya contaba con elementos valiosos. En lugar de plantear una transformación radical, se realizaron ajustes puntuales en los trazos y la composición de su símbolo, acompañando la renovación estratégica sin perder la continuidad gráfica de la marca."
+      },
+      "aboutProject": [
+        "Grand Marina Kinuh es un destino náutico ubicado en Telchac Puerto, en la costa de Yucatán. Su infraestructura integra una marina con muelles flotantes, villas para hospedaje, espacios gastronómicos e instalaciones para la realización de eventos deportivos y sociales.",
+        "A pesar de contar con una oferta de servicios diferenciada, la marca carecía de una dirección estratégica que permitiera comunicar de manera clara aquello que la hacía especial. Esta situación se reflejaba tanto en sus canales de comunicación como en la percepción que su propio equipo tenía sobre el propósito del negocio.",
+        "El proyecto comenzó con un análisis de la esencia de Grand Marina Kinuh, sus diferenciadores y las tendencias del mercado relacionadas con su actividad. El objetivo era establecer una razón de ser que trascendiera la descripción de sus instalaciones y servicios.",
+        "A partir de este trabajo se analizó su arquitectura de marca y la manera en que sus distintas experiencias debían proyectarse bajo una visión compartida. La estrategia buscó orientar la comunicación desde el interior de la organización hacia sus diferentes públicos.",
+        "La definición de perfiles de audiencia permitió profundizar en las motivaciones, intereses y expectativas de sus potenciales visitantes, estableciendo criterios para construir mensajes más pertinentes y seleccionar los canales adecuados para comunicarlos.",
+        "En el ámbito visual, la identidad existente conservaba elementos que resultaban adecuados para la marca. Por ello, la intervención se concentró en refinar determinados trazos de su símbolo, manteniendo su esencia gráfica. La prioridad del proyecto fue establecer una base estratégica que diera sentido y coherencia a su comunicación."
+      ],
+      "metaTitle": "Grand Marina Kinuh — Estrategia de marca e identidad visual | Marker",
+      "metaDescription": "Estrategia de posicionamiento, arquitectura de marca, análisis de audiencias y renovación de identidad visual para Grand Marina Kinuh, destino náutico en Telchac Puerto, Yucatán."
+    },
+    "haustiere": {
+      "category": "Branding",
+      "sector": "Veterinaria",
+      "client": "Haustiere",
+      "cardDescription": "Diseño de identidad visual para una marca dedicada al cuidado y nutrición de mascotas",
+      "disciplines": [
+        "Diseño de logotipo",
+        "Identidad visual"
+      ],
+      "description": "Haustiere es una marca dedicada al cuidado, la nutrición y el bienestar de las mascotas. Para el desarrollo de su identidad visual buscamos ir más allá de la representación de sus productos, construyendo un lenguaje gráfico alrededor del vínculo afectivo que existe entre las personas y los animales que forman parte de sus vidas.",
+      "concepts": {
+        "heart": "Corazón",
+        "pet": "Mascota",
+        "affection": "Cariño"
+      },
+      "editorial": {
+        "concept": "En lugar de limitar la identidad a una especie animal o a una categoría de productos, decidimos partir de un sentimiento compartido por quienes tienen una mascota: el cariño. El corazón, como representación universal de este vínculo, se convirtió en el punto de partida para construir el nuevo símbolo de Haustiere.",
+        "identity": "Un juego de formas permite descubrir el rostro de una mascota dentro de la silueta de un corazón, sin definir si se trata de un perro o un gato. La suavidad de sus trazos encuentra continuidad en la tipografía y en el resto de las aplicaciones, dando lugar a una identidad de carácter afectivo y amigable."
+      },
+      "aboutProject": [
+        "Haustiere es una empresa enfocada en el cuidado y la nutrición de las mascotas, especialmente perros y gatos. Su oferta incluye productos alimenticios de distintas marcas, acompañados de una filosofía orientada a promover la salud y el bienestar de los animales.",
+        "En sus inicios, la empresa contaba con un nombre comercial, pero carecía de una identidad visual definida que le permitiera comunicar su propuesta y establecer una relación con su público.",
+        "El análisis de sus objetivos a corto y mediano plazo planteó la conveniencia de desarrollar una identidad con un significado amplio, evitando asociar la marca exclusivamente con la venta de alimentos o con un servicio específico.",
+        "Encontramos un punto de partida en aquello que motiva a las personas a procurar el bienestar de sus mascotas: el amor y el cariño que sienten por ellas. Esta perspectiva permitió orientar la conceptualización hacia un territorio emocional, más allá de las características funcionales de sus productos.",
+        "La propuesta gráfica utiliza el corazón como símbolo universal del afecto e incorpora, mediante un juego de formas, el rostro de una mascota. La ambigüedad intencional de sus rasgos permite que pueda interpretarse como un perro o un gato, sin restringir el significado de la marca.",
+        "El símbolo se complementa con una tipografía legible y de trazos suaves, en consonancia con su carácter amigable. A partir de estos elementos se desarrollaron aplicaciones gráficas y artículos promocionales que extienden la personalidad de Haustiere a sus distintos puntos de contacto."
+      ],
+      "metaTitle": "Haustiere — Diseño de logotipo e identidad visual | Marker",
+      "metaDescription": "Diseño de logotipo e identidad visual para Haustiere, marca especializada en nutrición, cuidado y bienestar de mascotas."
+    },
+
+    "linmex": {
+      "category": "Branding",
+      "sector": "Inmobiliario",
+      "client": "Linmex",
+      "cardDescription": "Estrategia de marca y rebranding para una comunidad de líderes inmobiliarios",
+      "disciplines": [
+        "Estrategia de marca",
+        "Diseño de logotipo",
+        "Identidad visual",
+        "Diseño web"
+      ],
+      "description": "Linmex se define como una comunidad de líderes inmobiliarios en constante búsqueda de nuevas oportunidades para transformar su industria. El proyecto de rebranding parte de una revisión de su esencia, sus valores y su metodología de trabajo, con el propósito de construir una identidad propia que refleje su manera de entender el negocio inmobiliario.",
+      "concepts": {
+        "growth": "Crecimiento",
+        "direction": "Dirección",
+        "success": "Éxito"
+      },
+      "editorial": {
+        "concept": "Durante el proceso de investigación identificamos tres atributos que definen la manera de trabajar de Linmex: el crecimiento que ofrece a sus inversionistas, la dirección que brinda a sus asesores y una metodología orientada al éxito de sus desarrollos. Estos conceptos se convirtieron en la base para construir su nuevo símbolo.",
+        "identity": "La abstracción de estos tres atributos trasciende el símbolo y se convierte en un recurso recurrente dentro del sistema visual. Una paleta de carácter enérgico y contemporáneo contrasta con una estructura gráfica sobria y ordenada, estableciendo un equilibrio entre el dinamismo de la marca y la formalidad del sector inmobiliario."
+      },
+      "aboutProject": [
+        "Linmex es una empresa inmobiliaria de Mérida, Yucatán, que se define como una comunidad de líderes comprometidos con la búsqueda de nuevas oportunidades para su industria. Su visión contempla la generación de valor para inversionistas, colaboradores y la sociedad a través de sus proyectos.",
+        "La empresa contaba con una identidad visual que había dejado de representar su manera de entender el negocio. Además, las similitudes gráficas de su logotipo con el de otra marca dificultaban la construcción de una identidad diferenciada y reconocible.",
+        "El proyecto comenzó con un proceso de investigación y estrategia de posicionamiento, orientado a identificar aquellos atributos que distinguen a Linmex en su relación con los distintos participantes del negocio inmobiliario.",
+        "Identificamos tres componentes fundamentales: el crecimiento que busca generar para sus inversionistas, la dirección y el acompañamiento que proporciona a sus asesores comerciales, y una metodología de trabajo sistemática que busca favorecer el éxito de cada nuevo desarrollo.",
+        "Estos tres conceptos dieron origen a una nueva propuesta de logotipo, cuya construcción gráfica sintetiza los atributos de la marca. A partir del símbolo se desarrolló un sistema visual que retoma y extiende estos mismos principios a sus diferentes aplicaciones.",
+        "La identidad combina una expresión cromática dinámica y contemporánea con una composición de carácter formal y ordenado. Esta renovación se extendió también al sitio web, trasladando los fundamentos estratégicos y visuales de la marca a su presencia digital."
+      ],
+      "metaTitle": "Linmex — Estrategia de marca y rebranding inmobiliario | Marker",
+      "metaDescription": "Estrategia de posicionamiento, rediseño de logotipo, identidad visual y diseño web para Linmex, empresa del sector inmobiliario en Mérida, Yucatán."
+    },
+    "nervo": {
+      "category": "Branding",
+      "sector": "Inmobiliario",
+      "client": "Nervo",
+      "cardDescription": "Estrategia de marca, naming e identidad visual para una inmobiliaria",
+      "disciplines": [
+        "Estrategia de marca",
+        "Naming",
+        "Diseño de logotipo",
+        "Identidad visual"
+      ],
+      "description": "Nervo es una inmobiliaria que basa su propuesta de valor en comprender las necesidades de sus clientes y conectarlas con las oportunidades que ofrece el mercado. Desarrollamos una estrategia de marca, un nombre y una identidad visual a partir de esta capacidad de establecer conexiones, alejándonos de las representaciones gráficas convencionales del sector inmobiliario.",
+      "concepts": {
+        "nerve": "Nervio",
+        "information": "Información",
+        "connection": "Conexión"
+      },
+      "editorial": {
+        "concept": "Encontramos en el funcionamiento del sistema nervioso una analogía con la labor de la inmobiliaria: recibir información, transmitirla y establecer conexiones. De esta relación surge Nervo, un nombre que representa la capacidad de vincular las necesidades de una persona con las posibilidades que existen dentro del mercado inmobiliario.",
+        "identity": "El concepto de conexión que da origen al nombre se convierte también en el fundamento de su expresión gráfica. En lugar de recurrir a representaciones literales de viviendas o edificios, la identidad visual pone el énfasis en la relación que Nervo establece entre las personas y las propiedades que buscan."
+      },
+      "aboutProject": [
+        "Nervo es una inmobiliaria conformada por un equipo de especialistas cuya propuesta de valor consiste en encontrar propiedades que respondan a las necesidades particulares de cada cliente, mediante el conocimiento del mercado y una investigación de la oferta inmobiliaria.",
+        "Al momento de iniciar nuestra colaboración, la empresa se encontraba en proceso de creación y requería establecer los fundamentos de su marca. El proyecto contemplaba una estrategia de posicionamiento, el desarrollo de un nombre breve y distintivo, así como la construcción de su identidad visual.",
+        "Durante el proceso de investigación identificamos que el principal valor de la empresa no radicaba únicamente en su conocimiento de las propiedades disponibles, sino en su capacidad de interpretar las necesidades de las personas y establecer una conexión entre ambas partes.",
+        "Esta cualidad nos llevó a explorar una analogía con el sistema nervioso, cuya función de transmitir información y establecer conexiones guarda una relación conceptual con la labor de la inmobiliaria. Bajo esta perspectiva, el asesor actúa como un vínculo entre aquello que una persona necesita y las oportunidades que ofrece el mercado.",
+        "De la referencia al nervio y a su raíz latina surge Nervo, un nombre breve que sintetiza esta idea sin recurrir a términos descriptivos propios del sector. Su significado permite construir una narrativa de marca centrada en la conexión, más que en el producto inmobiliario por sí mismo.",
+        "El mismo principio conceptual se trasladó al diseño del logotipo y al desarrollo de su identidad visual. De esta manera, el nombre, el símbolo y las aplicaciones gráficas comparten un origen común, estableciendo una relación coherente entre la estrategia de posicionamiento y la expresión visual de la marca."
+      ],
+      "metaTitle": "Nervo — Estrategia de marca, naming e identidad visual | Marker",
+      "metaDescription": "Proyecto de branding para Nervo inmobiliaria: estrategia de posicionamiento, creación de nombre, diseño de logotipo e identidad visual basados en el concepto de conexión."
+    },
+
+
+
+
+
+
+    "johnny-rockets": {
+      "category": "Branding",
+      "sector": "Restaurantero",
+      "client": "Johnny Rockets",
+      "cardDescription": "Diseño gráfico para la rotulación vehicular de una cadena internacional de restaurantes",
+      "disciplines": [
+        "Señalética"
+      ],
+      "description": "Reconocida por su estética inspirada en la cultura estadounidense de los años cincuenta y sesenta, Johnny Rockets cuenta con una personalidad visual muy definida. Para su sucursal en Mérida, Yucatán, desarrollamos una propuesta de rotulación vehicular que traslada este lenguaje gráfico a un medio publicitario en constante movimiento.",
+      "editorial": {
+        "concept": "A diferencia de un soporte publicitario convencional, la rotulación vehicular requiere considerar las dimensiones, proporciones y particularidades de cada superficie. El proyecto comenzó con un levantamiento fotográfico y dimensional de los vehículos, a partir del cual construimos un desplegado digital para trabajar la composición gráfica de manera integral.",
+        "identity": "La combinación de recursos gráficos y material fotográfico propios de la marca permite trasladar la experiencia visual del restaurante a las calles de la ciudad. Cada vehículo se convierte así en una extensión de Johnny Rockets, concebida para captar la atención y comunicar su oferta sin perder el carácter retro de la franquicia."
+      },
+      "aboutProject": [
+        "Johnny Rockets es una cadena de restaurantes fundada en 1986 en Los Ángeles, California, cuya personalidad se inspira en la estética y la cultura estadounidense de mediados del siglo XX.",
+        "La sucursal ubicada en Plaza Galerías, en Mérida, Yucatán, requirió el diseño de la rotulación de sus vehículos. El objetivo era aprovechar sus superficies como espacios de comunicación publicitaria, respetando los códigos visuales que distinguen a la franquicia.",
+        "El proceso comenzó con un levantamiento fotográfico y dimensional de los vehículos. A partir de esta información se elaboró un desplegado digital de sus superficies exteriores, permitiendo desarrollar las propuestas gráficas en función de las características físicas de cada unidad.",
+        "Sobre esta estructura se trabajó una composición que integra elementos gráficos y recursos fotográficos acordes con la personalidad de Johnny Rockets, procurando mantener una continuidad visual entre las distintas caras de los vehículos.",
+        "El resultado es una propuesta de rotulación que conserva el carácter retro y expresivo de la marca, al tiempo que convierte los vehículos en soportes publicitarios capaces de comunicar la oferta del restaurante durante sus recorridos por la ciudad."
+      ],
+      "metaTitle": "Johnny Rockets — Diseño de rotulación vehicular | Marker",
+      "metaDescription": "Diseño gráfico y adaptación de identidad visual para la rotulación de vehículos de Johnny Rockets en Mérida, Yucatán."
+    },
+
+  
+
+
+
+
+
+
+
     "emeka": {
       "category": "Web",
       "sector": "Inmobiliario",
@@ -365,141 +718,6 @@
       "metaTitle": "Nonacsa - Proyecto web",
       "metaDescription": "Proyecto de diseño y desarrollo web para Nonacsa."
     },
-    "armarius": {
-      "category": "Branding",
-      "sector": "Fábrica de Muebles",
-      "client": "Armarius",
-      "cardDescription": "Identidad corporativa para una fábrica de muebles",
-      "title": "Rediseño de identidad corporativa para Armarius",
-      "description": "Armarius es una fábrica de cocinas integrales, closets y puertas establecida en Mérida, Yucatán desde el año 2013. Es una empresa 100% yucateca dedicada al diseño, fabricación e instalación de mobiliario y carpintería. Inicia operaciones enfocándose al mercado de clientes particulares residenciales, teniendo un crecimiento sostenido durante 2013 y 2014. A principios de 2015 se abre la oferta a clientes constructores y desarrolladores de vivienda. Actualmente Armarius es proveedor de varios de los principales desarrollos de la región.",
-      "weDo": ["Rediseño de logo", "Identidad corporativa", "Diseño web"],
-      "challenge": ["Armarius tuvo un crecimiento importante gracias al trabajo hecho con constructoras y desarrollos inmobiliarios, sin embargo comenzó a dejar de lado la venta a clientes particulares.",
-      "Para reforzar la atención pausada hacia este sector, la empresa requería un rediseño de su logotipo a fin de proyectar eficazmente su nuevo enfoque comercial, así como una actualización de todas sus aplicaciones gráficas e impresas, la gestión y manejo de sus redes sociales, y un rediseño completo de su sitio web."
-      ],
-      "solution": ["Se inicia el proyecto tras conocer las necesidades puntuales del cliente. Se comienza con el rediseño del logotipo, el cual resultaba muy sencillo y adecuado para el giro, no obstante carecía de un elemento que potenciara su identidad, algo que la hiciera memorable en la percepción del público.",
-      "Primero se trazan las letras añadiendo mayor estilización al logotipo y después se genera el imagotipo con la letra A, la cual también se modifica para representar los tres principales productos de la marca, las cocinas integrales, los clósets y las puertas. El descriptivo también se ajusta para destacar estos tres productos.",
-      "Tras la obtención de una nueva firma corporativa sencilla y elegante como su versión original, pero con añadidos distintivos que le permitieran resaltar, se procede a generar las aplicaciones gráficas de más uso para la empresa."
-      ],
-      "metaTitle": "Nonacsa - Proyecto web",
-      "metaDescription": "Proyecto de diseño y desarrollo web para Nonacsa."
-    },
-    "anchor-apparel": {
-      "category": "Branding",
-      "sector": "Tienda de Ropa",
-      "client": "Anchor Apparel",
-      "cardDescription": "Identidad corporativa para una tienda de ropa",
-      "title": "Diseño de logo e identidad corporativa para Anchor Apparel",
-      "description": "Anchor Apparel es una empresa con más de 25 años, dedicada a la fabricación y exportación de camisetas, sombreros, suéteres, uniformes escolares y deportivos, entre otros. El valor de la empresa radica en un bajo costo de producción y distribución de México a Estados Unidos, debido en gran medida a una ubicación privilegiada con respecto a su competencia más cercana, China. Otra característica es el cuidado constante y los altos estándares de calidad que tienen a lo largo de sus procesos de fabricación, logrando un alto nivel de satisfacción entre sus clientes.",
-      "weDo": ["Diseño de logo", "Identidad corporativa"],
-      "challenge": ["Anchor Apparel, antes conocida como Anchor Export, deseaba relanzar su marca con una imagen moderna y casual, que se presentara fresca y renovada a fin de lograr competir con otras marcas en el mercado de Estados Unidos. La firma corporativa inicial nunca había sido actualizada desde la concepción de la empresa."
-      ],
-      "solution": ["Como punto de partida se cambió el nombre a Anchor Apparel, para reforzar el concepto de vestir a las personas. Como requisito, el imagotipo debía hacer referencia a un ancla (anchor en inglés), sin embargo este elemento no lograba encajar en los conceptos iniciales planteados para la marca. Debido a ello, destacamos el valor agregado de la empresa: cuidar que sus clientes queden satisfechos con la calidad de sus productos, siempre ofreciendo un servicio amigable y cordial.",
-      "Tras un trabajo de análisis y diseño, se concluye con un gráfico que mantiene el elemento del ancla, pero además agrega una característica sencilla y directamente observable en la nueva firma corporativa: la felicidad.",
-      "Posteriormente se crean las aplicaciones gráficas que requirió el cliente para llevara cabo su proceso de venta, así como un manual de uso de la marca para cualquier aplicación adicional que necesitara desarrollar en el futuro."
-      ],
-      "metaTitle": "Nonacsa - Proyecto web",
-      "metaDescription": "Proyecto de diseño y desarrollo web para Nonacsa."
-    },
-    "avica": {
-      "category": "Branding",
-      "sector": "Inmobiliaria",
-      "client": "Avica",
-      "cardDescription": "Identidad corporativa para un desarrollador inmobiliario",
-      "title": "Diseño de logo e identidad corporativa para Avica Inmobiliaria",
-      "description": "AVICA es una desarrolladora con más de 9 años de experiencia en el sector inmobiliario. Se especializan en proyectos de vivienda al poniente de la ciudad de Mérida. En años recientes han iniciado proyectos al norte de la capital yucateca, así como en Tulum, Quintana Roo.",
-      "weDo": ["Diseño de logo", "Identidad corporativa", "Diseño de sitio web"],
-      "challenge": ["La inmobiliaria surge como una alternativa de gran valor para la generación de viviendas para un sector medio, medio bajo. Casas que estuvieran al alcance de un número importante de yucatecos.",
-      "En el 2013, año de su nacimiento como desarrolladora, inician con nosotros una relación laboral que continua hasta la fecha. En aquel entonces, su principal problema fue la falta de un nombre, un logo y una identidad sólida."
-      ],
-      "solution": ["Se crean alternativas de nombre, de la cual Avica resulta elegida por ser una palabra corta, sencilla y memorable. El nombre se compone de una serie de palabras relativas a su oferta Arquitectura de Viviendas, Ingeniería y Construcción de Ambientes.",
-      "Posteriormente se crean alternativas de logo. La propuesta ganadora se basa en la lógica de la construcción las capas, los niveles. Cada área y cada proceso debe llevarse a cabo de manera sistémica y ordenada, pues el cierre de una resulta en el inicio de otra.",
-      "Esto se representa gráficamente con líneas y etapas que se colocan una sobre de otra, hasta dar forma a una casa. El crecimiento se representa con su forma de flecha ascendente."
-      ],
-      "metaTitle": "Nonacsa - Proyecto web",
-      "metaDescription": "Proyecto de diseño y desarrollo web para Nonacsa."
-    },
-    "johnny-rockets": {
-      "category": "Branding",
-      "sector": "Restaurante",
-      "client": "Johnny Rockets",
-      "cardDescription": "Diseño de rótulos para vehículos de una cadena de restaurantes",
-      "title": "Diseño de rótulos para vehículos de Johnny Rockets",
-      "description": "Johnny Rockets es una cadena de restaurantes que inició en el año 1986 en los Ángeles California. Siete años después abrió su primer restaurante en México, teniendo un crecimiento continuo que le ha permitido posicionarse con más de 300 sucursales en todo el mundo.",
-      "weDo": ["Diseño de rótulos"],
-      "challenge": ["La sucursal ubicada en la plaza Galerías de Mérida requirió el diseño para la rotulación de sus vehículos, respetando el estilo gráfico relativo a la época de los 50’s y 60’s por el cual es conocida la franquicia."
-      ],
-      "solution": ["Se inicia el proyecto tomando fotografías de los vehículos y midiendo las áreas de trabajo. Después se elabora un mapa digital con base en las medidas, a fin de obtener un desplegado que cubra todas las caras externas de las vagonetas.",
-      "Con el trazo delimitado, se procede con el diseño de propuestas utilizando elementos gráficos que respetaran la personalidad de la marca, así como diverso material fotográfico.",
-      "El resultado es un diseño vistoso, adecuado al estilo de Johnny Rockets y con la función añadida de informar y publicitar el restaurante a los transeúntes."
-      ],
-      "metaTitle": "Nonacsa - Proyecto web",
-      "metaDescription": "Proyecto de diseño y desarrollo web para Nonacsa."
-    },
-    "fitpadel": {
-      "category": "Branding",
-      "sector": "Padel",
-      "client": "Fitpadel",
-      "cardDescription": "Branding para una empresa de rentas de canchas de pádel",
-      "title": "Branding para Fitpádel",
-      "description": "Fitpádel es una marca que surge de la necesidad de acercar el pádel a jóvenes en zonas de nivel socioeconómico bajo y medio, a través de canchas de la más alta calidad con la marca Adidas, a un precio accesible. Conformada por un equipo comprometido a extender el gusto por el pádel y acercarlo a más y nuevas generaciones que desean practicarlo al nivel más alto, o bien como un hobby saludable y social.",
-      "weDo": ["Estrategia de posicionamiento", "Diseño de logo", "Identidad corporativa"],
-      "challenge": ["Como empresa de reciente creación, Fitpádel carecía de nombre en sus inicios, así como de una estrategia de comunicación, logo e identidad. Además, debía apelar a los jóvenes a través de una imagen que resultara atractiva, moderna y dinámica. Se debía lograr una sinergia con Adidas, pues las canchas instaladas están certificadas por la marca alemana."],
-      "solution": ["Nuestra solución fue crear una estrategia de comunicación partiendo de los diferenciadores de la empresa, entre las que destacaban que eran el único negocio de renta de canchas marca Adidas, así como coaches certificados en ese sector de la población.",
-      "Otro aspecto era su enfoque hacia un sector joven, a quien se le pueda brindar la oportunidad de una vida sana, saludable, una vida fit. Por tal motivo, se opta por Fitpádel, un nombre claro y que no requería mayor explicación. El logo presenta los colores oficiales - verde y azul - de las canchas de pádel Adidas como un reforzador de su vínculo con dicha marca.",
-      "Como elemento secundario, se opta por la simpleza de un trazo rectangular, en representación de las canchas de pádel, pero a fin de otorgarle mayor dinamismo al trazo, se decide presentar en ángulo, con movimiento.",
-      "Por último, se crea una identidad dinámica, que juega con la profundidad de los elementos al entrelazarse con las líneas del rectángulo."
-      ],
-      "metaTitle": "Marker - Proyecto de branding",
-      "metaDescription": "Proyecto de identidad y sistema visual para Marker."
-    },
-    "fotoideas": {
-      "category": "Branding",
-      "sector": "Imprenta",
-      "client": "Fotoideas",
-      "cardDescription": "Diseño de identidad corporativa para una empresa de impresión",
-      "title": "Diseño de logo e identidad corporativa para Fotoideas",
-      "description": "Fotoideas es un negocio que nace de la idea de facilitar el servicio de impresión de fotos, en una era donde la digitalización de las imágenes es lo que predomina en el mercado. Su valor como marca se halla en que dichas fotos pueden ser subidas a una plataforma web por parte del usuario, para solicitar su impresión en papel, o bien en un catálogo de sustratos y productos a elegir, desde lienzos y tazas, hasta almohadas y playeras. Además, con entrega a domicilio, a cualquier parte de la república mexicana.",
-      "weDo": ["Diseño de logo", "Identidad corporativa"],
-      "challenge": ["La empresa contaba con una marca en existencia para sus tiendas físicas, sin embargo al ser este un servicio en línea, la imagen no comunicaba adecuadamente sus valores. A partir de aquí surge la necesidad de crear una identidad pertinente a sus características y diferenciadores como negocio."],
-      "solution": ["Se creó un logo adecuado a sus valores de marca, a los atributos que la hacen especial, una vía fácil para que el usuario suba sus fotos (representado por una cámara fotográfica) a una plataforma digital (forma rectangular, un monitor) y con unos cuantos clics, pueda personalizar múltiples artículos para posteriormente recibirlos en su hogar (pin de ubicación)."],
-      "metaTitle": "Marker - Proyecto de branding",
-      "metaDescription": "Proyecto de identidad y sistema visual para Marker."
-    },
-    "grand-marina-kinuh": {
-      "category": "Branding",
-      "sector": "Club Náutico",
-      "client": "Grand Marina Kinuh",
-      "cardDescription": "Rebranding para un complejo turístico náutico",
-      "title": "Rebranding para la Grand Marina Kinuh",
-      "description": "La Grand Marina Kinuh es un destino náutico exclusivo, ubicado en Telchac Puerto en Yucatán y está conformada por una marina con muelles flotantes, villas para hospedarse, un restaurante gourmet, un snack bar y una infraestructura importante para llevar a cabo eventos deportivos y sociales de gran tamaño.",
-      "weDo": ["Estrategia de posicionamiento", "Identidad corporativa"],
-      "challenge": ["La Grand Marina posee una infraestructura como ninguna otra marina de la costa yucateca, sin embargo su enfoque carecía de fuerza y no lograba transmitir de forma clara sus valores como marca. El personal no tenía del todo claro la razón de ser de la marina, así como qué debían cuidar mas allá del servicio puntual que les toca cubrir en su día a día.",
-      "Se necesitaba una estrategia que pudiera brindar ideas claras sobre el camino a recorrer. Por otro lado, esta serie de faltantes daban como resultado una estructura poco eficiente en sus canales de comunicación. El mensaje no era claro, porque no se tenía certeza sobre cómo abordar a su audiencia. No se contaba con una personalidad bien definida para la marca, lo cual complicaba una conexión con su público."
-      ],
-      "solution": ["Como parte del proceso, se genera una estrategia que busca establecer un sentido y una razón de ser a la marina. Se define su esencia, los motivos para ser y existir como negocio. Se analizan las tendencias del mercado sobre las cuales la Grand Marina puede actuar y comunicar.",
-      "Se analiza su arquitectura de marca, el cómo debe proyectarse de adentro hacia afuera. Se construyen los buyer persona, a fin de conocer y empatizar con nuestra audiencia, saber dónde se encuentra y cómo podemos llamar su atención.",
-      "En el aspecto gráfico, se hacen mejoras sutiles en el logo, pues este funciona pero mantenía algunos trazos erráticos o poco pulidos en su imagotipo."
-      ],
-      "metaTitle": "Marker - Proyecto de branding",
-      "metaDescription": "Proyecto de identidad y sistema visual para Marker."
-    },
-    "haustiere": {
-      "category": "Branding",
-      "sector": "Veterinaria",
-      "client": "Haustiere",
-      "cardDescription": "Rebranding para una empresa del sector médico veterinario",
-      "title": "Rediseño de identidad para Haustiere",
-      "description": "Haustiere es un negocio enfocado en el cuidado y nutrición de las mascotas, especialmente perros y gatos. Se especializa en la venta de productos alimenticios de las marcas mas reconocidas para las mascotas, así como la promoción al cuidado y la salud de los animales.",
-      "weDo": ["Rediseño de logo", "Identidad corporativa"],
-      "challenge": ["Como empresa de reciente creación contaba con su nombre comercial Haustiere, pero carecía de un logo e identidad definidos. Tampoco contaban con una estrategia de marketing para definir las herramientas y los canales para la difusión del negocio y sus productos."],
-      "solution": ["Tras un análisis de sus objetivos a corto y mediano plazo, se opta por una imagen con un enfoque amplio y general sin delimitarlo a un servicio en específico, sino mas bien a un sentimiento. Utilizamos la característica que siempre está presente en todo lo que promueve Haustiere, amor y cariño por los animales.",
-      "Tomando como referencia lo anterior, se utiliza el corazón como símbolo universal del amor y se crea un juego gráfico que facilita la percepción del rostro de una mascota, sin definir si es un perro o gato.",
-      "Posteriormente se elige una tipografía legible, suave en sus trazos y adecuada al imagotipo, que proyectara el sentimiento amigable y de bienestar de la marca.",
-      "Tras la obtención del logo, nos dispusimos a extender su identidad mediante aplicaciones gráficas y artículos promocionales para difundir los valores y el alcance de Haustiere."
-      ],
-      "metaTitle": "Marker - Proyecto de branding",
-      "metaDescription": "Proyecto de identidad y sistema visual para Marker."
-    },
     "iotam": {
       "category": "Web",
       "sector": "Tecnología",
@@ -512,44 +730,16 @@
       "solution": "Al comienzo del proceso de investigación, el logo original - una representación figurativa de una gota - nunca formó parte de aquello que sufriría alguna modificación o actualización, sin embargo, conforme se avanzaba en la estrategia, resultaba cada vez mas evidente que este no representaba aquello que hacían de Suhissa especial. Su aporte no era el agua, sino la medición de esta a través de tecnología en software y hardware, así como válvulas y precisión telemétrica. El problema fue más evidente cuando decidimos usar su logo original sobre un garrafón de agua o una lavandería, a modo de ejemplo de como no estaba enfocado en lo que ellos realmente hacían, pues ese logo podría funcionar bien en los dos ejemplos anteriores. Lo importante era representar en primer lugar a la tecnología detrás para la medición del agua, por tal motivo se abstraen conceptos como los sistemas de medición (código) y telemetría, el mundo como medio donde se mide, la sonrisa de un buen servicio ofrecido, fortaleza detectada durante el proceso de investigación, y como elemento secundario pero aún relevante, la gota de agua. Con estos 4 elementos se crea un nuevo logo, desde donde se extiende para dar lugar a una identidad moderna, tecnológica y sobre todo, industrial.",
       "metaTitle": "Marker - Proyecto de branding",
       "metaDescription": "Proyecto de identidad y sistema visual para Marker."
-    },
-    "linmex": {
-      "category": "Branding",
-      "sector": "Inmobiliario",
-      "client": "Linmex",
-      "cardDescription": "Rebranding para una empresa del sector inmobiliario",
-      "title": "Rebranding para Linmex",
-      "description": "Linmex es una empresa que se define como una comunidad de líderes inmobiliarios en Mérida, Yucatán, en continua búsqueda de oportunidades de cambio para la industria de los Bienes Raíces, a través de propuestas innovadoras que propicien una mejor calidad de vida para sus inversionistas, colaboradores y la sociedad en general.",
-      "weDo": ["Estrategia de posicionamiento", "Rediseño de logo", "Identidad corporativa", "Sitio web"],
-      "challenge": ["Linmex ya contaba con una imagen, sin embargo ya no se sentían representados por ella. Adicionalmente su logo se parecía visualmente a otro, lo cual ocasionaba problemas para lograr establecer una identidad propia. Por tal motivo, resultó importante llevar a cabo un rebranding completo, desde donde se pudiera construir una nueva identidad con base a sus valores, esencia y diferenciadores."],
-      "solution": ["Como parte del proceso de investigación, se detectaron diferenciadores que eran clave durante el proceso de trabajo que desempeña Linmex con sus socios, asesores y desarrollos. En primer lugar, ofrecen crecimiento para sus inversionistas, tanto a socios capitalistas como aportadores.",
-      "También brindan dirección a sus asesores internos y externos, a fin de que cuenten con las herramientas y el conocimiento para ser más efectivos en la venta de las propiedades. Por último, logran el éxito en cada nuevo proyecto mediante una metodología probada, sistémica y funcional.",
-      "Estos fueron los atributos que dieron lugar a su identidad empezando con la imagen del logo, una abstracción de esos tres conceptos base. A partir de ahí, la identidad refuerza los mismos tres componentes, impulsada por un color dinámico, moderno y joven, y equilibrada por una estructura de contenidos formal y sobria."
-      ],
-      "metaTitle": "Marker - Proyecto de branding",
-      "metaDescription": "Proyecto de identidad y sistema visual para Marker."
-    },
-    "nervo": {
-      "category": "Branding",
-      "sector": "Inmobiliario",
-      "client": "Nervo",
-      "cardDescription": "Branding para una empresa del sector inmobiliario",
-      "title": "Identidad de marca para Marker",
-      "description": "Nervo es una inmobiliaria conformada por un equipo de expertos en el sector, comprometido con cada cliente para encontrar la propiedad que mejor se ajuste a lo que necesita, a través del entendimiento de sus requerimientos y una investigación exhaustiva de la oferta.",
-      "weDo": ["Estrategia de posicionamiento", "Diseño de logo", "Identidad corporativa"],
-      "challenge": ["Nervo era una empresa de reciente creación cuando acudieron con nosotros, por lo tanto carecían de nombre e identidad. Por tal motivo, el primer reto fue encontrar un nombre corto que pudiera registrarse. Para lograrlo, iniciamos una investigación de aquellos valores que hacen único y especial a la empresa."],
-      "solution": ["Se inicia con el análisis del principal valor que ofrece la inmobiliaria a sus clientes, la cual consiste en la habilidad de conectar a quien busca adquirir una vivienda con la propiedad perfecta, todo a través del conocimiento del mercado inmobilario, así como de las necesidades de su cliente.",
-      "Este concepto se abstrae a través de una alegoría hacia el nervio humano, que se definen como estructuras conductoras que reciben y envían mensajes entre el cuerpo y el encéfalo. En este caso, la inmobiliaria es como un nervio, porque reciben la información de su cliente y funcionan como conductores de esa data para recibir como resultado la propiedad ideal. Nervio viene de un origen etimológico Nervorum, de ahí se reduce a Nervo.",
-      "Posteriormente este mismo concepto de conexión, es utilizado para dar forma a su logo e identidad corporativa."
-      ],
-      "metaTitle": "Branding estratégico para Nervo inmobiliaria",
-      "metaDescription": "Proyecto de identidad y sistema visual para Nervo."
     }
+    
   },
   "ProjectsList": {
+    "filterDiscipline": "Disciplina: <strong>{label}</strong>",
+    "clearDiscipline": "Quitar filtro",
     "filterAll": "Todos los proyectos",
+    "filterSectorAll": "Todos los sectores",
     "filterCategoryLabel": "Por categoría",
-    "filterSectorLabel": "Por industria",
+    "filterSectorLabel": "Por sector",
     "sortLabel": "Ordenar por",
     "sortNewest": "Más nuevo",
     "sortOldest": "Más antiguo",

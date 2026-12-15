@@ -30,6 +30,7 @@ export default async function ProjectsPage({ params }: PageProps) {
     return {
       slug: project.slug,
       categoryKey: project.categoryKey,
+      disciplines: project.disciplineKeys?.map((key) => ({key, label: t(`disciplineLabels.${key}`)})),
       sectorKey: project.sectorKey,
       createdAt: project.createdAt,
       category: data.category,

@@ -293,25 +293,54 @@
     "titleYear": "Inicio del proyecto",
     "titleChallenge": "Qué necesitaba resolverse",
     "titleSolution": "Proceso creativo",
+    "aboutProjectLabel": "About the project",
+    "projectSector": "Sector",
+    "projectDisciplines": "Disciplines",
+    "projectYear": "Year",
+    "projectLogo": "{client} logo",
+    "disciplineLabels": {
+      "brand-strategy": "Brand strategy",
+      "logo-design": "Logo design",
+      "visual-identity": "Visual identity",
+      "web-design": "Web design",
+      "corporate-website": "Corporate website",
+      "ecommerce": "E-commerce",
+      "landing-page": "Landing page",
+      "web-development": "Web development",
+      "signage": "Signage design",
+      "social-media-design": "Social media design"
+    },
     "suhissa": {
       "category": "Branding",
       "sector": "Industrial",
       "client": "Suhissa",
       "cardDescription": "Rebranding para una empresa del sector tecnológico hidráulico",
-      "title": "Estrategia de marca y rebranding",
-      "description": "Suhissa es una empresa líder a nivel nacional en la implementación de tecnologías para la medición de flujos, con 15 años de servicio continuo, encargada de la asesoría y elaboración de proyectos de ingeniería hidráulica, integrando productos y servicios para brindar soluciones innovadoras en el manejo de las aguas nacionales y procesos industriales.",
-      "weDo": ["Rediseño de logo", "Identidad corporativa"],
-      "challenge": [
-        "A pesar de ser una empresa enfocada a brindar soluciones tecnológicas para el sector industrial a nivel nacional, con un alcance importante y clientes que son referencia en sus respectivos mercados, Suhissa seguía recibiendo llamadas de particulares por error, buscando piezas a granel para sus instalaciones en casa, servicio que no era parte de su oferta.",
-        "La razón de que se diera esta confusión, radicaba principalmente en que su mensaje no era del todo claro, era general y ambiguo. Era necesario una reestructuración en su comunicación, tanto en el fondo como en la forma."
-        ],
-      "solution": [
-        "Al comienzo del proceso de investigación, el logo original - una representación figurativa de una gota - nunca formó parte de aquello que sufriría alguna modificación o actualización, sin embargo, conforme se avanzaba en la estrategia, resultaba cada vez mas evidente que este no representaba aquello que hacían de Suhissa especial. Su aporte no era el agua, sino la medición de esta a través de tecnología en software y hardware, así como válvulas y precisión telemétrica.",
-        "El problema fue más evidente cuando decidimos usar su logo original sobre un garrafón de agua o una lavandería, a modo de ejemplo de como no estaba enfocado en lo que ellos realmente hacían, pues ese logo podría funcionar bien en los dos ejemplos anteriores.",
-        "Lo importante era representar en primer lugar a la tecnología detrás para la medición del agua, por tal motivo se abstraen conceptos como los sistemas de medición (código) y telemetría, el mundo como medio donde se mide, la sonrisa de un buen servicio ofrecido, fortaleza detectada durante el proceso de investigación, y como elemento secundario pero aún relevante, la gota de agua. Con estos 4 elementos se crea un nuevo logo, desde donde se extiende para dar lugar a una identidad moderna, tecnológica y sobre todo, industrial."
-        ],
-      "metaTitle": "Estrategia de marca para Suhissa",
-      "metaDescription": "Proyecto de identidad y sistema visual para Marker."
+      "disciplines": [
+        "Brand strategy",
+        "Logo redesign",
+        "Visual identity"
+      ],
+      "description": "We developed a brand strategy and a new visual identity for Suhissa, a hydraulic engineering company, to communicate its technological expertise and strengthen its position in the industrial sector.",
+      "concepts": {
+        "systems": "Systems",
+        "world": "World",
+        "service": "Service",
+        "water": "Water"
+      },
+      "editorial": {
+        "concept": "Our research showed that what sets Suhissa apart is the technology it uses to measure water. This insight led us to rethink its visual identity.",
+        "identity": "The new symbol brings together four ideas: measurement systems, the world in which they are used, a commitment to service, and water. Together, they form a visual language with a technological and industrial character."
+      },
+      "aboutProject": [
+        "Suhissa is a Mexican company specializing in flow measurement technologies and hydraulic engineering solutions for industry.",
+        "Despite its track record and nationwide reach, there was a disconnect between what the company specialized in and how people perceived its brand. Its communications drew inquiries from homeowners looking for domestic plumbing products, which fell outside its services.",
+        "During our research, we found that the water droplet at the heart of its visual identity reinforced that perception. A redesign was initially outside the scope, but the research prompted us to reconsider what the symbol stood for.",
+        "Suhissa’s value lies in the technology that makes it possible to measure, monitor and manage water with precision.",
+        "That insight led to a symbol that brings together references to measurement and telemetry, the world in which those systems are used, a commitment to service, and water as a link to the previous identity.",
+        "The result is a visual identity with a technological, industrial character that communicates Suhissa’s expertise and reflects the work it does."
+      ],
+      "metaTitle": "Suhissa — Brand strategy and rebranding | Marker",
+      "metaDescription": "Brand strategy and visual identity redesign for Suhissa, a specialist in measurement technologies and industrial hydraulic engineering."
     },
     "ravelos": {
       "category": "Branding",
@@ -528,6 +557,8 @@
     }
   },
   "ProjectsList": {
+    "filterDiscipline": "Discipline: <strong>{label}</strong>",
+    "clearDiscipline": "Clear filter",
     "filterAll": "Todos los proyectos",
     "filterCategoryLabel": "Por categoría",
     "filterSectorLabel": "Por industria",

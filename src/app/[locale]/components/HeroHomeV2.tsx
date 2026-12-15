@@ -3,6 +3,7 @@
 import {useRef} from "react";
 import {useTranslations} from "next-intl";
 import AnimatedButton from "@/app/globals/components/buttons/AnimatedButton";
+import {prepareHeroIntro} from "@/app/globals/lib/heroIntro";
 import {useGsapCore} from "@/app/globals/lib/gsapClient";
 import {useIsomorphicLayoutEffect} from "@/app/globals/hooks/useIsomorphicLayoutEffect";
 import Link from "next/link";
@@ -44,18 +45,20 @@ export default function HeroHomeV2() {
 
       // La entrada vive en los elementos interiores para que el scroll
       // pueda animar sus contenedores de forma independiente.
-      gsap.timeline({defaults: {ease: "power3.out"}})
-        .from(".hero-v2__eyebrow", {opacity: 0, y: 20, duration: 0.6})
-        .from(".hero-v2__title", {opacity: 0, y: 35, duration: 0.9}, "-=0.35")
-        .from(".v2__buttons", {opacity: 0, y: 20, duration: 0.7}, "-=0.5")
-        .from(".hero-v2__description", {opacity: 0, y: 25, duration: 0.8}, "-=0.45")
-        .from(videoFrame, {opacity: 0, scale: 0.92, duration: 1.1}, "-=0.75");
+      if (prepareHeroIntro(root)) {
+        gsap.timeline({defaults: {ease: "power3.out"}})
+          .from(".hero-v2__eyebrow", {opacity: 0, y: 20, duration: 0.6})
+          .from(".hero-v2__title", {opacity: 0, y: 35, duration: 0.9}, "-=0.35")
+          .from(".v2__buttons", {opacity: 0, y: 20, duration: 0.7}, "-=0.5")
+          .from(".hero-v2__description", {opacity: 0, y: 25, duration: 0.8}, "-=0.45")
+          .from(videoFrame, {opacity: 0, scale: 0.92, duration: 1.1}, "-=0.75");
+      }
 
       const scrollTl = gsap.timeline({
         defaults: {ease: "none"},
         scrollTrigger: {
           trigger: root,
-          start: "top 70px",
+          start: "top var(--nav-height)",
           end: "bottom bottom",
           scrub: true,
           invalidateOnRefresh: true,
@@ -118,7 +121,7 @@ export default function HeroHomeV2() {
   }, [gsap]);
 
   return (
-    <section className="section__hero-v2" ref={rootRef}>
+    <section className="section__hero-v2" ref={rootRef} data-hero-intro="desktop">
       {/* =========================
           CONTENIDO
       ========================== */}
@@ -127,15 +130,15 @@ export default function HeroHomeV2() {
         <div className="column__2 hero-v2__main" ref={titleRef}>
           <div className="col__left">
             <div className="hero-v2__copy">
-              <h1 className="hero-v2__eyebrow">
+              <h1 className="hero-v2__eyebrow" data-hero-intro-item>
                 {t("heroTitle")}
               </h1>
 
-              <h2 className="hero-v2__title">
+              <h2 className="hero-v2__title" data-hero-intro-item>
                 {t("heroSubtitle")}
               </h2>
 
-              <div className="btn__wrapper v2__buttons">
+              <div className="btn__wrapper v2__buttons" data-hero-intro-item>
                 <AnimatedButton
                   label={t("heroPrimaryCta")}
                   href="/projects"
@@ -155,7 +158,7 @@ export default function HeroHomeV2() {
           ref={descriptionRef}
         >
           <div className="col__left">
-            <p className="hero-v2__description">
+            <p className="hero-v2__description" data-hero-intro-item>
               {t("heroDescription")}
             </p>
             <Link href="/projects" className="underline">Ver proyectos</Link>
@@ -177,7 +180,7 @@ export default function HeroHomeV2() {
       <div className="hero-v2__media-track">
         <div className="hero-v2__media-sticky">
           <div
-            className="hero-v2__video-frame"
+            className="hero-v2__video-frame" data-hero-intro-item
             ref={videoFrameRef}
           >
             <video

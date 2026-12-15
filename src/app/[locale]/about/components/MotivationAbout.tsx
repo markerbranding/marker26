@@ -50,7 +50,7 @@ export default function MotivationAbout() {
   }, [gsap]);
 
   return (
-    <section className="section__motivation" ref={rootRef} data-marker-x="80">
+    <section className="section__motivation" ref={rootRef} data-marker-x="70">
         <div className="column__2">
             <div className="col__left">
                 <div className="content__wrapper">
@@ -74,14 +74,6 @@ export default function MotivationAbout() {
             </div>
 
             <div className="col__right">
-                <div className="img__wrapper">
-                    <Image
-                        src={aboutData.motivation.image}
-                        alt={t("motivationImageAlt")}
-                        placeholder="blur"
-                        className="motivation__image"
-                    />
-                </div>
             </div>
         </div>
     </section>

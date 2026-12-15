@@ -185,7 +185,7 @@
                 pointer-events: none;
                 .scroll-video__wrapper {
                     position: sticky;
-                    top: 70px;
+                    top: var(--nav-height);
                     height: calc(40vh - 30px);
                     max-height: 40vh;
                 }

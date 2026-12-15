@@ -9,8 +9,6 @@ import {
   useState
 } from "react";
 
-import {DrawSVGPlugin} from "gsap/DrawSVGPlugin";
-
 import {useGsapCore} from "@/app/globals/lib/gsapClient";
 import {useIsomorphicLayoutEffect} from "@/app/globals/hooks/useIsomorphicLayoutEffect";
 
@@ -46,9 +44,9 @@ export default function AboutMarkerExperience({
   children,
 
   desktopFramesBase = "/about/marker/desktop/frame_",
-  mobileFramesBase = desktopFramesBase,
+  mobileFramesBase = "/about/marker/mobile/frame_",
 
-  frameCount = 156,
+  frameCount = 155,
   frameExtension = "webp",
   framePadding = 4,
 
@@ -59,7 +57,7 @@ export default function AboutMarkerExperience({
   mobileMovementScale = 1,
 
   markerTipX = 0.492,
-  markerTipY = 0.96
+  markerTipY = 0.97
 }: Props) {
   const inkPatternId = useId();
 
@@ -87,6 +85,8 @@ export default function AboutMarkerExperience({
   const strokePathRef =
     useRef<SVGPathElement | null>(null);
 
+  const entryPathRef = useRef<SVGPathElement | null>(null);
+  const entryCompletedRef = useRef(false);
 
   const framesRef =
     useRef<HTMLImageElement[]>([]);
@@ -354,6 +354,7 @@ export default function AboutMarkerExperience({
       !markerRef.current ||
       !guidePathRef.current ||
       !strokePathRef.current ||
+      !entryPathRef.current ||
       !framesReady
     ) {
       return;
@@ -372,10 +373,11 @@ export default function AboutMarkerExperience({
     const marker =
       markerRef.current;
 
-    const sticky = marker.parentElement;
+    const sticky = marker.parentElement?.querySelector<HTMLElement>(".about-marker-experience__sticky");
     if (!sticky) return;
 
     const heroMarkerStart = root.querySelector(".section__hero .col__right");
+    const motivationColumn = root.querySelector(".section__motivation .column__2");
 
     const guidePath =
       guidePathRef.current;
@@ -383,11 +385,7 @@ export default function AboutMarkerExperience({
     const strokePath =
       strokePathRef.current;
 
-
-    gsap.registerPlugin(
-      DrawSVGPlugin
-    );
-
+    const entryPath = entryPathRef.current;
 
     const ctx =
       gsap.context(() => {
@@ -448,7 +446,30 @@ export default function AboutMarkerExperience({
           0;
 
         let compactTipOffset = 0;
-        let compactMarkerOffset = 0;
+        let desktopTipOffset = 0;
+        let desktopEndOffset = 0;
+        let desktopEndBlendStart = 1;
+
+        const animateEntry =
+          !entryCompletedRef.current &&
+          window.scrollY <= 2 &&
+          !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        const showEntryTrail = animateEntry || entryCompletedRef.current;
+        const entry = {progress: animateEntry ? 0 : 1};
+        let entryLength = 0;
+        let entryTarget: {x: number; y: number} | undefined;
+
+        const renderEntry = () => {
+          const point = entryTarget && entryPath.getPointAtLength(entryLength * entry.progress);
+          gsap.set(canvas, {
+            x: point && entryTarget ? point.x - entryTarget.x : 0,
+            y: point && entryTarget ? point.y - entryTarget.y : 0,
+            autoAlpha: Math.min(1, entry.progress * 4),
+          });
+
+          entryPath.style.strokeDashoffset = String(1 - entry.progress);
+          entryPath.style.visibility = showEntryTrail && entry.progress > 0 ? "visible" : "hidden";
+        };
 
         /*
          * ======================================
@@ -512,12 +533,14 @@ export default function AboutMarkerExperience({
             const canvasRect = canvas.getBoundingClientRect();
             const centeredTipOffset =
               (sticky.clientHeight - canvasRect.height) / 2 + canvasRect.height * markerTipY;
+            const compactHeroInset = 24;
             const heroStartY = compact && heroMarkerStart
-              ? heroMarkerStart.getBoundingClientRect().top - rootRect.top + canvasRect.height * markerTipY
+              ? heroMarkerStart.getBoundingClientRect().top - rootRect.top
+                + compactHeroInset + canvasRect.height * markerTipY
               : centeredTipOffset;
 
             compactTipOffset = Math.min(centeredTipOffset, heroStartY);
-            compactMarkerOffset = compactTipOffset - centeredTipOffset;
+            desktopTipOffset = centeredTipOffset;
             const tipViewportY = compact
               ? compactTipOffset
               : sticky.getBoundingClientRect().top + centeredTipOffset;
@@ -531,7 +554,7 @@ export default function AboutMarkerExperience({
               );
 
 
-            endY =
+            const naturalEndY =
               gsap.utils.clamp(
                 startY,
                 rootHeight,
@@ -542,6 +565,19 @@ export default function AboutMarkerExperience({
                   tipViewportY
               );
 
+            endY = naturalEndY;
+            desktopEndOffset = 0;
+            if (!compact && motivationColumn) {
+              const rect = motivationColumn.getBoundingClientRect();
+              const centerY = rect.top - rootRect.top + rect.height / 2;
+              const tipY = centerY + canvasRect.height * (markerTipY - 0.5);
+              endY = gsap.utils.clamp(startY, rootHeight, tipY);
+              desktopEndOffset = endY - naturalEndY;
+              desktopEndBlendStart = Math.max(
+                0,
+                1 - (viewportHeight * 0.75) / Math.max(1, rootHeight - viewportHeight)
+              );
+            }
 
             /*
              * ==================================
@@ -578,13 +614,29 @@ export default function AboutMarkerExperience({
                 const side = getMarkerSide(styles);
                 const x = side * maxHorizontalTravel * movementScale;
                 const next = elements[index + 1];
-                const changesSide = next && side !== getMarkerSide(getComputedStyle(next));
-                const exitOffset = changesSide ? canvasRect.height * markerTipY : 0;
+                const entryY = top + (parseFloat(styles.paddingTop) || 0);
+                const sectionEndY = top + rect.height;
+                let exitY = sectionEndY;
 
-                // El giro empieza cuando el cuerpo del marcador ya salió del bloque.
+                if (next) {
+                  const nextStyles = getComputedStyle(next);
+                  if (side !== getMarkerSide(nextStyles)) {
+                    const nextEntryY = next.getBoundingClientRect().top - rootRect.top
+                      + (parseFloat(nextStyles.paddingTop) || 0);
+                    const gap = nextEntryY - sectionEndY;
+                    // Deja espacio para el giro antes de entrar al siguiente carril.
+                    exitY = Math.min(
+                      sectionEndY + canvasRect.height * markerTipY,
+                      nextEntryY - Math.max(1, gap * 0.45)
+                    );
+                  }
+                }
+
+                const entryAnchor = { y: entryY, x };
+                if (exitY <= entryY) return [entryAnchor];
                 return [
-                  { y: top + (parseFloat(styles.paddingTop) || 0), x },
-                  { y: top + rect.height + exitOffset, x },
+                  entryAnchor,
+                  { y: exitY, x },
                 ];
               }
 
@@ -646,28 +698,14 @@ export default function AboutMarkerExperience({
               ];
 
 
+            let endX = startX;
             for (
               const anchor of rawAnchors
             ) {
-
-              if (
-                anchor.y > startY &&
-                anchor.y < endY
-              ) {
-
-                anchors.push(
-                  anchor
-                );
-              }
+              if (anchor.y <= startY || anchor.y >= naturalEndY) continue;
+              endX = anchor.x;
+              if (anchor.y < endY) anchors.push(anchor);
             }
-
-
-            const endX =
-              anchors[
-                anchors.length - 1
-              ]?.x ??
-              startX;
-
 
             anchors.push({
               y:
@@ -701,6 +739,20 @@ export default function AboutMarkerExperience({
                     anchor.y
                 })
               );
+
+            if (showEntryTrail) {
+              const start = points[0];
+              const offscreenX = rootWidth + canvasRect.width * markerTipX + 8;
+              const distance = offscreenX - start.x;
+              const entryY = Math.max(0, start.y - 26);
+              entryPath.setAttribute(
+                "d",
+                `M ${offscreenX} ${entryY} C ${offscreenX - distance * 0.35} ${entryY}, ${start.x + distance * 0.3} ${start.y}, ${start.x} ${start.y}`
+              );
+              entryTarget = start;
+              entryLength = entryPath.getTotalLength();
+            }
+            renderEntry();
 
 
             /*
@@ -787,21 +839,6 @@ export default function AboutMarkerExperience({
 
         /*
          * ======================================
-         * DRAW INITIAL
-         * ======================================
-         */
-
-        gsap.set(
-          strokePath,
-          {
-            drawSVG:
-              "0% 0%"
-          }
-        );
-
-
-        /*
-         * ======================================
          * GET LENGTH AT Y
          * ======================================
          *
@@ -869,10 +906,25 @@ export default function AboutMarkerExperience({
          * ======================================
          */
 
+        const heroFrame = heroMarkerStart?.querySelector(".frame");
+        const frameIsAppearing = heroFrame && Number(getComputedStyle(heroFrame).opacity) > 0.2;
+        const entryTween = animateEntry ? gsap.to(entry, {
+          progress: 1,
+          delay: frameIsAppearing ? 0 : 0.65,
+          duration: 0.85,
+          ease: "power1.out",
+          onUpdate: renderEntry,
+          onComplete: () => { entryCompletedRef.current = true; },
+        }) : null;
+
         const renderExperience =
           (
             scrollProgress: number
           ) => {
+
+            if (scrollProgress > 0.001 && entry.progress < 1) {
+              entryTween?.progress(1);
+            }
 
             const progress =
               gsap.utils.clamp(
@@ -923,9 +975,8 @@ export default function AboutMarkerExperience({
 
 
             const compact = responsiveLayout.matches;
-            const tipViewportY = compact
-              ? sticky.getBoundingClientRect().top + compactTipOffset
-              : canvasRect.top + canvasRect.height * markerTipY;
+            const tipViewportY =
+              sticky.getBoundingClientRect().top + (compact ? compactTipOffset : desktopTipOffset);
 
 
             const tipInsideRootY =
@@ -933,11 +984,16 @@ export default function AboutMarkerExperience({
               rootRect.top;
 
 
+            const endBlend = desktopEndOffset
+              ? gsap.utils.clamp(0, 1, (progress - desktopEndBlendStart) / (1 - desktopEndBlendStart))
+              : 0;
             const currentY =
               gsap.utils.clamp(
                 startY,
                 endY,
-                tipInsideRootY
+                !compact && motivationColumn && progress === 1
+                  ? endY
+                  : tipInsideRootY + desktopEndOffset * endBlend * endBlend
               );
 
 
@@ -953,37 +1009,9 @@ export default function AboutMarkerExperience({
               );
 
 
-            const drawPercentage =
-                pathLength > 0
-                    ? (
-                    currentLength /
-                    pathLength
-                    ) *
-                    100
-                    : 0;
-
-            const hasStartedDrawing =
-                drawPercentage > 0.05;
-
-            /*
-             * ==================================
-             * 4. DrawSVG
-             * ==================================
-             */
-
-            gsap.set(
-                strokePath,
-                {
-                    drawSVG:
-                    `0% ${drawPercentage}%`,
-
-                    visibility:
-                    hasStartedDrawing
-                        ? "visible"
-                        : "hidden"
-                }
-                );
-
+            // La punta y el extremo del trazo comparten la misma longitud del recorrido.
+            strokePath.style.strokeDasharray = `${currentLength}px ${pathLength}px`;
+            strokePath.style.visibility = currentLength > 0.5 ? "visible" : "hidden";
 
             /*
              * ==================================
@@ -1017,11 +1045,7 @@ export default function AboutMarkerExperience({
              */
 
             const markerTipOffsetX =
-              canvasRect.width *
-              (
-                markerTipX -
-                0.5
-              );
+              canvasRect.width * markerTipX;
 
 
             /*
@@ -1036,7 +1060,7 @@ export default function AboutMarkerExperience({
                 x:
                   pathOffsetFromCenter -
                   markerTipOffsetX,
-                y: compact ? compactMarkerOffset + Math.max(0, startY - tipInsideRootY) : 0,
+                y: pathPoint.y - canvasRect.height * markerTipY,
                 visibility: "visible"
               }
             );
@@ -1062,16 +1086,6 @@ export default function AboutMarkerExperience({
               */
 
               buildStablePath();
-
-              /*
-              * Reiniciamos DrawSVG para que
-              * recalcule la nueva longitud.
-              */
-
-              gsap.set(strokePath, {
-                drawSVG: "0% 0%",
-                visibility: "hidden"
-              });
 
               /*
               * Volvemos a colocar el marcador
@@ -1118,36 +1132,8 @@ export default function AboutMarkerExperience({
               requestAnimationFrame(
                 () => {
 
-                  /*
-                   * Únicamente en un resize
-                   * real reconstruimos la
-                   * geometría.
-                   */
-
-                  buildStablePath();
-
-
-                  /*
-                   * Reiniciamos el estado
-                   * interno de DrawSVG sobre
-                   * la nueva geometría.
-                   */
-
-                    gsap.set(
-                        strokePath,
-                        {
-                            drawSVG: "0% 0%",
-                            visibility: "hidden"
-                        }
-                    );
-
-
                   ScrollTrigger.refresh();
 
-
-                  renderExperience(
-                    st.progress
-                  );
                 }
               );
           };
@@ -1206,6 +1192,11 @@ export default function AboutMarkerExperience({
 
     return () => {
       ctx.revert();
+      entryPath.removeAttribute("d");
+      entryPath.style.removeProperty("stroke-dashoffset");
+      entryPath.style.removeProperty("visibility");
+      strokePath.style.removeProperty("stroke-dasharray");
+      strokePath.style.removeProperty("visibility");
       root.style.removeProperty("--about-marker-height-ratio");
     };
 
@@ -1281,8 +1272,18 @@ export default function AboutMarkerExperience({
 
 
         <path
+          ref={entryPathRef}
+          className="about-marker-experience__stroke about-marker-experience__entry-stroke"
+          stroke={`url(#${inkPatternId}) #b51e1e`}
+          pathLength={1}
+          strokeDasharray={1}
+          strokeDashoffset={1}
+        />
+
+        <path
           ref={strokePathRef}
           className="about-marker-experience__stroke"
+          visibility="hidden"
           stroke={`url(#${inkPatternId}) #b51e1e`}
         />
 
@@ -1298,20 +1299,16 @@ export default function AboutMarkerExperience({
         aria-hidden="true"
       >
 
-        <div className="about-marker-experience__sticky">
+        <div className="about-marker-experience__sticky" />
 
-          <div
-            ref={markerRef}
-            className="about-marker-experience__marker"
-          >
-
-            <canvas
-              ref={canvasRef}
-              className="about-marker-experience__canvas"
-            />
-
-          </div>
-
+        <div
+          ref={markerRef}
+          className="about-marker-experience__marker"
+        >
+          <canvas
+            ref={canvasRef}
+            className="about-marker-experience__canvas"
+          />
         </div>
 
       </div>

@@ -41,6 +41,7 @@ export default function Nav() {
 
   const lastScrollY = useRef(0);
   const langRef = useRef<HTMLDivElement | null>(null);
+  const mobileLangRef = useRef<HTMLDivElement | null>(null);
 
   const basePath = `/${locale}`;
 
@@ -56,6 +57,11 @@ export default function Nav() {
   const currentLocale =
     localeOptions.find((option) => option.value === locale) ??
     localeOptions[0];
+
+  const closeMobileMenu = () => {
+    setIsOpen(false);
+    setIsLangOpen(false);
+  };
 
   const changeLocale = (newLocale: Locale) => {
     if (newLocale === locale) {
@@ -76,8 +82,7 @@ export default function Nav() {
 
     const newPath = segments.join("/") || `/${newLocale}`;
 
-    setIsOpen(false);
-    setIsLangOpen(false);
+    closeMobileMenu();
 
     router.push(newPath);
   };
@@ -86,19 +91,20 @@ export default function Nav() {
    * Cerrar dropdown al hacer click fuera.
    */
   useEffect(() => {
-    const handleClickOutside = (event: MouseEvent) => {
+    const handleClickOutside = (event: PointerEvent) => {
+      const target = event.target as Node;
       if (
-        langRef.current &&
-        !langRef.current.contains(event.target as Node)
+        !langRef.current?.contains(target) &&
+        !mobileLangRef.current?.contains(target)
       ) {
         setIsLangOpen(false);
       }
     };
 
-    document.addEventListener("mousedown", handleClickOutside);
+    document.addEventListener("pointerdown", handleClickOutside);
 
     return () => {
-      document.removeEventListener("mousedown", handleClickOutside);
+      document.removeEventListener("pointerdown", handleClickOutside);
     };
   }, []);
 
@@ -261,19 +267,23 @@ export default function Nav() {
           className={`nav__toggle ${
             isOpen ? "is-open" : ""
           }`}
-          onClick={() =>
-            setIsOpen((prev) => !prev)
-          }
-          aria-label="Abrir menú"
+          onClick={() => {
+            if (isOpen) closeMobileMenu();
+            else setIsOpen(true);
+          }}
+          aria-label={locale === "es"
+            ? (isOpen ? "Cerrar menú" : "Abrir menú")
+            : (isOpen ? "Close menu" : "Open menu")}
           aria-expanded={isOpen}
+          aria-controls="nav-mobile-menu"
         >
-          <span />
-          <span />
-          <span />
+          <span aria-hidden="true" />
+          <span aria-hidden="true" />
         </button>
 
         {/* MOBILE MENU */}
         <div
+          id="nav-mobile-menu"
           className={`nav__menu-mobile ${
             isOpen ? "is-open" : ""
           }`}
@@ -295,9 +305,7 @@ export default function Nav() {
                 >
                   <Link
                     href={link.href}
-                    onClick={() =>
-                      setIsOpen(false)
-                    }
+                    onClick={closeMobileMenu}
                   >
                     {link.label}
                   </Link>
@@ -308,10 +316,17 @@ export default function Nav() {
 
           {/* LANG MOBILE */}
           <div className="nav__mobile-footer">
-            <div className="nav__lang-dropdown nav__lang-dropdown--mobile">
+            <div
+              ref={mobileLangRef}
+              className={`nav__lang-dropdown nav__lang-dropdown--mobile ${
+                isOpen && isLangOpen ? "is-open" : ""
+              }`}
+            >
               <button
                 type="button"
                 className="nav__lang-current"
+                aria-expanded={isOpen && isLangOpen}
+                aria-controls="nav-mobile-language-options"
                 onClick={() =>
                   setIsLangOpen((prev) => !prev)
                 }
@@ -332,7 +347,11 @@ export default function Nav() {
                 <span className="nav__lang-chevron" />
               </button>
 
-              <div className="nav__lang-options">
+              <div
+                id="nav-mobile-language-options"
+                className="nav__lang-options"
+                aria-hidden={!isOpen || !isLangOpen}
+              >
                 {localeOptions
                   .filter(
                     (option) =>
@@ -367,7 +386,7 @@ export default function Nav() {
             <Link
               href={`${basePath}/quote`}
               className="nav__cta nav__cta--mobile"
-              onClick={() => setIsOpen(false)}
+              onClick={closeMobileMenu}
             >
               {t("quote")}
               <Svg variant="ArrowClassic" />

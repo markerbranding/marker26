@@ -22,7 +22,7 @@
         flex-direction: row;
         align-items: center;
         justify-content: space-between;
-        height: 70px;
+        height: var(--nav-height);
         width: 100%;
         .nav__brand {
             .nav__logo {
@@ -106,24 +106,42 @@
         }
         .nav__toggle {
             display: none;
-            flex-direction: column;
-            gap: 4px;
+            place-items: center;
+            width: 44px;
+            height: 44px;
             border: none;
             background: none;
+            color: var(--color-primary);
             cursor: pointer;
             padding: 0;
             span {
-                width: 18px;
+                grid-area: 1 / 1;
+                width: 24px;
                 height: 2px;
-                border-radius: 999px;
+                border-radius: 1px;
                 display: block;
-                background-color: var(--color-primary);
+                background-color: currentColor;
+                transition: transform 0.25s ease;
+
+                &:first-child { transform: translateY(-4px); }
+                &:last-child { transform: translateY(4px); }
+
+                @media (prefers-reduced-motion: reduce) {
+                    transition: none;
+                }
+            }
+
+            &.is-open {
+                color: var(--color-white);
+
+                span:first-child { transform: rotate(45deg); }
+                span:last-child { transform: rotate(-45deg); }
             }
         }
         .nav__menu-mobile {
             display: none;
             position: absolute;
-            inset: 70px 0 auto 0; /* debajo del nav */
+            inset: var(--nav-height) 0 auto 0; /* debajo del nav */
             padding-top: calc(80px + env(safe-area-inset-top, 0px));
             padding-bottom: env(safe-area-inset-bottom, 0px);
             padding-left: max(var(--inline), env(safe-area-inset-left, 0px));
@@ -313,6 +331,10 @@
 body.dark{
     .site__header{
         nav{
+            .nav__toggle {
+                color: var(--color-white);
+            }
+
             .nav__brand{
                 .nav__logo{
                     svg{
@@ -387,7 +409,7 @@ body.dark{
             }
             
             .nav__toggle {
-                display: flex;
+                display: grid;
             }
                 
             .nav__lang__wrapper {

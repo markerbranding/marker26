@@ -1,18 +1,35 @@
 import "./page.scss";
-import Image from "next/image";
 import {notFound} from "next/navigation";
 import {getTranslations} from "next-intl/server";
 import PageBackgroundSetter from "@/app/globals/components/background/PageBackgroundSetter";
 import {getAllSlugs, getProjectBySlug} from "@/app/globals/data/projects.data";
-import Link from "next/link";
 import HeroProjectDetail from "./components/HeroProjectDetail";
-import PreFooter from "@/app/globals/components/footer/PreFooter";
+import ProjectAbout from "./components/ProjectAbout";
+import ProjectContentBlocks from "./components/ProjectContentBlocks";
+import type {ProjectEditorialCopy} from "./components/ProjectEditorialBlock";
+import ProjectGalleryBlock from "./components/ProjectGalleryBlock";
 
 type PageProps = {
   params: Promise<{
     locale: string;
     slug: string;
   }>;
+};
+
+type ProjectCopy = {
+  category: string;
+  title?: string;
+  client: string;
+  description?: string;
+  sector: string;
+  challenge?: string[];
+  solution?: string[];
+  weDo?: string[];
+  metaTitle?: string;
+  metaDescription?: string;
+  concepts?: Record<string, string>;
+  aboutProject?: string[];
+  editorial?: Record<string, string | ProjectEditorialCopy>;
 };
 
 // SSG
@@ -38,10 +55,10 @@ export async function generateMetadata({params}: PageProps) {
     namespace: "Projects",
   });
 
-  const data = t.raw(slug) as any;
+  const data = t.raw(slug) as ProjectCopy;
 
   return {
-    title: data.metaTitle ?? data.title,
+    title: data.metaTitle ?? data.title ?? data.client,
     description: data.metaDescription ?? data.description,
   };
 }
@@ -59,18 +76,9 @@ export default async function ProjectDetailPage({params}: PageProps) {
     namespace: "Projects",
   });
 
-  const data = t.raw(slug) as {
-    category: string;
-    title: string;
-    client: string;
-    titleDescription: string;
-    description: string;
-    sector: string;
-    intro?: string;
-    challenge: string[];
-    solution: string[];
-    weDo: string[];
-  };
+  const data = t.raw(slug) as ProjectCopy;
+  const projectTitle = project.blocks ? data.client : (data.title ?? data.client);
+  const year = new Date(project.createdAt).getUTCFullYear();
 
   const sectionLabel = t("section");
   const titleDescriptionLabel = t("titleDescription");
@@ -89,117 +97,105 @@ export default async function ProjectDetailPage({params}: PageProps) {
         cover={project.cover}
         data={{
           category: data.category,
-          title: data.title,
+          categoryKey: project.categoryKey,
+          coverAlt: projectTitle,
           client: data.client,
-          description: data.description,
+          description: data.description ?? "",
           sector: data.sector,
+          sectorKey: project.sectorKey,
         }}
+        disciplines={project.disciplineKeys?.map((key) => ({key, label: t(`disciplineLabels.${key}`)}))}
+        editorial={project.blocks ? {
+          year,
+          about: (
+            <ProjectAbout
+              label={t("aboutProjectLabel")}
+              aboutProject={data.aboutProject ?? [...(data.challenge ?? []), ...(data.solution ?? [])]}
+            />
+          ),
+          labels: {
+            sector: t("projectSector"),
+            year: t("projectYear"),
+          },
+        } : undefined}
         labels={{
           section: sectionLabel,
           titleDescription: titleDescriptionLabel,
+          disciplines: t("projectDisciplines"),
         }}
       />
 
-      <section className="section__intro fadeInOut">
-        <div className="column__2">
-          <div className="col__left">
-            <h3 style={{color: project.color2}}>{titleYear}</h3>
-            <p>{new Date(project.createdAt).getFullYear()}</p>
-          </div>
-          <div className="col__right">
-            <h3 style={{color: project.color2}}>{titleChallengeLabel}</h3>
-            {data.challenge.map((paragraph, index) => (
-              <p key={index}>{paragraph}</p>
-            ))}
-          </div>
-        </div>
-        <div className="column__1">
-          
-          {project.introImage.map((block, index) => (
-            <div
-              key={index}
-              className={`project__gallery-row project__gallery-row--${block.layout}`}
-            >
-              {block.images.map((image, imageIndex) => (
-                <div
-                  key={imageIndex}
-                  className="project__gallery-item"
-                >
-                  <Image
-                    src={image}
-                    alt={`${data.title} – ${index + 1}-${imageIndex + 1}`}
-                    placeholder={image.blurDataURL ? "blur" : "empty"}
-                    sizes="(min-width: 1024px) 70vw, 100vw"
-                  />
-                </div>
-              ))}
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <section className="section__solution fadeInOut">
-        <div className="column__2">
-            <div className="col__left">
-              <h3 style={{color: project.color2}}>{titleWeDoLabel}</h3>
-              <ul role="list">
-                {data.weDo.map((item, index) => (
-                  <li key={index} className="project__gallery-item">
-                      {item}
-                  </li>
+      {project.blocks ? (
+        <ProjectContentBlocks
+          blocks={project.blocks}
+          editorial={data.editorial}
+          concepts={data.concepts}
+          logoLabel={t("projectLogo", {client: data.client})}
+          projectTitle={projectTitle}
+          gifBackground={project.bgColorGif}
+        />
+      ) : (
+        <>
+          <section className="section__intro fadeInOut">
+            <div className="column__2">
+              <div className="col__left">
+                <h3 style={{color: project.color2}}>{titleYear}</h3>
+                <p>{year}</p>
+              </div>
+              <div className="col__right">
+                <h3 style={{color: project.color2}}>{titleChallengeLabel}</h3>
+                {data.challenge?.map((paragraph, index) => (
+                  <p key={index}>{paragraph}</p>
                 ))}
-              </ul>
+              </div>
             </div>
-            <div className="col__right">
-              <h3 style={{color: project.color2}}>{titleSolutionLabel}</h3>
-              {data.solution.map((paragraph, index) => (
-              <p key={index}>
-                {paragraph}
-              </p>
-            ))}
-            </div>
-          </div>
-      </section>
- 
-      <section className="section__gallery">
-        <div className="project__gallery fadeInOut">
-
-          {project.gallery.map((block, index) => (
-            <div
-              key={index}
-              className={`project__gallery-row project__gallery-row--${block.layout}`}
-            >
-              {block.images.map((image, imageIndex) => (
-                <div
-                  key={imageIndex}
-                  className="project__gallery-item"
-                >
-                {typeof image === "string" && image.endsWith(".gif") ? (
-                  <img
-                    src={image}
-                    alt={`${data.title} – ${index + 1}-${imageIndex + 1}`}
-                    loading="lazy"
-                    style={{aspectRatio:"16/9", objectFit:"contain", backgroundColor:`${project.bgColorGif}`, width:"100%", height:"auto", maxHeight:"700px", paddingBlock:"100px"}}
-                  />
-                ) : (
-                  <Image
-                    src={image}
-                    alt={`${data.title} – ${index + 1}-${imageIndex + 1}`}
-                    placeholder={
-                      typeof image !== "string" && image.blurDataURL
-                        ? "blur"
-                        : "empty"
-                    }
-                    sizes="(min-width: 1024px) 70vw, 100vw"
-                  />
-                )}
-                </div>
+            <div className="column__1">
+              {project.introImage.map((block, index) => (
+                <ProjectGalleryBlock
+                  key={index}
+                  block={block}
+                  projectTitle={projectTitle}
+                  rowNumber={index + 1}
+                  gifBackground={project.bgColorGif}
+                />
               ))}
             </div>
-          ))}
+          </section>
 
-        </div>
-      </section>
+          <section className="section__solution fadeInOut">
+            <div className="column__2">
+              <div className="col__left">
+                <h3 style={{color: project.color2}}>{titleWeDoLabel}</h3>
+                <ul role="list">
+                  {data.weDo?.map((item, index) => (
+                    <li key={index} className="project__gallery-item">{item}</li>
+                  ))}
+                </ul>
+              </div>
+              <div className="col__right">
+                <h3 style={{color: project.color2}}>{titleSolutionLabel}</h3>
+                {data.solution?.map((paragraph, index) => (
+                  <p key={index}>{paragraph}</p>
+                ))}
+              </div>
+            </div>
+          </section>
+
+          <section className="section__gallery">
+            <div className="project__gallery fadeInOut">
+              {project.gallery.map((block, index) => (
+                <ProjectGalleryBlock
+                  key={index}
+                  block={block}
+                  projectTitle={projectTitle}
+                  rowNumber={index + 1}
+                  gifBackground={project.bgColorGif}
+                />
+              ))}
+            </div>
+          </section>
+        </>
+      )}
     </main>
   );
 }

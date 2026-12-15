@@ -22,12 +22,14 @@ import ProjectCard, {
 } from "@/app/globals/components/cards/ProjectCard";
 
 import {useGsapCore} from "@/app/globals/lib/gsapClient";
+import Svg from "@/app/globals/components/img/Svg";
 import {useIsomorphicLayoutEffect} from "@/app/globals/hooks/useIsomorphicLayoutEffect";
 //import CursorTooltip from "../cards/OnMouseOver";
 
 export type ProjectCardWithMeta =
   ProjectCardProps & {
     categoryKey: string;
+    disciplines?: Option[];
     sectorKey: string;
     createdAt: string;
     sector: string;
@@ -186,6 +188,13 @@ export default function ProjectsFilterGrid({
   const searchParams =
     useSearchParams();
 
+  const disciplineParam = searchParams.get("discipline");
+  const activeDiscipline = projects
+    .flatMap((project) => project.disciplines ?? [])
+    .find(({key}) => key === disciplineParam);
+  const disciplineKey = activeDiscipline ? disciplineParam : null;
+
+
 
   /*
    * ========================================
@@ -336,12 +345,15 @@ export default function ProjectsFilterGrid({
     sector =
       selectedSector,
 
+    discipline = disciplineKey,
+
     sort =
       sortBy
   }: {
     category?: string;
     sector?: string;
     sort?: SortOption;
+    discipline?: string | null;
   }) => {
     const params =
       new URLSearchParams(
@@ -406,6 +418,9 @@ export default function ProjectsFilterGrid({
       );
     }
 
+
+    if (discipline) params.set("discipline", discipline);
+    else params.delete("discipline");
 
     const query =
       params.toString();
@@ -537,6 +552,7 @@ export default function ProjectsFilterGrid({
   }, [
     selectedCategory,
     selectedSector,
+    disciplineKey,
     sortBy,
     projects.length
   ]);
@@ -637,6 +653,7 @@ export default function ProjectsFilterGrid({
       gsap,
       selectedCategory,
       selectedSector,
+      disciplineKey,
       sortBy
     ]
   );
@@ -650,8 +667,9 @@ export default function ProjectsFilterGrid({
 
   const filteredProjects =
     useMemo(() => {
-      let result =
-        [...projects];
+      let result = disciplineKey
+        ? projects.filter((project) => project.disciplines?.some(({key}) => key === disciplineKey))
+        : [...projects];
 
 
       /*
@@ -736,6 +754,7 @@ export default function ProjectsFilterGrid({
       projects,
       selectedCategory,
       selectedSector,
+      disciplineKey,
       sortBy
     ]);
 
@@ -959,8 +978,8 @@ export default function ProjectsFilterGrid({
                 );
 
                 updateSearchParams({
-                  category:
-                    value
+                  category: value,
+                  discipline: null
                 });
               }}
               className="projects__filter__dropdown"
@@ -1028,7 +1047,7 @@ export default function ProjectsFilterGrid({
             >
               <option value="all">
                 {tList(
-                  "filterAll"
+                  "filterSectorAll"
                 )}
               </option>
 
@@ -1108,6 +1127,21 @@ export default function ProjectsFilterGrid({
         </div>
       </div>
 
+
+      {activeDiscipline && (
+        <div className="projects__discipline-filter">
+          <span>
+            {tList.rich("filterDiscipline", {
+              label: activeDiscipline.label,
+              strong: (chunks) => <strong>{chunks}</strong>,
+            })}
+          </span>
+          <button type="button" onClick={() => updateSearchParams({discipline: null})}>
+            <Svg variant="Cross" aria-hidden="true" />
+            {tList("clearDiscipline")}
+          </button>
+        </div>
+      )}
 
       {/* =========================
           GRID

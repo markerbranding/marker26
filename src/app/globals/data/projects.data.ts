@@ -16,7 +16,10 @@ import suhissa11 from "@public/projects/suhissa/suhissa_sistemas.jpg";
 import suhissa12 from "@public/projects/suhissa/suhissa_vehiculos.jpg";
 import suhissa13 from "@public/projects/suhissa/suhissa_foto_fachada.jpg";
 import suhissa14 from "@public/projects/suhissa/suhissa_logo.svg";
-import suhissa15 from "@public/projects/suhissa/suhissa_logo_proceso.svg";
+import suhissa15a from "@public/projects/suhissa/suhissa_concepto1.svg";
+import suhissa15b from "@public/projects/suhissa/suhissa_concepto2.svg";
+import suhissa15c from "@public/projects/suhissa/suhissa_concepto3.svg";
+import suhissa15d from "@public/projects/suhissa/suhissa_concepto4.svg";
 import suhissa16 from "@public/projects/suhissa/suhissa_logo_previo.jpg";
 
 
@@ -32,7 +35,9 @@ import ravelos8 from "@public/projects/ravelos/ravelos_tazas.jpg";
 import ravelos9 from "@public/projects/ravelos/ravelos_menu.jpg";
 import ravelos10 from "@public/projects/ravelos/ravelos_letrero.jpg";
 import ravelos11 from "@public/projects/ravelos/ravelos_sobre.jpg";
-import ravelos12 from "@public/projects/ravelos/ravelos_logo_proceso.svg";
+import ravelos12a from "@public/projects/ravelos/ravelos_concepto1.svg";
+import ravelos12b from "@public/projects/ravelos/ravelos_concepto2.svg";
+import ravelos12c from "@public/projects/ravelos/ravelos_concepto3.svg";
 
 
 // EMEKA
@@ -170,23 +175,47 @@ import nervo10 from "@public/projects/nervo/nervo_vehiculo.jpg";
 
 
 
-export type GalleryLayout =
-  | "full"
-  | "two"
-  | "wide-left"
-  | "wide-right";
+type StandardGalleryLayout = "full" | "two" | "wide-left" | "wide-right";
+type GalleryImage = StaticImageData | string;
 
 export type introImageBlock = {
-  layout: GalleryLayout;
+  layout: StandardGalleryLayout;
   images: StaticImageData[];
 };
 
-type GalleryImage = StaticImageData | string;
-
 export type GalleryBlock = {
-  layout: GalleryLayout;
-  images: GalleryImage[];
-};
+  fullBleed?: boolean;
+} & (
+  | { layout: StandardGalleryLayout | "three" | "sequence"; images: GalleryImage[] }
+  | { layout: "tall-left" | "tall-right"; images: [GalleryImage, GalleryImage, GalleryImage] }
+);
+
+export type ProjectEditorialLayout = "split" | "statement" | "text";
+
+type ConceptItem = { key: string; image: GalleryImage };
+
+export type ProjectContentBlock =
+  | { type: "editorial"; key: string; layout: ProjectEditorialLayout }
+  | ({ type: "gallery" } & GalleryBlock)
+  | { type: "concepts"; items: [ConceptItem, ConceptItem, ConceptItem?, ConceptItem?, ConceptItem?] }
+  | {
+      type: "logo";
+      background?: string;
+      media: { type: "image"; image: GalleryImage } | { type: "video"; src: string; poster?: string };
+    };
+
+export type ProjectDiscipline =
+  | "brand-strategy"
+  | "naming"
+  | "logo-design"
+  | "visual-identity"
+  | "web-design"
+  | "corporate-website"
+  | "ecommerce"
+  | "landing-page"
+  | "web-development"
+  | "signage"
+  | "social-media-design";
 
 export type ProjectBase = {
   slug: string;
@@ -198,13 +227,61 @@ export type ProjectBase = {
   cover: string;
   introImage: introImageBlock[];
   gallery: GalleryBlock[];
+  blocks?: ProjectContentBlock[];
   categoryKey: string;
+  disciplineKeys?: ProjectDiscipline[];
   sectorKey: string;
   createdAt: string;
   featuredInGrid?: boolean;
   featuredInHome?: boolean;
   homeOrder?: number;
 };
+
+const suhissaIntroImage: introImageBlock[] = [
+  {
+    layout: "full",
+    images: [suhissa13]
+  }
+];
+
+const suhissaGallery: GalleryBlock[] = [
+  {
+    layout: "full",
+    images: [suhissa14]
+  },
+  {
+    layout: "two",
+    images: [suhissa2, suhissa3]
+  },
+  {
+    layout: "two",
+    images: [suhissa4, suhissa5]
+  },
+  {
+    layout: "full",
+    images: [suhissa8]
+  },
+  {
+    layout: "two",
+    images: [suhissa7, suhissa6]
+  },
+  {
+    layout: "full",
+    images: [suhissa9]
+  },
+  {
+    layout: "two",
+    images: [suhissa10, suhissa11]
+  },
+  {
+    layout: "full",
+    images: [suhissa12]
+  },
+  {
+    layout: "full",
+    images: [suhissa13]
+  }
+];
 
 export const projects: ProjectBase[] = [
   {
@@ -215,56 +292,131 @@ export const projects: ProjectBase[] = [
     navMode: "dark",
     thumbnail: "/projects/suhissa/thumb.jpg",
     cover: "/projects/suhissa/suhissa_foto_logo_fachada.jpg",
-    introImage: [
+    introImage: suhissaIntroImage,
+    gallery: suhissaGallery,
+    blocks: [
+      { type: "editorial", key: "concept", layout: "text" },
       {
-        layout: "full",
-        images: [suhissa15]
-      }
-    ],
-    gallery: [
-      {
-        layout: "full",
-        images: [suhissa14]
+        type: "concepts",
+        items: [
+          { key: "systems", image: suhissa15a },
+          { key: "world", image: suhissa15b },
+          { key: "service", image: suhissa15c },
+          { key: "water", image: suhissa15d },
+        ],
       },
-      {
-        layout: "two",
-        images: [suhissa2, suhissa3]
-      },
-     
-      {
-        layout: "two",
-        images: [suhissa4, suhissa5]
-      },
-      {
-        layout: "full",
-        images: [suhissa8]
-      },
-      {
-        layout: "two",
-        images: [suhissa7, suhissa6]
-      },
-      {
-        layout: "full",
-        images: [suhissa9]
-      },
-      {
-        layout: "two",
-        images: [suhissa10, suhissa11]
-      },
-      {
-        layout: "full",
-        images: [suhissa12]
-      },
-      {
-        layout: "full",
-        images: [suhissa13]
-      }
+      { type: "logo", background: "#ebebeb", media: {type: "image", image: suhissa14} },
+      { type: "editorial", key: "identity", layout: "text" },
+      ...suhissaGallery.slice(1).map((row) => ({ ...row, type: "gallery" as const })),
     ],
     categoryKey: "branding",
+    disciplineKeys: ["brand-strategy", "logo-design", "visual-identity"],
     sectorKey: "industrial",
     createdAt: "2024-11-01",
     featuredInGrid: false,
     featuredInHome: true,
+    homeOrder: 1
+  },
+  {
+    slug: "ravelos",
+    color: "#00333d",
+    color2: "#ffa402",
+    bgColorGif: "#ffffff",
+    navMode: "dark",
+    thumbnail: "/projects/ravelos/thumb.jpg",
+    cover: "/projects/ravelos/ravelos_bebida.jpg",
+
+    introImage: [
+      
+    ],
+
+    gallery: [
+      {
+        layout: "full",
+        images: ["/projects/ravelos/ravelos_logo.gif"]
+      },
+      {
+        layout: "two",
+        images: [ravelos2, ravelos11]
+      },
+      {
+        layout: "full",
+        images: [ravelos4]
+      },
+      {
+        layout: "two",
+        images: [ravelos6, ravelos8]
+      },
+      {
+        layout: "full",
+        images: [ravelos7]
+      },
+      {
+        layout: "two",
+        images: [ravelos9, ravelos10]
+      }
+    ],
+
+    blocks: [
+      {
+        type: "editorial",
+        key: "concept",
+        layout: "text"
+      },
+      {
+        type: "concepts",
+        items: [
+          { key: "pig", image: ravelos12a },
+          { key: "fun", image: ravelos12b },
+          { key: "satisfaction", image: ravelos12c }
+        ]
+      },
+      {
+        type: "logo",
+        background: "#ffffff",
+        media: {
+          type: "image",
+          image: "/projects/ravelos/ravelos_logo.gif"
+        }
+      },
+      {
+        type: "editorial",
+        key: "identity",
+        layout: "text"
+      },
+      {
+        type: "gallery",
+        layout: "two",
+        images: [ravelos2, ravelos11]
+      },
+      {
+        type: "gallery",
+        layout: "full",
+        images: [ravelos4]
+      },
+      {
+        type: "gallery",
+        layout: "two",
+        images: [ravelos6, ravelos8]
+      },
+      {
+        type: "gallery",
+        layout: "full",
+        images: [ravelos7]
+      },
+      {
+        type: "gallery",
+        layout: "two",
+        images: [ravelos9, ravelos10]
+      }
+    ],
+
+    categoryKey: "branding",
+    disciplineKeys: ["logo-design", "visual-identity"],
+    sectorKey: "restaurantero",
+    createdAt: "2024-11-01",
+    featuredInGrid: false,
+    featuredInHome: false,
     homeOrder: 1
   },
   {
@@ -290,7 +442,7 @@ export const projects: ProjectBase[] = [
         layout: "full",
         images: [linmex4]
       },
-     {
+      {
         layout: "full",
         images: [linmex5]
       },
@@ -318,13 +470,39 @@ export const projects: ProjectBase[] = [
         layout: "two",
         images: [linmex14, linmex15]
       },
-      
       {
         layout: "full",
         images: [linmex16]
       }
     ],
+    blocks: [
+      { type: "editorial", key: "concept", layout: "text" },
+      {
+        type: "concepts",
+        items: [
+          { key: "growth", image: linmex2 },
+          { key: "direction", image: linmex2 },
+          { key: "success", image: linmex2 }
+        ]
+      },
+      {
+        type: "logo",
+        background: "#dedede",
+        media: { type: "image", image: linmex3 }
+      },
+      { type: "editorial", key: "identity", layout: "text" },
+      { type: "gallery", layout: "full", images: [linmex4] },
+      { type: "gallery", layout: "full", images: [linmex5] },
+      { type: "gallery", layout: "two", images: [linmex6, linmex8] },
+      { type: "gallery", layout: "full", images: [linmex7] },
+      { type: "gallery", layout: "two", images: [linmex9, linmex10] },
+      { type: "gallery", layout: "two", images: [linmex11, linmex12] },
+      { type: "gallery", layout: "full", images: [linmex13] },
+      { type: "gallery", layout: "two", images: [linmex14, linmex15] },
+      { type: "gallery", layout: "full", images: [linmex16] }
+    ],
     categoryKey: "branding",
+    disciplineKeys: ["brand-strategy", "logo-design", "visual-identity", "web-design"],
     sectorKey: "real-estate",
     createdAt: "2024-11-01",
     featuredInGrid: false,
@@ -350,8 +528,7 @@ export const projects: ProjectBase[] = [
         layout: "full",
         images: [nervo2]
       },
-      
-     {
+      {
         layout: "full",
         images: [nervo4]
       },
@@ -374,286 +551,37 @@ export const projects: ProjectBase[] = [
       {
         layout: "full",
         images: [nervo10]
+      }
+    ],
+    blocks: [
+      { type: "editorial", key: "concept", layout: "text" },
+      {
+        type: "concepts",
+        items: [
+          { key: "nerve", image: nervo1 },
+          { key: "information", image: nervo1 },
+          { key: "connection", image: nervo1 }
+        ]
       },
+      {
+        type: "logo",
+        background: "#003c41",
+        media: { type: "image", image: nervo2 }
+      },
+      { type: "editorial", key: "identity", layout: "text" },
+      { type: "gallery", layout: "full", images: [nervo4] },
+      { type: "gallery", layout: "two", images: [nervo5, nervo6] },
+      { type: "gallery", layout: "full", images: [nervo7] },
+      { type: "gallery", layout: "two", images: [nervo8, nervo3] },
+      { type: "gallery", layout: "full", images: [nervo9] },
+      { type: "gallery", layout: "full", images: [nervo10] }
     ],
     categoryKey: "branding",
+    disciplineKeys: ["brand-strategy", "naming", "logo-design", "visual-identity"],
     sectorKey: "real-estate",
     createdAt: "2024-11-01",
     featuredInGrid: false,
     featuredInHome: true,
-    homeOrder: 1
-  },
-  {
-    slug: "fitpadel",
-    color: "#132659",
-    color2: "#94D600",
-    bgColorGif: "",
-    navMode: "dark",
-    thumbnail: "/projects/fitpadel/thumb.jpg",
-    cover: "/projects/fitpadel/fitpadel_anuncio_espectacular.jpg",
-    introImage: [
-      {
-        layout: "full",
-        images: [fitpadel1]
-      }
-    ],
-    gallery: [
-      {
-        layout: "full",
-        images: [fitpadel2]
-      },
-      {
-        layout: "full",
-        images: [fitpadel3]
-      },
-      {
-        layout: "full",
-        images: [fitpadel4]
-      },
-      {
-        layout: "full",
-        images: [fitpadel5]
-      },
-      {
-        layout: "full",
-        images: [fitpadel6]
-      },
-      {
-        layout: "full",
-        images: [fitpadel7]
-      },
-      {
-        layout: "two",
-        images: [fitpadel8, fitpadel9]
-      },
-      {
-        layout: "full",
-        images: [fitpadel10]
-      },
-      {
-        layout: "full",
-        images: [fitpadel11]
-      },
-      {
-        layout: "full",
-        images: [fitpadel12]
-      },
-    ],
-    categoryKey: "branding",
-    sectorKey: "padel",
-    createdAt: "2023-11-01",
-    featuredInGrid: false,
-    featuredInHome: true,
-    homeOrder: 1
-  },
-  {
-    slug: "fotoideas",
-    color: "#111b33",
-    color2: "#ff2a6f",
-    bgColorGif: "#ffffff",
-    navMode: "dark",
-    thumbnail: "/projects/fotoideas/thumb.jpg",
-    cover: "/projects/fotoideas/fotoideas_anuncio.jpg",
-    introImage: [
-      {
-        layout: "full",
-        images: [fotoideas1]
-      }
-    ],
-    gallery: [
-      {
-        layout: "full",
-        images: ["/projects/fotoideas/fotoideas_logo.gif"]
-      },
-      {
-        layout: "full",
-        images: [fotoideas3]
-      },
-      {
-        layout: "full",
-        images: [fotoideas4]
-      },
-      {
-        layout: "full",
-        images: [fotoideas5]
-      },
-      {
-        layout: "full",
-        images: [fotoideas6]
-      },
-      {
-        layout: "full",
-        images: [fotoideas7]
-      },
-    ],
-    categoryKey: "branding",
-    sectorKey: "imprenta",
-    createdAt: "2024-11-01",
-    featuredInGrid: false,
-    featuredInHome: false,
-    homeOrder: 1
-  },
-  {
-    slug: "grand-marina-kinuh",
-    color: "#d9d5cd",
-    color2: "#856e46",
-    bgColorGif: "#fff",
-    navMode: "light",
-    thumbnail: "/projects/grandmarina/thumb.jpg",
-    cover: "/projects/grandmarina/grandmarina_portada.jpg",
-    introImage: [
-      {
-        layout: "full",
-        images: [grandmarina1]
-      }
-    ],
-    gallery: [
-      {
-        layout: "full",
-        images: [grandmarina2]
-      },
-      {
-        layout: "full",
-        images: [grandmarina3]
-      },
-     {
-        layout: "full",
-        images: [grandmarina4]
-      },
-      {
-        layout: "full",
-        images: [grandmarina5]
-      },
-      {
-        layout: "full",
-        images: [grandmarina6]
-      },
-      {
-        layout: "full",
-        images: [grandmarina7]
-      },
-      {
-        layout: "full",
-        images: [grandmarina8]
-      },
-      {
-        layout: "full",
-        images: [grandmarina9]
-      },
-      {
-        layout: "full",
-        images: [grandmarina10]
-      },
-    ],
-    categoryKey: "branding",
-    sectorKey: "marina",
-    createdAt: "2022-11-01",
-    featuredInGrid: false,
-    featuredInHome: false,
-    homeOrder: 1
-  },
-  {
-    slug: "haustiere",
-    color: "#003066",
-    color2: "#ff6281",
-    bgColorGif: "#fff",
-    navMode: "dark",
-    thumbnail: "/projects/haustiere/thumb.jpg",
-    cover: "/projects/haustiere/hasutiere_gorro.jpg",
-    introImage: [
-      {
-        layout: "full",
-        images: [haustiere1]
-      }
-    ],
-    gallery: [
-      {
-        layout: "full",
-        images: ["/projects/haustiere/haustiere_logo.gif"]
-      },
-      
-     {
-        layout: "two",
-        images: [haustiere3, haustiere4]
-      },
-      {
-        layout: "full",
-        images: [haustiere5]
-      },
-      {
-        layout: "full",
-        images: [haustiere6]
-      },
-      {
-        layout: "full",
-        images: [haustiere7]
-      },
-      {
-        layout: "full",
-        images: [haustiere8]
-      },
-      {
-        layout: "full",
-        images: [haustiere9]
-      },
-      {
-        layout: "full",
-        images: [haustiere10]
-      },
-    ],
-    categoryKey: "branding",
-    sectorKey: "veterinario",
-    createdAt: "2022-11-01",
-    featuredInGrid: false,
-    featuredInHome: false,
-    homeOrder: 1
-  },
-  {
-    slug: "ravelos",
-    color: "#00333d",
-    color2: "#ffa402",
-    bgColorGif: "#ffffff",
-    navMode: "dark",
-    thumbnail: "/projects/ravelos/thumb.jpg",
-    cover: "/projects/ravelos/ravelos_bebida.jpg",
-    introImage: [
-      {
-        layout: "two",
-        images: [ravelos1, ravelos12]
-      }
-    ],
-    gallery: [
-      {
-        layout: "full",
-        images: ["/projects/ravelos/ravelos_logo.gif"]
-      },
-      {
-        layout: "two",
-        images: [ravelos2, ravelos11]
-      },
-     
-      {
-        layout: "full",
-        images: [ravelos4]
-      },
-      {
-        layout: "two",
-        images: [ravelos6, ravelos8]
-      },
-      {
-        layout: "full",
-        images: [ravelos7]
-      },
-      {
-        layout: "two",
-        images: [ravelos9, ravelos10]
-      }
-    ],
-    categoryKey: "branding",
-    sectorKey: "restaurant",
-    createdAt: "2024-11-01",
-    featuredInGrid: false,
-    featuredInHome: false,
     homeOrder: 1
   },
   {
@@ -698,9 +626,33 @@ export const projects: ProjectBase[] = [
       {
         layout: "full",
         images: [armarius8]
+      }
+    ],
+    blocks: [
+      { type: "editorial", key: "concept", layout: "text" },
+      {
+        type: "concepts",
+        items: [
+          { key: "three-products", image: armarius1 },
+          { key: "integral", image: armarius1 },
+          { key: "elegance", image: armarius1 }
+        ]
       },
+      {
+        type: "logo",
+        background: "#e7e4dc",
+        media: { type: "image", image: armarius2 }
+      },
+      { type: "editorial", key: "identity", layout: "text" },
+      { type: "gallery", layout: "full", images: [armarius3] },
+      { type: "gallery", layout: "full", images: [armarius4] },
+      { type: "gallery", layout: "full", images: [armarius5] },
+      { type: "gallery", layout: "full", images: [armarius6] },
+      { type: "gallery", layout: "full", images: [armarius7] },
+      { type: "gallery", layout: "full", images: [armarius8] }
     ],
     categoryKey: "branding",
+    disciplineKeys: ["logo-design", "visual-identity", "web-design"],
     sectorKey: "muebles",
     createdAt: "2018-11-01",
     featuredInGrid: false,
@@ -761,10 +713,37 @@ export const projects: ProjectBase[] = [
       {
         layout: "full",
         images: [anchor11]
+      }
+    ],
+    blocks: [
+      { type: "editorial", key: "concept", layout: "text" },
+      {
+        type: "concepts",
+        items: [
+          { key: "anchor", image: anchor1 },
+          { key: "service", image: anchor1 },
+          { key: "human", image: anchor1 }
+        ]
       },
+      {
+        type: "logo",
+        background: "#011e3f",
+        media: { type: "image", image: anchor2 }
+      },
+      { type: "editorial", key: "identity", layout: "text" },
+      { type: "gallery", layout: "full", images: [anchor3] },
+      { type: "gallery", layout: "full", images: [anchor4] },
+      { type: "gallery", layout: "full", images: [anchor5] },
+      { type: "gallery", layout: "full", images: [anchor6] },
+      { type: "gallery", layout: "full", images: [anchor7] },
+      { type: "gallery", layout: "full", images: [anchor8] },
+      { type: "gallery", layout: "full", images: [anchor9] },
+      { type: "gallery", layout: "full", images: [anchor10] },
+      { type: "gallery", layout: "full", images: [anchor11] }
     ],
     categoryKey: "branding",
-    sectorKey: "ropa",
+    disciplineKeys: ["logo-design", "visual-identity"],
+    sectorKey: "imprenta",
     createdAt: "2018-11-01",
     featuredInGrid: false,
     featuredInHome: false,
@@ -816,15 +795,368 @@ export const projects: ProjectBase[] = [
       {
         layout: "full",
         images: [avica9]
+      }
+    ],
+    blocks: [
+      { type: "editorial", key: "concept", layout: "text" },
+      {
+        type: "concepts",
+        items: [
+          { key: "housing", image: avica1 },
+          { key: "building", image: avica1 },
+          { key: "processes", image: avica1 }
+        ]
       },
+      {
+        type: "logo",
+        background: "#11284C",
+        media: { type: "image", image: avica2 }
+      },
+      { type: "editorial", key: "identity", layout: "text" },
+      { type: "gallery", layout: "full", images: [avica3] },
+      { type: "gallery", layout: "full", images: [avica4] },
+      { type: "gallery", layout: "full", images: [avica5] },
+      { type: "gallery", layout: "full", images: [avica6] },
+      { type: "gallery", layout: "full", images: [avica7] },
+      { type: "gallery", layout: "full", images: [avica8] },
+      { type: "gallery", layout: "full", images: [avica9] }
     ],
     categoryKey: "branding",
+    disciplineKeys: ["naming", "logo-design", "visual-identity", "web-design"],
     sectorKey: "real-estate",
     createdAt: "2018-11-01",
     featuredInGrid: false,
     featuredInHome: false,
     homeOrder: 1
   },
+  {
+    slug: "fitpadel",
+    color: "#132659",
+    color2: "#94D600",
+    bgColorGif: "",
+    navMode: "dark",
+    thumbnail: "/projects/fitpadel/thumb.jpg",
+    cover: "/projects/fitpadel/fitpadel_anuncio_espectacular.jpg",
+    introImage: [
+      {
+        layout: "full",
+        images: [fitpadel1]
+      }
+    ],
+    gallery: [
+      {
+        layout: "full",
+        images: [fitpadel2]
+      },
+      {
+        layout: "full",
+        images: [fitpadel3]
+      },
+      {
+        layout: "full",
+        images: [fitpadel4]
+      },
+      {
+        layout: "full",
+        images: [fitpadel5]
+      },
+      {
+        layout: "full",
+        images: [fitpadel6]
+      },
+      {
+        layout: "full",
+        images: [fitpadel7]
+      },
+      {
+        layout: "two",
+        images: [fitpadel8, fitpadel9]
+      },
+      {
+        layout: "full",
+        images: [fitpadel10]
+      },
+      {
+        layout: "full",
+        images: [fitpadel11]
+      },
+      {
+        layout: "full",
+        images: [fitpadel12]
+      }
+    ],
+    blocks: [
+      { type: "editorial", key: "concept", layout: "text" },
+      {
+        type: "concepts",
+        items: [
+          { key: "court", image: fitpadel1 },
+          { key: "perspective", image: fitpadel1 },
+          { key: "movement", image: fitpadel1 }
+        ]
+      },
+      {
+        type: "logo",
+        background: "#132659",
+        media: { type: "image", image: fitpadel2 }
+      },
+      { type: "editorial", key: "identity", layout: "text" },
+      { type: "gallery", layout: "full", images: [fitpadel3] },
+      { type: "gallery", layout: "full", images: [fitpadel4] },
+      { type: "gallery", layout: "full", images: [fitpadel5] },
+      { type: "gallery", layout: "full", images: [fitpadel6] },
+      { type: "gallery", layout: "full", images: [fitpadel7] },
+      { type: "gallery", layout: "two", images: [fitpadel8, fitpadel9] },
+      { type: "gallery", layout: "full", images: [fitpadel10] },
+      { type: "gallery", layout: "full", images: [fitpadel11] },
+      { type: "gallery", layout: "full", images: [fitpadel12] }
+    ],
+    categoryKey: "branding",
+    disciplineKeys: ["brand-strategy", "naming", "logo-design", "visual-identity"],
+    sectorKey: "sports",
+    createdAt: "2023-11-01",
+    featuredInGrid: false,
+    featuredInHome: true,
+    homeOrder: 1
+  },
+  {
+    slug: "fotoideas",
+    color: "#111b33",
+    color2: "#ff2a6f",
+    bgColorGif: "#ffffff",
+    navMode: "dark",
+    thumbnail: "/projects/fotoideas/thumb.jpg",
+    cover: "/projects/fotoideas/fotoideas_anuncio.jpg",
+    introImage: [
+      {
+        layout: "full",
+        images: [fotoideas1]
+      }
+    ],
+    gallery: [
+      {
+        layout: "full",
+        images: ["/projects/fotoideas/fotoideas_logo.gif"]
+      },
+      {
+        layout: "full",
+        images: [fotoideas3]
+      },
+      {
+        layout: "full",
+        images: [fotoideas4]
+      },
+      {
+        layout: "full",
+        images: [fotoideas5]
+      },
+      {
+        layout: "full",
+        images: [fotoideas6]
+      },
+      {
+        layout: "full",
+        images: [fotoideas7]
+      }
+    ],
+    blocks: [
+      { type: "editorial", key: "concept", layout: "text" },
+      {
+        type: "concepts",
+        items: [
+          { key: "photography", image: fotoideas1 },
+          { key: "digital-platform", image: fotoideas1 },
+          { key: "location", image: fotoideas1 }
+        ]
+      },
+      {
+        type: "logo",
+        background: "#ffffff",
+        media: {
+          type: "image",
+          image: "/projects/fotoideas/fotoideas_logo.gif"
+        }
+      },
+      { type: "editorial", key: "identity", layout: "text" },
+      { type: "gallery", layout: "full", images: [fotoideas3] },
+      { type: "gallery", layout: "full", images: [fotoideas4] },
+      { type: "gallery", layout: "full", images: [fotoideas5] },
+      { type: "gallery", layout: "full", images: [fotoideas6] },
+      { type: "gallery", layout: "full", images: [fotoideas7] }
+    ],
+    categoryKey: "branding",
+    disciplineKeys: ["logo-design", "visual-identity"],
+    sectorKey: "imprenta",
+    createdAt: "2024-11-01",
+    featuredInGrid: false,
+    featuredInHome: false,
+    homeOrder: 1
+  },
+  {
+    slug: "grand-marina-kinuh",
+    color: "#d9d5cd",
+    color2: "#856e46",
+    bgColorGif: "#fff",
+    navMode: "light",
+    thumbnail: "/projects/grandmarina/thumb.jpg",
+    cover: "/projects/grandmarina/grandmarina_portada.jpg",
+    introImage: [
+      {
+        layout: "full",
+        images: [grandmarina1]
+      }
+    ],
+    gallery: [
+      {
+        layout: "full",
+        images: [grandmarina2]
+      },
+      {
+        layout: "full",
+        images: [grandmarina3]
+      },
+      {
+        layout: "full",
+        images: [grandmarina4]
+      },
+      {
+        layout: "full",
+        images: [grandmarina5]
+      },
+      {
+        layout: "full",
+        images: [grandmarina6]
+      },
+      {
+        layout: "full",
+        images: [grandmarina7]
+      },
+      {
+        layout: "full",
+        images: [grandmarina8]
+      },
+      {
+        layout: "full",
+        images: [grandmarina9]
+      },
+      {
+        layout: "full",
+        images: [grandmarina10]
+      }
+    ],
+    blocks: [
+      { type: "editorial", key: "concept", layout: "text" },
+      {
+        type: "logo",
+        background: "#d9d5cd",
+        media: { type: "image", image: grandmarina2 }
+      },
+      { type: "editorial", key: "identity", layout: "text" },
+      { type: "gallery", layout: "full", images: [grandmarina3] },
+      { type: "gallery", layout: "full", images: [grandmarina4] },
+      { type: "gallery", layout: "full", images: [grandmarina5] },
+      { type: "gallery", layout: "full", images: [grandmarina6] },
+      { type: "gallery", layout: "full", images: [grandmarina7] },
+      { type: "gallery", layout: "full", images: [grandmarina8] },
+      { type: "gallery", layout: "full", images: [grandmarina9] },
+      { type: "gallery", layout: "full", images: [grandmarina10] }
+    ],
+    categoryKey: "branding",
+    disciplineKeys: ["brand-strategy", "visual-identity"],
+    sectorKey: "nautico",
+    createdAt: "2022-11-01",
+    featuredInGrid: false,
+    featuredInHome: false,
+    homeOrder: 1
+  },
+  {
+    slug: "haustiere",
+    color: "#003066",
+    color2: "#ff6281",
+    bgColorGif: "#fff",
+    navMode: "dark",
+    thumbnail: "/projects/haustiere/thumb.jpg",
+    cover: "/projects/haustiere/hasutiere_gorro.jpg",
+    introImage: [
+      {
+        layout: "full",
+        images: [haustiere1]
+      }
+    ],
+    gallery: [
+      {
+        layout: "full",
+        images: ["/projects/haustiere/haustiere_logo.gif"]
+      },
+      {
+        layout: "two",
+        images: [haustiere3, haustiere4]
+      },
+      {
+        layout: "full",
+        images: [haustiere5]
+      },
+      {
+        layout: "full",
+        images: [haustiere6]
+      },
+      {
+        layout: "full",
+        images: [haustiere7]
+      },
+      {
+        layout: "full",
+        images: [haustiere8]
+      },
+      {
+        layout: "full",
+        images: [haustiere9]
+      },
+      {
+        layout: "full",
+        images: [haustiere10]
+      }
+    ],
+    blocks: [
+      { type: "editorial", key: "concept", layout: "text" },
+      {
+        type: "concepts",
+        items: [
+          { key: "heart", image: haustiere1 },
+          { key: "pet", image: haustiere1 },
+          { key: "affection", image: haustiere1 }
+        ]
+      },
+      {
+        type: "logo",
+        background: "#ffffff",
+        media: {
+          type: "image",
+          image: "/projects/haustiere/haustiere_logo.gif"
+        }
+      },
+      { type: "editorial", key: "identity", layout: "text" },
+      { type: "gallery", layout: "two", images: [haustiere3, haustiere4] },
+      { type: "gallery", layout: "full", images: [haustiere5] },
+      { type: "gallery", layout: "full", images: [haustiere6] },
+      { type: "gallery", layout: "full", images: [haustiere7] },
+      { type: "gallery", layout: "full", images: [haustiere8] },
+      { type: "gallery", layout: "full", images: [haustiere9] },
+      { type: "gallery", layout: "full", images: [haustiere10] }
+    ],
+    categoryKey: "branding",
+    disciplineKeys: ["logo-design", "visual-identity"],
+    sectorKey: "veterinario",
+    createdAt: "2022-11-01",
+    featuredInGrid: false,
+    featuredInHome: false,
+    homeOrder: 1
+  },
+
+
+
+
+
   {
     slug: "johnny-rockets",
     color: "#dadada",
@@ -851,10 +1183,19 @@ export const projects: ProjectBase[] = [
       {
         layout: "full",
         images: [johnny4]
-      },
+      }
+    ],
+    blocks: [
+      { type: "editorial", key: "concept", layout: "text" },
+      { type: "gallery", layout: "full", images: [johnny1] },
+      { type: "gallery", layout: "full", images: [johnny2] },
+      { type: "editorial", key: "identity", layout: "text" },
+      { type: "gallery", layout: "full", images: [johnny3] },
+      { type: "gallery", layout: "full", images: [johnny4] }
     ],
     categoryKey: "branding",
-    sectorKey: "restaurant",
+    disciplineKeys: ["signage"],
+    sectorKey: "restaurantero",
     createdAt: "2018-11-01",
     featuredInGrid: false,
     featuredInHome: false,
@@ -912,7 +1253,12 @@ export const projects: ProjectBase[] = [
         images: [emeka9]
       },
     ],
+    blocks: [
+      { type: "gallery", layout: "sequence", fullBleed: true, images: [emeka1, emeka2, emeka3, emeka4, emeka5] },
+      { type: "gallery", layout: "sequence", fullBleed: true, images: [emeka6, emeka7, emeka8, emeka9] },
+    ],
     categoryKey: "web",
+    disciplineKeys: ["web-design", "corporate-website", "web-development"],
     sectorKey: "real-estate",
     createdAt: "2024-05-10",
     featuredInGrid: false,
