@@ -121,7 +121,7 @@
                 border-radius: 1px;
                 display: block;
                 background-color: currentColor;
-                transition: transform 0.25s ease;
+                transition: transform 0.25s ease, color 0.3s ease;
 
                 &:first-child { transform: translateY(-4px); }
                 &:last-child { transform: translateY(4px); }

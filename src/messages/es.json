@@ -797,6 +797,569 @@
     "title": "¡Gracias por contactarnos!",
     "message": "Hemos recibido tu mensaje y te responderemos muy pronto.",
     "backHome": "Volver al inicio"
+  },
+  "MarkerKnowledge": {
+    "categories": {
+      "branding": "Branding",
+      "web-development": "Desarrollo Web",
+      "digital-marketing": "Marketing Digital"
+    },
+    "services": {
+      "brand-strategy": {
+        "label": "Estrategia de marca",
+        "summary": "Definimos los fundamentos que permiten a una marca diferenciarse, conectar con su audiencia y orientar su comunicación.",
+        "includes": {
+          "research": "Brief e investigación inicial.",
+          "competition": "Análisis de competencia.",
+          "positioning": "Estrategia de posicionamiento.",
+          "audience": "Análisis del público objetivo.",
+          "personality": "Personalidad y alineamiento de marca.",
+          "document": "Documento estratégico y presentación."
+        },
+        "excludes": {
+          "otherServices": "Naming, diseño de logotipo, identidad visual e implementación de campañas."
+        }
+      },
+      "visual-identity": {
+        "label": "Logo + Identidad visual",
+        "summary": "Construimos un lenguaje visual propio que representa la personalidad de tu marca y le permite expresarse de manera consistente.",
+        "includes": {
+          "brief": "Brief creativo.",
+          "concept": "Conceptualización gráfica.",
+          "logo": "Propuesta de diseño de logotipo.",
+          "revisions": "Rondas de ajustes.",
+          "colors": "Definición de paleta cromática.",
+          "type": "Definición de tipografías corporativas.",
+          "applications": "Aplicaciones gráficas estándar a elegir.",
+          "manual": "Manual básico de identidad visual.",
+          "files": "Entrega de archivos digitales finales."
+        },
+        "excludes": {
+          "production": "Producción física, impresión y licencias de terceros."
+        }
+      },
+      "naming": {
+        "label": "Naming",
+        "summary": "Desarrollamos un nombre que represente la esencia de tu marca y contribuya a diferenciarla dentro de su mercado.",
+        "includes": {
+          "brief": "Brief y criterios de naming.",
+          "exploration": "Exploración conceptual.",
+          "proposals": "Propuestas por ronda.",
+          "rounds": "Rondas de propuestas.",
+          "rationale": "Justificación de las propuestas.",
+          "impi": "Consulta preliminar de coincidencias ante el IMPI.",
+          "domain": "Consulta de disponibilidad de dominio."
+        },
+        "excludes": {
+          "registration": "Registro legal de marca, compra de dominio y garantía de aprobación ante el IMPI."
+        }
+      },
+      "landing-page": {
+        "label": "Landing page",
+        "includes": {
+          "page": "Página con múltiples secciones.",
+          "design": "Diseño y desarrollo personalizado.",
+          "cms": "Panel de administración con Sanity.",
+          "form": "Formulario de contacto.",
+          "whatsapp": "Integración con WhatsApp."
+        },
+        "summary": "Una página personalizada con varias secciones, formulario de contacto y WhatsApp."
+      },
+      "corporate-website": {
+        "options": {
+          "with-catalogs": "Con catálogos"
+        },
+        "label": "Sitio web corporativo",
+        "includes": {
+          "views": "Vistas personalizadas con estructuras diferentes.",
+          "catalogs": "Catálogo administrable.",
+          "blog": "Listado de artículos y plantilla dinámica de detalle de artículo, independientes de las vistas personalizadas.",
+          "details": "Fichas dinámicas de productos, servicios o propiedades.",
+          "cms": "Panel de administración personalizado con Sanity.",
+          "editorialCms": "Administración de artículos mediante Sanity.",
+          "editorialSeo": "Campos y fundamentos técnicos para SEO."
+        },
+        "notes": {
+          "catalogScope": "Los catálogos estándar incluyen listado, categorías, filtros convencionales y ficha dinámica.",
+          "dynamicPages": "Los listados y fichas de catálogo cuentan como vistas personalizadas. Una ficha puede mostrar múltiples productos sin generar una vista por producto. Las estructuras editoriales no utilizadas no amplían el límite de vistas personalizadas.",
+          "advanced": "Configuradores, disponibilidad en tiempo real, cálculos personalizados, reservaciones y funciones avanzadas requieren valoración específica."
+        },
+        "summary": "Un sitio a medida con vistas personalizadas, catálogo administrable e infraestructura editorial.",
+        "excludes": {
+          "organicServices": "Producción recurrente de artículos, investigación de palabras clave, estrategia de contenidos y posicionamiento orgánico continuo."
+        }
+      },
+      "ecommerce": {
+        "label": "E-commerce",
+        "includes": {
+          "ux": "Diseño UX/UI personalizado.",
+          "next": "Desarrollo con Next.js.",
+          "cms": "Panel de administración con Sanity.",
+          "catalog": "Catálogo administrable de productos con categorías y fichas individuales.",
+          "cart": "Carrito y proceso de compra sin registro obligatorio.",
+          "stripe": "Integración de pagos mediante Stripe.",
+          "seo": "SEO técnico inicial.",
+          "measurement": "Herramientas de medición.",
+          "launch": "Configuración y publicación."
+        },
+        "excludes": {
+          "users": "Registro de usuarios, cuentas de clientes e historial de compras.",
+          "loyalty": "Programas de lealtad.",
+          "erp": "Integraciones con ERP.",
+          "logistics": "Automatizaciones logísticas especiales."
+        },
+        "notes": {
+          "details": "Envíos, impuestos, variantes y otras funcionalidades comerciales se confirman según el proyecto."
+        },
+        "summary": "Una tienda con catálogo de productos, carrito e integración de pagos."
+      },
+      "custom-platform": {
+        "label": "Plataforma personalizada",
+        "examples": {
+          "portals": "Portales privados",
+          "memberships": "Membresías",
+          "bookings": "Sistemas de reservaciones",
+          "quotes": "Cotizadores interactivos",
+          "integrations": "Integraciones empresariales",
+          "ai": "Asistentes de inteligencia artificial",
+          "automation": "Automatización de procesos"
+        },
+        "summary": "Una solución a medida para flujos, portales e integraciones específicos."
+      }
+    },
+    "complements": {
+      "additional-graphic-application": {
+        "label": "Aplicaciones gráficas adicionales",
+        "notes": {
+          "examples": "Los ejemplos son orientativos. El alcance de cada aplicación determina si puede resolverse con la tarifa estándar."
+        },
+        "standard": {
+          "card": "Tarjeta de presentación",
+          "letterhead": "Hoja membretada",
+          "envelope": "Sobre",
+          "folder": "Carpeta corporativa",
+          "signature": "Firma de correo",
+          "uniform": "Uniforme",
+          "cap": "Gorra",
+          "bag": "Bolsa promocional",
+          "social": "Plantilla gráfica para redes sociales",
+          "item": "Artículo promocional sencillo"
+        },
+        "special": {
+          "packaging": "Packaging",
+          "labels": "Etiquetas de productos",
+          "vehicle": "Rotulación vehicular",
+          "signage": "Sistemas de señalética",
+          "facades": "Fachadas",
+          "catalogs": "Catálogos de productos",
+          "presentations": "Presentaciones corporativas",
+          "menus": "Menús",
+          "exhibits": "Gráficos para exposiciones"
+        }
+      },
+      "corporate-brochure": {
+        "label": "Brochure corporativo",
+        "includes": {
+          "pages": "El alcance de páginas incluye portada y contraportada.",
+          "design": "Diseño alineado con la identidad visual desarrollada.",
+          "content": "Organización editorial de contenidos proporcionados por el cliente.",
+          "revisions": "Rondas de ajustes.",
+          "delivery": "Entrega digital y archivo preparado para impresión."
+        },
+        "excludes": {
+          "production": "Impresión, fotografía y redacción especializada."
+        },
+        "notes": {
+          "customScope": "Los brochures de mayor extensión o complejidad requieren valoración personalizada."
+        }
+      },
+      "extended-brand-guidelines": {
+        "label": "Manual de identidad extendido",
+        "includes": {
+          "concept": "Fundamentos conceptuales de la identidad.",
+          "elements": "Sistema de elementos gráficos.",
+          "composition": "Criterios de composición.",
+          "typography": "Jerarquías tipográficas.",
+          "photography": "Estilo fotográfico.",
+          "digital": "Lineamientos para medios digitales.",
+          "implementation": "Ejemplos de implementación."
+        },
+        "excludes": {
+          "unlimited": "Diseño ilimitado de nuevas aplicaciones."
+        }
+      },
+      "additional-language": {
+        "label": "Idioma adicional",
+        "notes": {
+          "translations": "El cliente proporciona las traducciones."
+        }
+      },
+      "additional-catalog": {
+        "label": "Catálogo adicional",
+        "notes": {
+          "threshold": "Aplica al exceder los catálogos incluidos en el sitio corporativo."
+        }
+      },
+      "additional-view": {
+        "label": "Vista personalizada adicional",
+        "notes": {
+          "threshold": "Aplica a vistas personalizadas que exceden el alcance del sitio corporativo."
+        }
+      },
+      "special-functionality": {
+        "label": "Funcionalidades especiales",
+        "examples": {
+          "external": "Integraciones externas",
+          "animation": "Animaciones avanzadas",
+          "configurator": "Configuradores interactivos",
+          "access": "Acceso privado"
+        }
+      },
+      "corrective-maintenance": {
+        "label": "Mantenimiento correctivo",
+        "notes": {
+          "diagnosis": "Cada intervención requiere diagnóstico. El precio puede aumentar según la complejidad.",
+          "limits": "El servicio se ofrece por intervención y el importe mínimo no garantiza la resolución de cualquier problema."
+        }
+      }
+    },
+    "policies": {
+      "general": {
+        "estimate": "La estimación es preliminar y está sujeta a confirmación de alcance y condiciones comerciales.",
+        "payment": "El anticipo y el pago final se aplican a cada etapa o servicio contratado.",
+        "tax": "Las tarifas base se expresan sin IVA."
+      },
+      "branding": {
+        "basicGuidelines": {
+          "versions": "Versiones del logotipo.",
+          "clearSpace": "Área de protección.",
+          "minSizes": "Tamaños mínimos.",
+          "misuse": "Usos incorrectos.",
+          "colors": "Colores.",
+          "type": "Tipografías.",
+          "applications": "Aplicaciones desarrolladas."
+        }
+      },
+      "web": {
+        "standard": {
+          "custom": "Desarrollo a la medida, sin plantillas prediseñadas.",
+          "ux": "Diseño UX/UI personalizado y adaptado a la identidad de marca.",
+          "responsive": "Desarrollo responsivo.",
+          "performance": "Optimización de rendimiento.",
+          "seo": "SEO técnico inicial.",
+          "geo": "Fundamentos técnicos para GEO.",
+          "gtm": "Integración de Google Tag Manager.",
+          "launch": "Configuración y publicación.",
+          "forms": "Formularios de contacto según alcance.",
+          "cms": "Administración de contenidos personalizada.",
+          "training": "Capacitación para la administración cuando corresponda."
+        },
+        "conditions": {
+          "warranty": "La garantía cubre errores atribuibles al desarrollo original.",
+          "hosting": "El cliente paga el hosting y el dominio.",
+          "content": "El cliente proporciona la información base y Marker adapta los textos.",
+          "translations": "El cliente proporciona las traducciones.",
+          "specialistContent": "El contenido especializado que exceda la adaptación editorial requiere valoración.",
+          "timeline": "Los tiempos dependen de la entrega de información, revisiones y aprobaciones.",
+          "external": "Los costos de servicios externos y suscripciones se excluyen salvo acuerdo expreso."
+        },
+        "claimsNotGuaranteed": {
+          "rankings": "Posicionamiento en buscadores.",
+          "business": "Resultados comerciales.",
+          "security": "Seguridad absoluta."
+        }
+      },
+      "marketing": {
+        "summary": "Marketing Digital está en redefinición y se atiende mediante valoración personalizada."
+      }
+    },
+    "faq": {
+      "identity-price": {
+        "question": "¿Cuánto cuesta diseñar un logotipo y su identidad visual?",
+        "answer": "El diseño del logotipo se contrata como parte del servicio de identidad visual."
+      },
+      "branding-separately": {
+        "question": "¿Puedo contratar servicios de Branding por separado?",
+        "answer": "Estrategia, naming e identidad visual pueden contratarse por separado o combinarse. Los complementos de Branding requieren identidad visual."
+      },
+      "identity-scope": {
+        "question": "¿Qué incluye la identidad visual?",
+        "answer": "Incluye el diseño del logotipo, la definición del lenguaje visual, aplicaciones gráficas, un manual básico y los archivos finales."
+      },
+      "guidelines": {
+        "question": "¿En qué se distinguen el manual básico y el extendido?",
+        "answer": "El básico documenta la identidad entregada. El extendido profundiza en su concepto, sistema visual y criterios de implementación."
+      },
+      "naming-scope": {
+        "question": "¿Cuánto cuesta el naming y qué incluye?",
+        "answer": "El servicio abarca exploración, propuestas justificadas y consultas preliminares de marca y dominio."
+      },
+      "impi": {
+        "question": "¿Marker registra mi marca ante el IMPI?",
+        "answer": "El naming incluye una consulta preliminar de coincidencias. El registro legal y la aprobación ante el IMPI quedan fuera de su alcance."
+      },
+      "branding-timeline": {
+        "question": "¿Cuánto tarda un proyecto de Branding?",
+        "answer": "El naming añade una semana al plazo de referencia de un proyecto combinado de Branding. Los tiempos están sujetos a confirmación de alcance."
+      },
+      "web-types": {
+        "question": "¿En qué se distinguen una landing page, un sitio corporativo y un e-commerce?",
+        "answer": "Una landing page concentra el contenido en una página. Un sitio corporativo incluye distintas vistas y puede incorporar catálogos. Un e-commerce incorpora carrito y pagos."
+      },
+      "cms": {
+        "question": "¿Puedo administrar el contenido de mi sitio?",
+        "answer": "Los servicios web con Sanity incluyen un panel de administración. La capacitación se incluye cuando corresponde al alcance."
+      },
+      "technology": {
+        "question": "¿Qué tecnologías utiliza Marker para Desarrollo Web?",
+        "answer": "Usamos Next.js y Sanity CMS como tecnologías principales y Stripe para pagos cuando corresponde."
+      },
+      "additional-languages": {
+        "question": "¿Puedo agregar idiomas al sitio?",
+        "answer": "Se incluye un idioma. Los idiomas adicionales se cotizan por unidad en landing pages, sitios corporativos y e-commerce. El cliente proporciona las traducciones. En plataformas personalizadas se valora el alcance multilingüe."
+      },
+      "seo-geo": {
+        "question": "¿Qué incluye el sitio en SEO técnico y GEO?",
+        "answer": "El estándar web contempla SEO técnico inicial y fundamentos técnicos para GEO. El posicionamiento y los resultados comerciales dependen de factores fuera del alcance del desarrollo."
+      },
+      "hosting-domain": {
+        "question": "¿Quién paga el hosting y el dominio?",
+        "answer": "El hosting y el dominio los paga el cliente."
+      },
+      "warranty": {
+        "question": "¿Qué cubre la garantía?",
+        "answer": "La garantía cubre errores atribuibles al desarrollo original durante el plazo indicado en la política web."
+      },
+      "maintenance": {
+        "question": "¿Cómo funciona el mantenimiento correctivo?",
+        "answer": "Se valora por intervención después de un diagnóstico. La complejidad determina si el importe supera el mínimo."
+      },
+      "payment": {
+        "question": "¿Cuál es la forma de pago?",
+        "answer": "El pago se divide entre un anticipo y un pago al finalizar cada etapa o servicio contratado."
+      },
+      "branding-and-web": {
+        "question": "¿Puedo contratar Branding y Desarrollo Web juntos?",
+        "answer": "Sí, se pueden combinar en un mismo proyecto. La estimación se confirma según el alcance y las condiciones comerciales."
+      },
+      "digital-marketing-assessment": {
+        "question": "¿Cómo se cotiza Marketing Digital?",
+        "answer": "Requiere valoración personalizada y puede indicarse como interés junto con Branding o Desarrollo Web."
+      }
+    }
+  },
+  "MarkerQuotation": {
+    "metaTitle": "Cotiza tu proyecto | Marker",
+    "progress": "Paso {step} de {total}",
+    "intro": {
+      "label": "Planea tu proyecto",
+      "title": "Las grandes marcas comienzan con buenas decisiones.",
+      "description": "Descubre cómo podemos ayudarte a construir, fortalecer o transformar tu marca. Explora nuestros servicios y conoce la inversión estimada para tu próximo proyecto.",
+      "start": "Comenzar mi proyecto",
+      "note": "Sin registro obligatorio. Sin compromiso.",
+      "identify": "Identifica lo que necesitas.",
+      "configure": "Configura tu proyecto.",
+      "investment": "Conoce tu inversión."
+    },
+    "steps": {
+      "context": "¿En qué momento se encuentra tu empresa?",
+      "categories": "¿En qué podemos ayudarte?",
+      "branding": "Construyamos una marca que te represente.",
+      "web": "¿Qué necesitas que haga tu sitio web?",
+      "corporate": "¿Qué te gustaría mostrar en tu sitio web?",
+      "webExtras": "Hagamos que tu sitio llegue más lejos.",
+      "result": "Tu próximo proyecto comienza a tomar forma."
+    },
+    "context": {
+      "optional": "Pregunta opcional",
+      "new": "Estoy por iniciar un nuevo negocio.",
+      "growing": "Mi empresa ya opera y está creciendo.",
+      "established": "Somos una empresa consolidada.",
+      "renewing": "Estamos renovando nuestra marca o negocio."
+    },
+    "categories": {
+      "description": "Puedes combinar varios servicios para construir un proyecto a la medida de tu empresa.",
+      "branding": "Define tu estrategia, desarrolla un nombre o crea una identidad visual.",
+      "web-development": "Crea un sitio web a medida para presentar, vender o gestionar tu oferta.",
+      "digital-marketing": "Cuéntanos qué te interesa. Este servicio requiere valoración personalizada."
+    },
+    "branding": {
+      "extras": "Complementos de identidad visual",
+      "special": "Aplicaciones gráficas especiales"
+    },
+    "price": {
+      "custom": "Valoración personalizada",
+      "minimum": "Desde {amount}",
+      "beforeTax": "Tarifas base en MXN antes de IVA.",
+      "perUnit": "{label} · {price} por unidad",
+      "plusTax": "{amount} + IVA",
+      "minimumPlusTax": "Desde {amount} + IVA"
+    },
+    "corporate": {
+      "description": "Selecciona las secciones y funcionalidades que consideras necesarias. Te ayudaremos a estimar la estructura de tu sitio.",
+      "sections": "Información corporativa",
+      "views": "Vistas personalizadas",
+      "counts": "{selected} en tu proyecto · {included} de base · {extra} adicionales",
+      "editorial": "Infraestructura editorial incluida ({count} estructuras)",
+      "blogListing": "Listado de artículos o blog",
+      "articleDetail": "Vista de detalle de artículo",
+      "editorialNote": "Incluye administración de artículos en Sanity y fundamentos técnicos para SEO. Estas estructuras son independientes de las vistas personalizadas.",
+      "options": {
+        "home": "Inicio",
+        "about": "Nosotros",
+        "contact": "Contacto"
+      },
+      "informationCount": "Otras secciones informativas",
+      "informationExamples": "Por ejemplo, historia, equipo, certificaciones o instalaciones.",
+      "serviceGroup": "¿Cómo quieres presentar tus servicios?",
+      "modes": {
+        "none": "No necesito una sección de servicios",
+        "overview": "Presentación general de servicios",
+        "individual": "Servicios con páginas individuales"
+      },
+      "organic": "Recomendado si deseas trabajar la visibilidad orgánica de servicios específicos.",
+      "managedGroup": "Otros contenidos administrables",
+      "managedExplanation": "Cada grupo incluye un listado y un diseño de ficha que se reutiliza para sus elementos. Confirmaremos la arquitectura definitiva contigo.",
+      "managed": {
+        "products": "Productos",
+        "projects": "Proyectos o casos de éxito",
+        "properties": "Propiedades o desarrollos"
+      },
+      "managedCount": "Otros grupos de contenido administrable",
+      "extraManaged": "{count, plural, one {# sistema de contenidos administrables adicional} other {# sistemas de contenidos administrables adicionales}}",
+      "extraManagedLine": "Sistema de contenidos administrables adicional",
+      "extraManagedExplanation": "El alcance incluye un sistema de contenidos administrables. Los sistemas adicionales tienen su propio cargo, visible en el resumen."
+    },
+    "webExtras": {
+      "included": "{count, plural, one {# idioma incluido en el alcance base.} other {# idiomas incluidos en el alcance base.}}"
+    },
+    "actions": {
+      "back": "Anterior",
+      "next": "Continuar",
+      "skip": "Omitir",
+      "result": "Ver estimación",
+      "contact": "Contactar a Marker",
+      "edit": "Editar mi proyecto",
+      "restart": "Comenzar un nuevo proyecto"
+    },
+    "status": {
+      "complete": "Estimación completa",
+      "partial": "Estimación parcial",
+      "custom-valuation": "Valoración personalizada"
+    },
+    "errors": {
+      "categories": "Selecciona al menos un área para continuar.",
+      "branding": "Selecciona al menos un servicio de Branding.",
+      "web": "Selecciona una modalidad de desarrollo web.",
+      "quantity": "Revisa las cantidades. Usa números enteros iguales o mayores que cero.",
+      "overflow": "Reduce las cantidades para obtener una estimación calculable.",
+      "configuration": "Revisa las selecciones de tu proyecto antes de continuar."
+    },
+    "summary": {
+      "title": "Tu proyecto",
+      "pending": "Por valorar",
+      "units": "{quantity} × {price}",
+      "subtotal": "Subtotal antes de IVA",
+      "tax": "IVA",
+      "total": "Total con IVA",
+      "preview": "Inversión estimada",
+      "empty": "La inversión aparecerá al elegir servicios con tarifa.",
+      "incomplete": "Vista previa de lo configurado. Aún faltan selecciones.",
+      "partialNote": "Los conceptos por valorar quedan fuera del importe calculado.",
+      "preliminary": "Esta estimación es preliminar y está sujeta a confirmación de alcance y condiciones comerciales.",
+      "timelines": "Tiempos de referencia",
+      "scopeTime": "Según alcance",
+      "rangeWeeks": "{min} a {max} semanas",
+      "weeks": "{count, plural, one {# semana} other {# semanas}}",
+      "approxWeeks": "{count, plural, one {Aproximadamente # semana} other {Aproximadamente # semanas}}",
+      "joint": "Confirmaremos la planificación conjunta según las características del proyecto.",
+      "extraTime": "Los complementos y funcionalidades pueden modificar el plazo.",
+      "conditions": "Condiciones",
+      "payment": "{deposit}% de anticipo y {completion}% al finalizar cada etapa o servicio contratado.",
+      "validity": "Vigencia de referencia de {days} días naturales."
+    },
+    "quantity": {
+      "decrease": "Reducir cantidad de {label}",
+      "increase": "Aumentar cantidad de {label}"
+    },
+    "portfolio": {
+      "title": "Proyectos relacionados",
+      "newTab": "Ver proyecto en una pestaña nueva"
+    },
+    "result": {
+      "examples": "Ejemplos de alcance",
+      "scopeDetails": "Ver entregables y condiciones",
+      "investment": "Inversión preliminar",
+      "scope": "Alcance de tu proyecto",
+      "included": "Entregables incluidos",
+      "excluded": "Fuera del alcance base",
+      "extras": "Complementos seleccionados",
+      "terms": "Tiempos y condiciones",
+      "webConditions": "Condiciones de desarrollo web",
+      "assessment": "Revisaremos contigo el alcance para estimar la inversión.",
+      "quantity": "{label} · {count, number}",
+      "customStructures": "{views, plural, one {# estructura personalizada} other {# estructuras personalizadas}}"
+    },
+    "lead": {
+      "title": "Conserva tu propuesta.",
+      "description": "Recibe por correo los detalles de tu proyecto. Compartiremos también tu solicitud con nuestro equipo para poder orientarte si deseas continuar.",
+      "submit": "Recibir mi propuesta",
+      "email": "Correo electrónico",
+      "name": "Nombre (opcional)",
+      "company": "Empresa (opcional)",
+      "start": "¿Cuándo te gustaría comenzar?",
+      "budget": "¿Cómo se ajusta esta propuesta a tu presupuesto?",
+      "notes": "¿Hay algo más que te gustaría compartirnos? (opcional)",
+      "optional": "Seleccionar (opcional)",
+      "privacy": "Usaremos tus datos para enviarte la propuesta y atender tu solicitud.",
+      "privacyLink": "Aviso de privacidad (abre en una pestaña nueva)",
+      "consent": "Deseo recibir comunicaciones comerciales de Marker. (Opcional)",
+      "startOptions": {
+        "soon": "Lo antes posible",
+        "nextMonth": "Durante el próximo mes",
+        "twoThreeMonths": "En dos o tres meses",
+        "exploring": "Por ahora estoy explorando opciones"
+      },
+      "budgetOptions": {
+        "expected": "Está dentro de lo que tenía previsto",
+        "phased": "Me gustaría realizar el proyecto por etapas",
+        "higher": "Es mayor a lo que tenía previsto",
+        "evaluating": "Todavía estoy evaluando mi inversión"
+      },
+      "confirmTitle": "Tu próximo proyecto está un paso más cerca.",
+      "confirmBoth": "Aceptamos tu solicitud de envío y compartimos los detalles con nuestro equipo. Revisa el correo que nos proporcionaste.",
+      "confirmProspect": "Tu propuesta fue aceptada para envío. La notificación a nuestro equipo sigue pendiente y puedes reintentarla aquí.",
+      "internalOnly": "Nuestro equipo recibió la solicitud de envío. Tu correo aún no fue aceptado y puedes reintentarlo aquí.",
+      "failedBoth": "El envío aún no se ha confirmado. Puedes reintentar esta solicitud.",
+      "reference": "Identificador {id}",
+      "unavailable": "El envío por correo aún no está disponible. Puedes consultar tu estimación o contactar a Marker.",
+      "sending": "Enviando solicitud…",
+      "retry": "Reintentar envío",
+      "review": "Revisar la estimación actualizada",
+      "explore": "Explorar proyectos (abre en una pestaña nueva)",
+      "updatedCatalog": "Actualizamos tu estimación con el catálogo vigente. Revisa los importes antes de solicitar la propuesta.",
+      "errors": {
+        "catalogChanged": "El catálogo cambió. Revisa la estimación actualizada antes de solicitar el envío.",
+        "network": "No pudimos confirmar la solicitud. Puedes reintentarla.",
+        "invalid": "Revisa tu correo y los datos de la solicitud.",
+        "inProgress": "Esta solicitud sigue en proceso. Intenta de nuevo en un momento.",
+        "rateLimit": "Se alcanzó el límite temporal de solicitudes. Intenta más tarde.",
+        "unavailable": "El servicio de correo no está disponible por ahora. Tu estimación sigue visible."
+      }
+    },
+    "mail": {
+      "reference": "Identificador de propuesta",
+      "issued": "Fecha de emisión",
+      "expires": "Vigencia hasta",
+      "language": "Idioma de la solicitud",
+      "version": "Versión del catálogo",
+      "yes": "Sí",
+      "no": "No",
+      "consentNotice": "Aviso presentado",
+      "consentAt": "Fecha y hora del consentimiento registrado",
+      "internalCatalogs": "Catálogos internos",
+      "subject": "Tu propuesta preliminar de Marker",
+      "internalSubject": "Nueva solicitud de propuesta"
+    }
   }
-  
 }

@@ -30,7 +30,7 @@
         pointer-events: auto;
         .hero-v2__main {
             min-height: 58svh;
-            padding-top: clamp(8rem, 16vh, 14rem);
+            padding-top: calc((1 - var(--stack)) * clamp(8rem, 16vh, 14rem) + var(--stack) * calc(var(--nav-height) + 2rem));
             align-items: flex-start;
             .col__left {
                 --left: 45;

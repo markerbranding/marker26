@@ -107,7 +107,7 @@ export default function IntroAbout() {
   }, [gsap, SplitText, ScrollTrigger]);
 
   return (
-    <section className="section__intro" ref={rootRef} data-marker-x="100">
+    <section id="intro" className="section__intro" ref={rootRef} data-marker-x="100">
       <div className="column__1 fadeInOut">
         <p className="prefix">{t("whatWeDoTitle")}</p>
       </div>

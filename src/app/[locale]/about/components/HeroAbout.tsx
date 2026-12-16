@@ -5,7 +5,7 @@ import {useTranslations} from "next-intl";
 import {prepareHeroIntro} from "@/app/globals/lib/heroIntro";
 import {useGsapCore} from "@/app/globals/lib/gsapClient";
 import {useIsomorphicLayoutEffect} from "@/app/globals/hooks/useIsomorphicLayoutEffect";
-import AnimatedButton from "@/app/globals/components/buttons/AnimatedButton";
+import ScrollToButton from "@/app/globals/components/buttons/ScrollToButton";
 
 export default function HeroAbout() {
   const t = useTranslations("About");
@@ -44,9 +44,9 @@ export default function HeroAbout() {
                 {t("heroSubtitle")}
               </h2>
               <div className="btn__wrapper" data-hero-intro-item>
-                <AnimatedButton
+                <ScrollToButton
                   label={t("heroPrimaryCta")}
-                  href="/projects"
+                  targetId="intro"
                 />
                 
               </div>

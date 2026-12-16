@@ -300,6 +300,7 @@
     "projectLogo": "{client} logo",
     "disciplineLabels": {
       "brand-strategy": "Brand strategy",
+      "naming": "Naming",
       "logo-design": "Logo design",
       "visual-identity": "Visual identity",
       "web-design": "Web design",
@@ -619,6 +620,569 @@
     "title": "¡Gracias por contactarnos!",
     "message": "Hemos recibido tu mensaje y te responderemos muy pronto.",
     "backHome": "Volver al inicio"
+  },
+  "MarkerKnowledge": {
+    "categories": {
+      "branding": "Branding",
+      "web-development": "Web Development",
+      "digital-marketing": "Digital Marketing"
+    },
+    "services": {
+      "brand-strategy": {
+        "label": "Brand Strategy",
+        "summary": "We define the foundations that help a brand stand out, connect with its audience, and guide its communications.",
+        "includes": {
+          "research": "Brief and initial research.",
+          "competition": "Competitive analysis.",
+          "positioning": "Positioning strategy.",
+          "audience": "Target audience analysis.",
+          "personality": "Brand personality and alignment.",
+          "document": "Strategy document and presentation."
+        },
+        "excludes": {
+          "otherServices": "Naming, logo design, visual identity, and campaign implementation."
+        }
+      },
+      "visual-identity": {
+        "label": "Logo + Visual Identity",
+        "summary": "We build a distinctive visual language that expresses your brand’s personality consistently.",
+        "includes": {
+          "brief": "Creative brief.",
+          "concept": "Visual concept development.",
+          "logo": "Logo design proposal.",
+          "revisions": "Revision rounds.",
+          "colors": "Color palette definition.",
+          "type": "Brand typography definition.",
+          "applications": "Standard graphic applications of your choice.",
+          "manual": "Basic visual identity guidelines.",
+          "files": "Delivery of final digital files."
+        },
+        "excludes": {
+          "production": "Physical production, printing, and third-party licenses."
+        }
+      },
+      "naming": {
+        "label": "Naming",
+        "summary": "We develop a name that captures the essence of your brand and helps distinguish it in its market.",
+        "includes": {
+          "brief": "Brief and naming criteria.",
+          "exploration": "Concept exploration.",
+          "proposals": "Proposals per round.",
+          "rounds": "Proposal rounds.",
+          "rationale": "Rationale for each proposal.",
+          "impi": "Preliminary search for matches with the Mexican Institute of Industrial Property (IMPI).",
+          "domain": "Domain availability check."
+        },
+        "excludes": {
+          "registration": "Trademark registration, domain purchase, and any guarantee of IMPI approval."
+        }
+      },
+      "landing-page": {
+        "label": "Landing Page",
+        "includes": {
+          "page": "Page with multiple sections.",
+          "design": "Custom design and development.",
+          "cms": "Sanity content management dashboard.",
+          "form": "Contact form.",
+          "whatsapp": "WhatsApp integration."
+        },
+        "summary": "A custom single-page website with multiple sections, a contact form, and WhatsApp."
+      },
+      "corporate-website": {
+        "options": {
+          "with-catalogs": "With catalogs"
+        },
+        "label": "Corporate Website",
+        "includes": {
+          "views": "Custom views with distinct structures.",
+          "catalogs": "Editable catalog.",
+          "blog": "Article listing and dynamic article detail template, separate from the custom views.",
+          "details": "Dynamic entries for products, services, or properties.",
+          "cms": "Custom Sanity content management dashboard.",
+          "editorialCms": "Article management through Sanity.",
+          "editorialSeo": "Fields and technical foundations for SEO."
+        },
+        "notes": {
+          "catalogScope": "Standard catalogs include listings, categories, conventional filters, and dynamic detail pages.",
+          "dynamicPages": "Catalog listings and detail templates count as custom views. One detail template can serve many products without adding a view per product. Unused editorial structures do not increase the custom view allowance.",
+          "advanced": "Configurators, real-time availability, custom calculations, bookings, and advanced features require individual assessment."
+        },
+        "summary": "A custom website with tailored views, an editable catalog, and editorial infrastructure.",
+        "excludes": {
+          "organicServices": "Ongoing article production, keyword research, content strategy, and ongoing organic search services."
+        }
+      },
+      "ecommerce": {
+        "label": "E-commerce",
+        "includes": {
+          "ux": "Custom UX/UI design.",
+          "next": "Development with Next.js.",
+          "cms": "Sanity content management dashboard.",
+          "catalog": "Editable product catalog with categories and individual product pages.",
+          "cart": "Shopping cart and guest checkout.",
+          "stripe": "Stripe payment integration.",
+          "seo": "Initial technical SEO.",
+          "measurement": "Measurement tools.",
+          "launch": "Setup and launch."
+        },
+        "excludes": {
+          "users": "User registration, customer accounts, and purchase history.",
+          "loyalty": "Loyalty programs.",
+          "erp": "ERP integrations.",
+          "logistics": "Special logistics automations."
+        },
+        "notes": {
+          "details": "Shipping, taxes, variants, and other commercial features are confirmed for each project."
+        },
+        "summary": "An online store with a product catalog, shopping cart, and payment integration."
+      },
+      "custom-platform": {
+        "label": "Custom Platform",
+        "examples": {
+          "portals": "Private portals",
+          "memberships": "Memberships",
+          "bookings": "Booking systems",
+          "quotes": "Interactive quoting tools",
+          "integrations": "Business integrations",
+          "ai": "AI assistants",
+          "automation": "Process automation"
+        },
+        "summary": "A tailored solution for specific workflows, portals, and integrations."
+      }
+    },
+    "complements": {
+      "additional-graphic-application": {
+        "label": "Additional Graphic Applications",
+        "notes": {
+          "examples": "Examples are illustrative. The scope of each application determines whether the standard rate applies."
+        },
+        "standard": {
+          "card": "Business card",
+          "letterhead": "Letterhead",
+          "envelope": "Envelope",
+          "folder": "Corporate folder",
+          "signature": "Email signature",
+          "uniform": "Uniform",
+          "cap": "Cap",
+          "bag": "Promotional bag",
+          "social": "Social media graphic template",
+          "item": "Simple promotional item"
+        },
+        "special": {
+          "packaging": "Packaging",
+          "labels": "Product labels",
+          "vehicle": "Vehicle graphics",
+          "signage": "Signage systems",
+          "facades": "Building facades",
+          "catalogs": "Product catalogs",
+          "presentations": "Corporate presentations",
+          "menus": "Menus",
+          "exhibits": "Exhibition graphics"
+        }
+      },
+      "corporate-brochure": {
+        "label": "Corporate Brochure",
+        "includes": {
+          "pages": "The page scope includes the front and back covers.",
+          "design": "Design aligned with the visual identity developed.",
+          "content": "Editorial organization of client-provided content.",
+          "revisions": "Revision rounds.",
+          "delivery": "Digital delivery and a print-ready file."
+        },
+        "excludes": {
+          "production": "Printing, photography, and specialist copywriting."
+        },
+        "notes": {
+          "customScope": "Longer or more complex brochures require individual assessment."
+        }
+      },
+      "extended-brand-guidelines": {
+        "label": "Extended Brand Guidelines",
+        "includes": {
+          "concept": "Conceptual foundations of the identity.",
+          "elements": "System of graphic elements.",
+          "composition": "Composition guidelines.",
+          "typography": "Typographic hierarchies.",
+          "photography": "Photography style.",
+          "digital": "Guidelines for digital media.",
+          "implementation": "Implementation examples."
+        },
+        "excludes": {
+          "unlimited": "Unlimited design of new applications."
+        }
+      },
+      "additional-language": {
+        "label": "Additional Language",
+        "notes": {
+          "translations": "The client supplies the translations."
+        }
+      },
+      "additional-catalog": {
+        "label": "Additional Catalog",
+        "notes": {
+          "threshold": "Applies to catalogs beyond the allowance included in a corporate website."
+        }
+      },
+      "additional-view": {
+        "label": "Additional Custom View",
+        "notes": {
+          "threshold": "Applies to custom views beyond the corporate website allowance."
+        }
+      },
+      "special-functionality": {
+        "label": "Special Features",
+        "examples": {
+          "external": "External integrations",
+          "animation": "Advanced animations",
+          "configurator": "Interactive configurators",
+          "access": "Private access"
+        }
+      },
+      "corrective-maintenance": {
+        "label": "Corrective Maintenance",
+        "notes": {
+          "diagnosis": "Each intervention requires diagnosis. The price may increase depending on complexity.",
+          "limits": "This service is offered per intervention. The minimum amount does not guarantee resolution of every issue."
+        }
+      }
+    },
+    "policies": {
+      "general": {
+        "estimate": "The estimate is preliminary and subject to confirmation of scope and commercial terms.",
+        "payment": "The deposit and final payment apply to each contracted stage or service.",
+        "tax": "Base rates exclude VAT."
+      },
+      "branding": {
+        "basicGuidelines": {
+          "versions": "Logo versions.",
+          "clearSpace": "Clear space.",
+          "minSizes": "Minimum sizes.",
+          "misuse": "Incorrect uses.",
+          "colors": "Colors.",
+          "type": "Typefaces.",
+          "applications": "Applications developed."
+        }
+      },
+      "web": {
+        "standard": {
+          "custom": "Custom development without prebuilt templates.",
+          "ux": "Custom UX/UI design aligned with the brand identity.",
+          "responsive": "Responsive development.",
+          "performance": "Performance optimization.",
+          "seo": "Initial technical SEO.",
+          "geo": "Technical foundations for GEO.",
+          "gtm": "Google Tag Manager integration.",
+          "launch": "Setup and launch.",
+          "forms": "Contact forms as defined by the scope.",
+          "cms": "Custom content management.",
+          "training": "Content management training where applicable."
+        },
+        "conditions": {
+          "warranty": "The warranty covers defects attributable to the original development.",
+          "hosting": "The client pays for hosting and the domain.",
+          "content": "The client provides the source material and Marker adapts the copy.",
+          "translations": "The client supplies the translations.",
+          "specialistContent": "Specialist content beyond editorial adaptation requires individual assessment.",
+          "timeline": "Timelines depend on the delivery of materials, reviews, and approvals.",
+          "external": "Third-party services and subscriptions are excluded unless expressly agreed."
+        },
+        "claimsNotGuaranteed": {
+          "rankings": "Search rankings.",
+          "business": "Business results.",
+          "security": "Absolute security."
+        }
+      },
+      "marketing": {
+        "summary": "Digital Marketing is being redefined and is handled through individual assessment."
+      }
+    },
+    "faq": {
+      "identity-price": {
+        "question": "How much does logo and visual identity design cost?",
+        "answer": "Logo design is booked as part of the visual identity service."
+      },
+      "branding-separately": {
+        "question": "Can I book branding services separately?",
+        "answer": "Strategy, naming, and visual identity can be booked separately or combined. Branding add-ons require visual identity."
+      },
+      "identity-scope": {
+        "question": "What does visual identity include?",
+        "answer": "It includes logo design, a visual language, graphic applications, basic guidelines, and final files."
+      },
+      "guidelines": {
+        "question": "How do the basic and extended guidelines differ?",
+        "answer": "The basic guidelines document the delivered identity. The extended guidelines cover its concept, visual system, and implementation in greater depth."
+      },
+      "naming-scope": {
+        "question": "How much does naming cost and what does it include?",
+        "answer": "The service covers exploration, proposals with rationale, and preliminary trademark and domain checks."
+      },
+      "impi": {
+        "question": "Does Marker register my trademark with IMPI?",
+        "answer": "Naming includes a preliminary search for matches. Legal registration and IMPI approval fall outside its scope."
+      },
+      "branding-timeline": {
+        "question": "How long does a branding project take?",
+        "answer": "Naming adds one week to the reference timeline for a combined branding project. Timelines are subject to scope confirmation."
+      },
+      "web-types": {
+        "question": "How do a landing page, a corporate website, and an e-commerce site differ?",
+        "answer": "A landing page brings content together on a single page. A corporate website has distinct views and can include catalogs. An e-commerce site adds a cart and payments."
+      },
+      "cms": {
+        "question": "Can I manage my website content?",
+        "answer": "Web services built with Sanity include a content management dashboard. Training is included where applicable to the scope."
+      },
+      "technology": {
+        "question": "What technologies does Marker use for web development?",
+        "answer": "We primarily use Next.js and Sanity CMS, and Stripe for payments where applicable."
+      },
+      "additional-languages": {
+        "question": "Can I add languages to my site?",
+        "answer": "One language is included. Additional languages are quoted per language for landing pages, corporate websites, and e-commerce. The client supplies the translations. Multilingual scope for custom platforms is assessed individually."
+      },
+      "seo-geo": {
+        "question": "What does the website include for technical SEO and GEO?",
+        "answer": "The web standard includes initial technical SEO and technical foundations for GEO. Rankings and business outcomes depend on factors outside the scope of development."
+      },
+      "hosting-domain": {
+        "question": "Who pays for hosting and the domain?",
+        "answer": "The client pays for hosting and the domain."
+      },
+      "warranty": {
+        "question": "What does the warranty cover?",
+        "answer": "The warranty covers defects attributable to the original development for the period specified in the web policy."
+      },
+      "maintenance": {
+        "question": "How does corrective maintenance work?",
+        "answer": "Each intervention is assessed after diagnosis. Complexity determines whether the cost exceeds the minimum."
+      },
+      "payment": {
+        "question": "What are the payment terms?",
+        "answer": "Payment is divided between a deposit and a payment upon completion of each contracted stage or service."
+      },
+      "branding-and-web": {
+        "question": "Can I book branding and web development together?",
+        "answer": "Yes, both can be part of the same project. The estimate is confirmed based on the scope and commercial terms."
+      },
+      "digital-marketing-assessment": {
+        "question": "How is digital marketing quoted?",
+        "answer": "It requires individual assessment and can be indicated as an interest alongside branding or web development."
+      }
+    }
+  },
+  "MarkerQuotation": {
+    "metaTitle": "Estimate your project | Marker",
+    "progress": "Step {step} of {total}",
+    "intro": {
+      "label": "Plan your project",
+      "title": "Great brands start with good decisions.",
+      "description": "Discover how we can help you build, strengthen, or transform your brand. Explore our services and estimate the investment for your next project.",
+      "start": "Start my project",
+      "note": "No sign-up required. No commitment.",
+      "identify": "Identify what you need.",
+      "configure": "Shape your project.",
+      "investment": "Estimate your investment."
+    },
+    "steps": {
+      "context": "Where is your business today?",
+      "categories": "How can we help?",
+      "branding": "Let’s build a brand that represents you.",
+      "web": "What do you need your website to do?",
+      "corporate": "What would you like to show on your website?",
+      "webExtras": "Let’s help your website reach further.",
+      "result": "Your next project is taking shape."
+    },
+    "context": {
+      "optional": "Optional question",
+      "new": "I’m about to start a new business.",
+      "growing": "My business is operating and growing.",
+      "established": "We are an established business.",
+      "renewing": "We are refreshing our brand or business."
+    },
+    "categories": {
+      "description": "Combine services to shape a project around your business.",
+      "branding": "Define your strategy, develop a name, or create a visual identity.",
+      "web-development": "Build a custom website to showcase, sell, or manage what you offer.",
+      "digital-marketing": "Tell us what you are interested in. This service requires a custom assessment."
+    },
+    "branding": {
+      "extras": "Visual identity add-ons",
+      "special": "Special graphic applications"
+    },
+    "price": {
+      "custom": "Custom assessment",
+      "minimum": "From {amount}",
+      "beforeTax": "Base prices in MXN before VAT.",
+      "perUnit": "{label} · {price} per unit",
+      "plusTax": "{amount} + VAT",
+      "minimumPlusTax": "From {amount} + VAT"
+    },
+    "corporate": {
+      "description": "Choose the sections and features you need. We’ll help you estimate your site structure.",
+      "sections": "Company information",
+      "views": "Custom views",
+      "counts": "{selected} in your project · {included} included · {extra} additional",
+      "editorial": "Editorial infrastructure included ({count} structures)",
+      "blogListing": "Article listing or blog",
+      "articleDetail": "Article detail view",
+      "editorialNote": "Includes article management in Sanity and technical SEO foundations. These structures are separate from the custom views.",
+      "options": {
+        "home": "Home",
+        "about": "About us",
+        "contact": "Contact"
+      },
+      "informationCount": "Other informational sections",
+      "informationExamples": "For example, history, team, certifications, or facilities.",
+      "serviceGroup": "How would you like to present your services?",
+      "modes": {
+        "none": "I don’t need a services section",
+        "overview": "General overview of services",
+        "individual": "Services with individual pages"
+      },
+      "organic": "Recommended if you want to improve the organic visibility of individual services.",
+      "managedGroup": "Other editable content",
+      "managedExplanation": "Each group includes a listing and a detail design reused for its items. We’ll confirm the final structure with you.",
+      "managed": {
+        "products": "Products",
+        "projects": "Projects or case studies",
+        "properties": "Properties or developments"
+      },
+      "managedCount": "Other editable content groups",
+      "extraManaged": "{count, plural, one {# additional content management system} other {# additional content management systems}}",
+      "extraManagedLine": "Additional content management system",
+      "extraManagedExplanation": "The scope includes one content management system. Additional systems have their own charge, shown in the estimate."
+    },
+    "webExtras": {
+      "included": "{count, plural, one {# language included in the base scope.} other {# languages included in the base scope.}}"
+    },
+    "actions": {
+      "back": "Back",
+      "next": "Continue",
+      "skip": "Skip",
+      "result": "See estimate",
+      "contact": "Contact Marker",
+      "edit": "Edit my project",
+      "restart": "Start a new project"
+    },
+    "status": {
+      "complete": "Complete estimate",
+      "partial": "Partial estimate",
+      "custom-valuation": "Custom assessment"
+    },
+    "errors": {
+      "categories": "Select at least one area to continue.",
+      "branding": "Select at least one branding service.",
+      "web": "Select a web development option.",
+      "quantity": "Review the quantities. Use whole numbers greater than or equal to zero.",
+      "overflow": "Reduce the quantities to get a calculable estimate.",
+      "configuration": "Review your project selections before continuing."
+    },
+    "summary": {
+      "title": "Your project",
+      "pending": "Pending assessment",
+      "units": "{quantity} × {price}",
+      "subtotal": "Subtotal before VAT",
+      "tax": "VAT",
+      "total": "Total including VAT",
+      "preview": "Estimated investment",
+      "empty": "Your investment will appear when you choose priced services.",
+      "incomplete": "Preview of your current configuration. Some selections are still missing.",
+      "partialNote": "Items pending assessment are excluded from the calculated amount.",
+      "preliminary": "This estimate is preliminary and subject to confirmation of scope and commercial terms.",
+      "timelines": "Estimated timelines",
+      "scopeTime": "Depends on scope",
+      "rangeWeeks": "{min} to {max} weeks",
+      "weeks": "{count, plural, one {# week} other {# weeks}}",
+      "approxWeeks": "{count, plural, one {Approximately # week} other {Approximately # weeks}}",
+      "joint": "We’ll confirm the combined schedule based on the project scope.",
+      "extraTime": "Add-ons and special features may affect the timeline.",
+      "conditions": "Terms",
+      "payment": "{deposit}% deposit and {completion}% on completion of each contracted stage or service.",
+      "validity": "Reference validity of {days} calendar days."
+    },
+    "quantity": {
+      "decrease": "Decrease quantity for {label}",
+      "increase": "Increase quantity for {label}"
+    },
+    "portfolio": {
+      "title": "Related projects",
+      "newTab": "View project in a new tab"
+    },
+    "result": {
+      "examples": "Scope examples",
+      "scopeDetails": "View deliverables and terms",
+      "investment": "Preliminary investment",
+      "scope": "Your project scope",
+      "included": "Included deliverables",
+      "excluded": "Outside the base scope",
+      "extras": "Selected add-ons",
+      "terms": "Timelines and terms",
+      "webConditions": "Web development terms",
+      "assessment": "We’ll review your scope with you to estimate the investment.",
+      "quantity": "{label} · {count, number}",
+      "customStructures": "{views, plural, one {# custom structure} other {# custom structures}}"
+    },
+    "lead": {
+      "title": "Keep your proposal.",
+      "description": "Get your project details by email. We’ll also share your request with our team so we can guide you if you’d like to continue.",
+      "submit": "Email me my proposal",
+      "email": "Email address",
+      "name": "Name (optional)",
+      "company": "Company (optional)",
+      "start": "When would you like to start?",
+      "budget": "How does this proposal fit your budget?",
+      "notes": "Anything else you’d like to share? (optional)",
+      "optional": "Select (optional)",
+      "privacy": "We’ll use your information to send the proposal and respond to your request.",
+      "privacyLink": "Privacy notice (opens in a new tab)",
+      "consent": "I’d like to receive marketing communications from Marker. (Optional)",
+      "startOptions": {
+        "soon": "As soon as possible",
+        "nextMonth": "Within the next month",
+        "twoThreeMonths": "In two or three months",
+        "exploring": "I’m exploring my options for now"
+      },
+      "budgetOptions": {
+        "expected": "It’s within my expected budget",
+        "phased": "I’d like to work in phases",
+        "higher": "It’s above my expected budget",
+        "evaluating": "I’m still evaluating my investment"
+      },
+      "confirmTitle": "Your next project is one step closer.",
+      "confirmBoth": "Your proposal was accepted for sending and your request was shared with our team. Check the email address you provided.",
+      "confirmProspect": "Your proposal was accepted for sending. The notification to our team is still pending and you can retry it here.",
+      "internalOnly": "Our team’s notification was accepted for sending. Your email hasn’t been accepted yet and you can retry it here.",
+      "failedBoth": "Sending hasn’t been confirmed yet. You can retry this request.",
+      "reference": "Reference {id}",
+      "unavailable": "Email sending is currently unavailable. You can review your estimate or contact Marker.",
+      "sending": "Sending request…",
+      "retry": "Retry sending",
+      "review": "Review the updated estimate",
+      "explore": "Explore projects (opens in a new tab)",
+      "updatedCatalog": "We updated your estimate using the current catalog. Review the amounts before requesting your proposal.",
+      "errors": {
+        "catalogChanged": "The catalog has changed. Review the updated estimate before requesting delivery.",
+        "network": "We couldn’t confirm your request. You can retry it.",
+        "invalid": "Check your email address and request details.",
+        "inProgress": "This request is still being processed. Try again in a moment.",
+        "rateLimit": "The temporary request limit has been reached. Try again later.",
+        "unavailable": "Email is unavailable for now. Your estimate is still available."
+      }
+    },
+    "mail": {
+      "reference": "Proposal reference",
+      "issued": "Issue date",
+      "expires": "Valid through",
+      "language": "Request language",
+      "version": "Catalog version",
+      "yes": "Yes",
+      "no": "No",
+      "consentNotice": "Privacy notice shown",
+      "consentAt": "Consent record timestamp",
+      "internalCatalogs": "Internal catalogs",
+      "subject": "Your preliminary proposal from Marker",
+      "internalSubject": "New proposal request"
+    }
   }
-  
 }

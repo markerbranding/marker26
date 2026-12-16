@@ -284,3 +284,34 @@
     }
 
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 1024px) {
+
+    #Contact{
+        .section__form{
+            .column__2{
+                .col__right{
+                    form {
+                        display: flex !important;
+                        flex-direction: column;
+                    }
+                }
+            }
+        }
+    }
+
+}

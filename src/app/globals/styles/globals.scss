@@ -12,6 +12,7 @@
   --color-secondary-dark: #064478;
   --color-secondary-light: #629dcd;
   --color-secondary-lighter: #9dbbd4;
+  --color-secondary-s: #0067b9;
 
   --color-accent: #c80025;
   --color-accent-light: #d61a30;
@@ -297,7 +298,7 @@ img {
   line-height: 1.2;
   display: block;
   margin-bottom: calc((1 - var(--stack)) * 0.5rem + var(--stack) * 0.4rem);
-  color: var(--color-secondary);
+  color: var(--color-secondary-s);
   text-transform: uppercase;
   letter-spacing: 0.05rem;
 }

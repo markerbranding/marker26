@@ -2,7 +2,7 @@
 
 import {useRef} from "react";
 import {useTranslations} from "next-intl";
-import AnimatedButton from "@/app/globals/components/buttons/AnimatedButton";
+import ScrollToButton from "@/app/globals/components/buttons/ScrollToButton";
 import {prepareHeroIntro} from "@/app/globals/lib/heroIntro";
 import {useGsapCore} from "@/app/globals/lib/gsapClient";
 import {useIsomorphicLayoutEffect} from "@/app/globals/hooks/useIsomorphicLayoutEffect";
@@ -139,9 +139,9 @@ export default function HeroHomeV2() {
               </h2>
 
               <div className="btn__wrapper v2__buttons" data-hero-intro-item>
-                <AnimatedButton
+                <ScrollToButton
                   label={t("heroPrimaryCta")}
-                  href="/projects"
+                  targetId="intro"
                 />
 
                 

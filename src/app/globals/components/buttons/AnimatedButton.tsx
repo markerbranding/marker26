@@ -2,13 +2,13 @@
 
 import "./AnimatedButton.scss";
 import Link from "next/link";
-import type { CSSProperties } from "react";
+import type { CSSProperties, MouseEventHandler } from "react";
 import Svg from "../img/Svg";
 
 type AnimatedButtonProps = {
   label: string;
   href?: string;
-  onClick?: () => void;
+  onClick?: MouseEventHandler<HTMLElement>;
   className?: string;
   as?: "link" | "button" | "a";
   target?: "_blank" | "_self";
