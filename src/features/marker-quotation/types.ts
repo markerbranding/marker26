@@ -1,5 +1,6 @@
 import type { z } from "zod";
 import type { ComplementId, ServiceId } from "../marker-knowledge/catalog";
+import type { CommerceFeatureId, WebModuleId } from "../marker-knowledge/webModel";
 import type { commercialPolicy } from "../marker-knowledge/policies";
 import type { CategoryId, Estimate } from "../marker-knowledge/types";
 import type { quoteConfigurationSchema } from "./validation";
@@ -10,13 +11,17 @@ export type QuoteIssue = { readonly path: readonly (string | number)[] } & (
   | { code: "invalid-input"; detail: string }
   | { code: "catalog-version-mismatch"; expected: string }
   | { code: "required-service"; requiredService: ServiceId }
+  | { code: "required-feature"; requiredFeature: CommerceFeatureId }
+  | { code: "content-required" | "page-required" | "products-required" }
   | { code: "incompatible-complement" | "duplicate-service" | "empty-configuration" | "amount-out-of-range" }
 );
 
 export type OfferingReference =
   | { kind: "service"; id: ServiceId }
   | { kind: "complement"; id: ComplementId }
-  | { kind: "category"; id: CategoryId };
+  | { kind: "category"; id: CategoryId }
+  | { kind: "web-module"; id: WebModuleId }
+  | { kind: "commerce-feature"; id: CommerceFeatureId };
 
 export type QuoteLine = {
   reference: OfferingReference;

@@ -2,6 +2,9 @@ import { categories, complements, services } from "../marker-knowledge/catalog";
 import { commercialPolicy, webPolicy } from "../marker-knowledge/policies";
 import type { MessageKey } from "../marker-knowledge/types";
 import type { IssuedProposal, Mail } from "./proposalDelivery";
+import { webModules } from "../marker-knowledge/webModel";
+import { getOffering } from "./offering";
+import { getWebTotals } from "./webStructure";
 import type { OfferingReference } from "./types";
 
 type Translate = (key: string, values?: Record<string, string | number>) => string;
@@ -31,8 +34,7 @@ export function buildProposalMail(proposal: IssuedProposal, t: Translate, knowle
   const date = new Intl.DateTimeFormat(request.locale, { dateStyle: "long", timeZone: "UTC" });
   const amount = (value: number) => money.format(value / commercialPolicy.minorUnitsPerMajor);
   const showDate = (value: string) => date.format(new Date(`${value}T00:00:00Z`));
-  const label = (reference: OfferingReference) => reference.id === "additional-catalog" ? t("corporate.extraManagedLine") : knowledge((reference.kind === "service" ? services[reference.id] :
-    reference.kind === "complement" ? complements[reference.id] : categories[reference.id]).label);
+  const label = (reference: OfferingReference) => knowledge(getOffering(reference).label);
   const pair = (key: string, value: string) => `${t(key)} — ${value}`;
   const lines = [
     pair("mail.reference", id),
@@ -48,23 +50,30 @@ export function buildProposalMail(proposal: IssuedProposal, t: Translate, knowle
   } else lines.push(t("result.assessment"));
   if (quote.pending.length) {
     lines.push("", t("summary.pending"));
-    for (const item of quote.pending) lines.push(item.reason === "special-applications" ? t("branding.special") : label(item.reference));
+    for (const item of quote.pending) {
+      const name = item.reason === "special-applications" ? t("branding.special")
+        : item.reason === "multilingual-scope" ? t("mail.multilingual")
+        : label(item.reference);
+      lines.push(name);
+    }
     if (quote.amounts) lines.push(t("summary.partialNote"));
   }
 
-  const structure = request.structures;
   const web = quote.configuration.web;
+  const structure = web && "structure" in web ? web.structure : undefined;
   lines.push("", t("result.scope"));
   if (structure) {
     lines.push(
-      ...structure.sections.map((key) => t(`corporate.options.${key}`)),
-      ...(structure.informationCount ? [pair("corporate.informationCount", String(structure.informationCount))] : []),
-      t(`corporate.modes.${structure.services}`),
-      ...structure.managed.map((key) => t(`corporate.managed.${key}`)),
-      ...(structure.managedCount ? [pair("corporate.managedCount", String(structure.managedCount))] : []),
-      t("corporate.editorial", { count: webPolicy.corporateViewCounting.editorialStructures.length }),
-      ...webPolicy.corporateViewCounting.editorialStructures.map((key) => t(`corporate.${key}`)),
+      ...structure.pages.map((key) => t(`webContent.pages.${key}`)),
+      ...(structure.otherPages ? [pair("webContent.otherPages", String(structure.otherPages))] : []),
+      ...structure.catalogs.map((key) => t(`webContent.catalogs.${key}`)),
+      ...(structure.otherCatalogs ? [pair("webContent.otherCatalogs", String(structure.otherCatalogs))] : []),
     );
+  }
+  for (const { reference } of quote.lines) {
+    if (reference.kind !== "web-module") continue;
+    const webModule = webModules[reference.id];
+    lines.push("", knowledge(webModule.label), ...webModule.includes.map(knowledge));
   }
 
   for (const serviceId of quote.selectedServices) {
@@ -73,7 +82,17 @@ export function buildProposalMail(proposal: IssuedProposal, t: Translate, knowle
     if ("includes" in item) lines.push(...item.includes.map(knowledge));
     if ("excludes" in item) lines.push(t("result.excluded"), ...item.excludes.map(knowledge));
   }
-  if (quote.configuration.digitalMarketing) lines.push(knowledge("MarkerKnowledge.policies.marketing.summary"));
+  if (quote.configuration.digitalMarketing) {
+    lines.push("", knowledge("MarkerKnowledge.categories.digital-marketing"), knowledge("MarkerKnowledge.policies.marketing.summary"));
+    if (request.marketingGoals?.length) {
+      lines.push(t("marketing.needs"), ...request.marketingGoals.map((goal) => t(`marketing.goals.${goal}`)));
+    }
+  }
+  const brochure = quote.configuration.branding?.brochure;
+  if (typeof brochure === "object") {
+    if (brochure.pages !== undefined) lines.push(t("mail.brochurePages", { count: brochure.pages }));
+    if (brochure.complex) lines.push(t("mail.brochureComplex"));
+  }
   for (const { reference } of quote.lines) {
     if (reference.kind !== "complement") continue;
     const item = complements[reference.id];
@@ -111,7 +130,7 @@ export function buildProposalMail(proposal: IssuedProposal, t: Translate, knowle
     pair("lead.consent", t(contact.marketingConsent ? "mail.yes" : "mail.no")),
     pair("mail.consentNotice", consentContext.noticeUrl),
     pair("mail.consentAt", consentContext.capturedAt),
-    ...(web?.service === "corporate-website" ? [pair("corporate.views", String(web.customViews)), pair("mail.internalCatalogs", String(web.catalogs))] : []),
+    ...(structure ? [pair("webContent.pageGroup", String(getWebTotals(structure).pages)), pair("mail.internalCatalogs", String(getWebTotals(structure).catalogs))] : []),
     "",
     ...lines,
   ];

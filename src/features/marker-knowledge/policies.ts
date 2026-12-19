@@ -124,13 +124,6 @@ export const webPolicy = {
   hostingAndDomainPaidBy: "client",
   translationsSuppliedBy: "client",
   thirdPartyCostsIncludedByDefault: false,
-  corporateViewCounting: {
-    unit: "distinct-design-and-development-structure",
-    customStructures: ["corporate-sections", "catalog-listings", "dynamic-detail-templates"],
-    editorialStructures: ["blogListing", "articleDetail"],
-    inferViewsFromCatalogCount: false,
-    unusedEditorialStructuresTransfer: false
-  },
   customPlatformMultilingual: "custom-valuation",
   technologies: {
     core: [

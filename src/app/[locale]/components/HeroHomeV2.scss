@@ -50,6 +50,23 @@
                         color: var(--color-primary);
                         margin-bottom: clamp(1.5rem, 3vh, 3rem);
                     }
+                    .btn__wrapper{
+                        .btn{
+                            .icon__wrapper{
+                                svg{
+                                    transform: scale(0.2) rotate(-270deg);
+                                }
+                            }
+                            &:hover{
+                                .icon__wrapper{
+                                    svg{
+                                        transform: scale(1) rotate(90deg);
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    
                 }
             }
             .col__right {

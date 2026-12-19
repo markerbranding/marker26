@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
-import { useTranslations } from "next-intl";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useLocale, useTranslations } from "next-intl";
 import { useLenis } from "@/app/globals/components/lenis/LenisProvider";
 import { categories, complements, services } from "@/features/marker-knowledge/catalog";
 import { brandingPolicy, webPolicy } from "@/features/marker-knowledge/policies";
@@ -10,49 +10,18 @@ import { calculateQuote } from "@/features/marker-quotation/calculateQuote";
 import QuoteResult from "./QuoteResult";
 import RelatedProjects, { selectRelated, type ContextProject } from "./RelatedProjects";
 import QuoteSummary, { useQuoteMoney } from "./QuoteSummary";
-import { businessStages } from "@/features/marker-quotation/submission";
-import { corporateSections, getWebTotals, managedContentOptions, serviceModes } from "@/features/marker-quotation/webStructure";
-import { draftKey, getSteps, initialDraft, readDraft, serializeDraft, toConfiguration, webOptions, type Draft, type Step } from "./quotationState";
+import { businessStages, marketingGoalIds } from "@/features/marker-quotation/submission";
+import { commerceFeatureIds, commerceFeatures, requiredCommerceFeature } from "@/features/marker-knowledge/webModel";
+import { Choice, Quantity, toggle } from "./QuoteControls";
+import WebContent from "./WebContent";
+import { draftKey, getSteps, getWebEntryPrice, initialDraft, readDraft, serializeDraft, toConfiguration, webOptions, type Draft, type Step } from "./quotationState";
 
-function toggle<T>(values: T[], value: T) {
-  return values.includes(value) ? values.filter((item) => item !== value) : [...values, value];
-}
-
-function Choice({ checked, onChange, children, name }: {
-  checked: boolean;
-  onChange: () => void;
-  children: ReactNode;
-  name?: string;
-}) {
-  return (
-    <label className="quote__choice">
-      <input type={name ? "radio" : "checkbox"} name={name} checked={checked} onChange={onChange} />
-      <span>{children}</span>
-    </label>
-  );
-}
-
-function Quantity({ label, value, onChange }: {
-  label: string;
-  value: number | undefined;
-  onChange: (value: number | undefined) => void;
-}) {
-  const t = useTranslations("MarkerQuotation");
-  const count = value ?? 0;
-  return (
-    <div className="quote__quantity" role="group" aria-label={label}>
-      <span>{label}</span>
-      <div className="quote__stepper">
-        <button type="button" aria-label={t("quantity.decrease", { label })} disabled={count === 0} onClick={() => onChange(count - 1)}>−</button>
-        <output aria-live="polite">{count}</output>
-        <button type="button" aria-label={t("quantity.increase", { label })} disabled={count >= Number.MAX_SAFE_INTEGER} onClick={() => onChange(count + 1)}>+</button>
-      </div>
-    </div>
-  );
-}
+import { quoteMetrics, serviceSelection } from "@/features/marker-quotation/analyticsPayload";
+import { analyticsContext, quoteAnalytics } from "./quoteAnalytics";
 
 export default function Quotation({ portfolio, privacyUrl }: { portfolio: ContextProject[]; privacyUrl?: string }) {
   const t = useTranslations("MarkerQuotation");
+  const analytics = analyticsContext(useLocale());
   const knowledge = useTranslations();
   const lenis = useLenis();
   const money = useQuoteMoney();
@@ -62,6 +31,7 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
   const heading = useRef<HTMLHeadingElement>(null);
   const [storageReady, setStorageReady] = useState(false);
   const [updatedCatalog, setUpdatedCatalog] = useState(false);
+  const [needsWebReview, setNeedsWebReview] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -74,6 +44,7 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
           setDraft(saved.draft);
           setStep(saved.step);
           setUpdatedCatalog(saved.updated);
+          setNeedsWebReview(saved.needsWebReview);
         } else if (raw) sessionStorage.removeItem(draftKey);
       } catch {
         try { sessionStorage.removeItem(draftKey); } catch { /* Storage is optional. */ }
@@ -85,13 +56,15 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
 
   useEffect(() => {
     if (!storageReady || (step === "intro" && draft === initialDraft)) return;
-    try { sessionStorage.setItem(draftKey, serializeDraft(draft, step)); } catch { /* Storage is optional. */ }
-  }, [draft, step, storageReady]);
+    try { sessionStorage.setItem(draftKey, serializeDraft(draft, step, needsWebReview)); } catch { /* Storage is optional. */ }
+  }, [draft, step, storageReady, needsWebReview]);
 
   function restart() {
+    quoteAnalytics.reset();
     try { sessionStorage.removeItem(draftKey); } catch { /* Storage is optional. */ }
     setDraft(initialDraft);
     setUpdatedCatalog(false);
+    setNeedsWebReview(false);
     goTo("intro");
   }
 
@@ -123,8 +96,8 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
     setDraft((current) => ({ ...current, ...patch }));
   }
 
-  function tariff(price: Price) {
-    if (price.kind === "custom") return t("price.custom");
+  function tariff(price?: Price) {
+    if (!price || price.kind === "custom") return t("price.custom");
     const amount = money(price.amountMinor);
     return price.kind === "minimum" ? t("price.minimum", { amount }) : amount;
   }
@@ -144,17 +117,30 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
     : steps[position + 1] === "result" && (!quote || incomplete) ? "configuration"
     : undefined;
 
+  function completeEstimate() {
+    if (quote) quoteAnalytics.track("quote_completed", { ...analytics, ...quoteMetrics(quote) });
+  }
+
   function advance() {
     // Earlier steps may be needed to repair a hidden draft. Validate the fields of
     // the current step and require the whole active configuration at the result.
     const validatesHere = (step === "branding" && validationError?.path[0] === "branding")
-      || ((step === "corporate" || step === "webExtras") && validationError?.path[0] === "web");
+      || ((step === "structure" || step === "commerce" || step === "webExtras") && validationError?.path[0] === "web");
     if (protection || validatesHere || (steps[position + 1] === "result" && validationError)) {
       setAttempted(true);
       return;
     }
     const next = steps[position + 1];
-    if (next) goTo(next);
+    if (next) {
+      if (step === "intro") quoteAnalytics.track("quote_started", analytics);
+      else quoteAnalytics.track("quote_step_completed", { ...analytics, step_id: step, step_index: position }, { key: step });
+      if (step === "categories") {
+        quoteAnalytics.track("quote_service_selected", { ...analytics, ...serviceSelection(draft.categories) });
+      }
+      if (next === "result") completeEstimate();
+      if (needsWebReview && (step === "structure" || (step === "web" && next !== "structure"))) setNeedsWebReview(false);
+      goTo(next);
+    }
   }
 
   if (step === "intro") {
@@ -178,18 +164,15 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
     );
   }
 
-  const corporateLimits = services["corporate-website"].scopeLimits;
-  const { customViews, catalogs } = getWebTotals(draft.structure);
-  const extraContent = Math.max(0, catalogs - corporateLimits.maxCatalogs);
-  const updateStructure = (patch: Partial<Draft["structure"]>) => update({ structure: { ...draft.structure, ...patch } });
-  const catalogNotice = updatedCatalog && <p className="quote__note" role="status">{t("lead.updatedCatalog")}</p>;
+  const catalogNotice = updatedCatalog && <p className="quote__note" role="status">{t(needsWebReview ? "webContent.reviewDraft" : "lead.updatedCatalog")}</p>;
+  const structureMode = draft.web === "corporate-website" ? "corporate" : "ecommerce";
   const editableExtras = draft.web && draft.web !== "custom-platform" ? draft.web : undefined;
   const extras = editableExtras ? draft.webExtras[editableExtras] : undefined;
   const atResult = step === "result";
   const chosen = quote?.selectedServices ?? [];
   const relevant = step === "branding" ? chosen.filter((id) => services[id].category === "branding")
-    : ["web", "corporate", "webExtras"].includes(step) ? chosen.filter((id) => services[id].category === "web-development")
-    : chosen;
+    : ["web", "structure", "commerce", "webExtras"].includes(step) ? chosen.filter((id) => services[id].category === "web-development")
+    : step === "marketing" ? [] : chosen;
   const related = selectRelated(portfolio, relevant, atResult ? 3 : 1);
   const progress = (
     <div className="quote__progress">
@@ -209,7 +192,9 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
       </div>
     </section>
   );
-  const stepError = validationError?.code === "amount-out-of-range" ? "overflow"
+  const stepError = validationError?.code === "content-required" ? "webContent"
+    : validationError?.code === "page-required" ? "commercePage"
+    : validationError?.code === "amount-out-of-range" ? "overflow"
     : validationError?.code === "invalid-input" ? "quantity"
     : protection ?? "configuration";
 
@@ -239,6 +224,18 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
                       <small>{t(`categories.${id}`)}</small>
                     </Choice>
                   ))}
+                </fieldset>
+              </>
+            )}
+            {step === "marketing" && (
+              <>
+                <p>{t("marketing.description")}</p>
+                <fieldset>
+                  <legend>{t("marketing.optional")}</legend>
+                  {marketingGoalIds.map((id) => <Choice key={id} checked={draft.marketingGoals?.includes(id) ?? false}
+                    onChange={() => update({ marketingGoals: toggle(draft.marketingGoals ?? [], id) })}>
+                    {t(`marketing.goals.${id}`)}
+                  </Choice>)}
                 </fieldset>
               </>
             )}
@@ -282,56 +279,42 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
                     <Choice key={id} name="webService" checked={draft.web === id} onChange={() => update({ web: id })}>
                       <strong>{knowledge(services[id].label)}</strong>
                       <small>{knowledge(services[id].summary)}</small>
-                      <b>{tariff(services[id].price)}</b>
+                      <b>{tariff(getWebEntryPrice(id))}</b>
                     </Choice>
                   ))}
                 </fieldset>
               </>
             )}
-            {step === "corporate" && (
+            {step === "structure" && <WebContent
+              mode={structureMode}
+              structure={draft.structures[structureMode]}
+              onChange={(structure) => update({ structures: { ...draft.structures, [structureMode]: structure } })}
+              tariff={tariff}
+            />}
+            {step === "commerce" && (
               <>
-                <p>{t("corporate.description")}</p>
+                <p>{t("commerce.description")}</p>
+                <p className="quote__note">{t("price.beforeTax")}</p>
                 <fieldset>
-                  <legend>{t("corporate.sections")}</legend>
-                  <div className="quote__sections">
-                    {corporateSections.map((id) => <Choice key={id} checked={draft.structure.sections.includes(id)}
-                      onChange={() => updateStructure({ sections: toggle(draft.structure.sections, id) })}>{t(`corporate.options.${id}`)}</Choice>)}
-                  </div>
-                  <Quantity label={t("corporate.informationCount")} value={draft.structure.informationCount}
-                    onChange={(value) => updateStructure({ informationCount: value ?? 0 })} />
-                  <p className="quote__note">{t("corporate.informationExamples")}</p>
+                  <legend className="quote__sr">{t("steps.commerce")}</legend>
+                  {commerceFeatureIds.map((id) => {
+                    const feature = commerceFeatures[id];
+                    const dependency = requiredCommerceFeature(id);
+                    return <Choice key={id} checked={draft.features.includes(id)}
+                      disabled={Boolean(dependency && !draft.features.includes(dependency))}
+                      onChange={() => {
+                        const selected = toggle(draft.features, id);
+                        update({ features: selected.filter((item) => {
+                          const requires = requiredCommerceFeature(item);
+                          return !requires || selected.includes(requires);
+                        }) });
+                      }}>
+                      <strong>{knowledge(feature.label)}</strong>
+                      {dependency && <small>{t("commerce.requires", { feature: knowledge(commerceFeatures[dependency].label) })}</small>}
+                      <b>{tariff(feature.price)}</b>
+                    </Choice>;
+                  })}
                 </fieldset>
-                <fieldset>
-                  <legend>{t("corporate.serviceGroup")}</legend>
-                  {serviceModes.map((id) => <Choice key={id} name="serviceStructure" checked={draft.structure.services === id}
-                    onChange={() => updateStructure({ services: id })}>
-                    {t(`corporate.modes.${id}`)}
-                    {id === "individual" && <small>{t("corporate.organic")}</small>}
-                  </Choice>)}
-                </fieldset>
-                <fieldset>
-                  <legend>{t("corporate.managedGroup")}</legend>
-                  <p className="quote__note">{t("corporate.managedExplanation")}</p>
-                  <div className="quote__sections">
-                    {managedContentOptions.map((id) => <Choice key={id} checked={draft.structure.managed.includes(id)}
-                      onChange={() => updateStructure({ managed: toggle(draft.structure.managed, id) })}>{t(`corporate.managed.${id}`)}</Choice>)}
-                  </div>
-                  <Quantity label={t("corporate.managedCount")} value={draft.structure.managedCount}
-                    onChange={(value) => updateStructure({ managedCount: value ?? 0 })} />
-                </fieldset>
-                <div className="quote__capacity" aria-hidden="true">
-                  {Array.from({ length: corporateLimits.maxCustomViews }, (_, index) => <span key={index} data-filled={index < customViews || undefined} />)}
-                  {customViews > corporateLimits.maxCustomViews && <b>+{customViews - corporateLimits.maxCustomViews}</b>}
-                </div>
-                <dl className="quote__counts" aria-live="polite">
-                  <div><dt>{t("corporate.views")}</dt><dd>{t("corporate.counts", { selected: customViews, included: corporateLimits.maxCustomViews, extra: Math.max(0, customViews - corporateLimits.maxCustomViews) })}</dd></div>
-                  {extraContent > 0 && <div><dt>{t("corporate.extraManaged", { count: extraContent })}</dt><dd>{t("corporate.extraManagedExplanation")}</dd></div>}
-                </dl>
-                <div className="quote__editorial">
-                  <h2>{t("corporate.editorial", { count: webPolicy.corporateViewCounting.editorialStructures.length })}</h2>
-                  <ul>{webPolicy.corporateViewCounting.editorialStructures.map((id) => <li key={id}>{t(`corporate.${id}`)}</li>)}</ul>
-                  <p>{t("corporate.editorialNote")}</p>
-                </div>
               </>
             )}
             {step === "webExtras" && editableExtras && (
@@ -339,10 +322,10 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
                 <p>{t("webExtras.included", { count: webPolicy.includedLanguages })}</p>
                 <Quantity label={t("price.perUnit", { label: knowledge(complements["additional-language"].label), price: tariff(complements["additional-language"].price) })}
                   value={extras?.additionalLanguages} onChange={(additionalLanguages) => update({ webExtras: { ...draft.webExtras, [editableExtras]: { ...extras, additionalLanguages } } })} />
-                <p className="quote__note">{knowledge("MarkerKnowledge.complements.additional-language.notes.translations")}</p>
-                <Choice checked={extras?.specialFunctionality ?? false} onChange={() => update({ webExtras: { ...draft.webExtras, [editableExtras]: { ...extras, specialFunctionality: !extras?.specialFunctionality } } })}>
+                <p className="quote__note">{knowledge("MarkerKnowledge.complements.additional-language.notes.translations")} {t("webExtras.languageScope")}</p>
+                {editableExtras !== "ecommerce" && <Choice checked={extras?.specialFunctionality ?? false} onChange={() => update({ webExtras: { ...draft.webExtras, [editableExtras]: { ...extras, specialFunctionality: !extras?.specialFunctionality } } })}>
                   <strong>{knowledge(complements["special-functionality"].label)}</strong><small>{t("price.custom")}</small>
-                </Choice>
+                </Choice>}
               </>
             )}
 
@@ -357,6 +340,12 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
         <div className="quote__actions">
           <button className="quote__back" type="button" onClick={() => goTo(steps[position - 1])}>{t("actions.back")}</button>
           {step === "context" && <button className="quote__back" type="button" onClick={() => { update({ context: undefined }); goTo("categories"); }}>{t("actions.skip")}</button>}
+          {step === "marketing" && <button className="quote__back" type="button" onClick={() => {
+            if (!quote || incomplete) { setAttempted(true); return; }
+            update({ marketingGoals: undefined });
+            completeEstimate();
+            goTo("result");
+          }}>{t("actions.skip")}</button>}
           <button className="quote__back" type="button" onClick={restart}>{t("actions.restart")}</button>
           <button className="quote__action" type="button" onClick={advance}>{t(steps[position + 1] === "result" ? "actions.result" : "actions.next")}</button>
         </div>

@@ -7,6 +7,9 @@ import { budgetOptions, proposalRequestSchema, startOptions, type DeliveryStatus
 import type { Quote } from "@/features/marker-quotation/types";
 import type { Draft } from "./quotationState";
 
+import { deliveryEvents } from "@/features/marker-quotation/analyticsPayload";
+import { analyticsContext, quoteAnalytics } from "./quoteAnalytics";
+
 export default function ProposalForm({ quote, draft, privacyUrl, onReset }: {
   quote: Quote;
   draft: Draft;
@@ -18,7 +21,7 @@ export default function ProposalForm({ quote, draft, privacyUrl, onReset }: {
   const payload = useRef<ProposalRequest | null>(null);
   const busy = useRef(false);
   const [sending, setSending] = useState(false);
-  const [delivery, setDelivery] = useState<DeliveryStatus>();
+  const [delivery, setDelivery] = useState<DeliveryStatus & { email: string }>();
   const [error, setError] = useState("");
   const [locked, setLocked] = useState(false);
 
@@ -33,11 +36,11 @@ export default function ProposalForm({ quote, draft, privacyUrl, onReset }: {
         requestKey: crypto.randomUUID(),
         locale,
         configuration: quote.configuration,
-        structures: quote.configuration.web?.service === "corporate-website" ? draft.structure : undefined,
         context: draft.context,
+        marketingGoals: quote.configuration.digitalMarketing ? draft.marketingGoals : undefined,
         contact: {
           email: field("email"), name: field("name"), company: field("company"),
-          start: field("start"), budget: field("budget"), notes: field("notes"),
+          start: field("start"), budget: quote.amounts ? field("budget") : undefined, notes: field("notes"),
           marketingConsent: data.has("marketingConsent"), website: field("website"),
         },
       });
@@ -48,6 +51,11 @@ export default function ProposalForm({ quote, draft, privacyUrl, onReset }: {
 
     busy.current = true;
     setSending(true);
+    const analytics = analyticsContext(locale);
+    const flowId = quoteAnalytics.track("quote_email_submitted", { ...analytics, quote_status: quote.status });
+    function trackFailure(failure_reason: "provider" | "request" | "network") {
+      if (flowId) quoteAnalytics.track("quote_submission_failed", { ...analytics, failure_reason }, { flowId, key: failure_reason });
+    }
     try {
       const response = await fetch("/api/quote", {
         method: "POST",
@@ -56,8 +64,19 @@ export default function ProposalForm({ quote, draft, privacyUrl, onReset }: {
       });
       const outcome = await response.json();
       if (typeof outcome.id === "string" && typeof outcome.prospect === "boolean" && typeof outcome.internal === "boolean") {
-        setDelivery(outcome);
+        setDelivery({ id: outcome.id, prospect: outcome.prospect, internal: outcome.internal, email: payload.current.contact.email });
+        const events = deliveryEvents(outcome);
+        if (flowId && events.lead && (response.ok || response.status === 502)) {
+          quoteAnalytics.track("generate_lead", {
+            ...analytics,
+            quote_status: quote.status,
+            is_minimum: quote.isMinimum,
+            has_pending_valuation: quote.pending.length > 0,
+          }, { flowId });
+        }
+        if (events.failed) trackFailure("provider");
       } else {
+        if (outcome.code !== "in_progress") trackFailure("request");
         setError(outcome.code === "catalog_changed" ? "catalogChanged"
           : outcome.code === "rate_limit" ? "rateLimit"
           : outcome.code === "in_progress" ? "inProgress"
@@ -70,6 +89,7 @@ export default function ProposalForm({ quote, draft, privacyUrl, onReset }: {
         }
       }
     } catch {
+      trackFailure("network");
       setError("network");
     } finally {
       busy.current = false;
@@ -90,6 +110,7 @@ export default function ProposalForm({ quote, draft, privacyUrl, onReset }: {
           {received ? (
             <div role="status">
               <p>{t(delivery.internal ? "lead.confirmBoth" : "lead.confirmProspect")}</p>
+              <p>{t("lead.confirmEmail", { email: delivery.email })}</p>
               <p>{t("lead.reference", { id: delivery.id })}</p>
             </div>
           ) : (
@@ -105,10 +126,10 @@ export default function ProposalForm({ quote, draft, privacyUrl, onReset }: {
                     <option value="">{t("lead.optional")}</option>
                     {startOptions.map((key) => <option key={key} value={key}>{t(`lead.startOptions.${key}`)}</option>)}
                   </select></label>
-                  <label>{t("lead.budget")}<select name="budget" defaultValue="">
+                  {quote.amounts && <label>{t("lead.budget")}<select name="budget" defaultValue="">
                     <option value="">{t("lead.optional")}</option>
                     {budgetOptions.map((key) => <option key={key} value={key}>{t(`lead.budgetOptions.${key}`)}</option>)}
-                  </select></label>
+                  </select></label>}
                   <label className="quote__leadNotes">{t("lead.notes")}<textarea name="notes" rows={3} maxLength={2000} /></label>
                 </div>
                 <div hidden><label>Website<input name="website" tabIndex={-1} autoComplete="off" /></label></div>
@@ -132,7 +153,8 @@ export default function ProposalForm({ quote, draft, privacyUrl, onReset }: {
         </form>
       )}
       <div className="quote__actions">
-        <Link className="quote__back" href={`/${locale}/contact`}>{t("actions.contact")}</Link>
+        <Link className="quote__back" href={`/${locale}/contact`}
+          onClick={() => quoteAnalytics.track("quote_contact_clicked", { ...analyticsContext(locale), contact_channel: "contact_page" })}>{t("actions.contact")}</Link>
         {received && <a className="quote__back" href={`/${locale}/projects`} target="_blank" rel="noopener noreferrer">{t("lead.explore")}</a>}
         <button className="quote__back" type="button" onClick={onReset}>{t("actions.restart")}</button>
       </div>

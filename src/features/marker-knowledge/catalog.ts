@@ -1,6 +1,6 @@
 import type { Category, CategoryId, Complement, Service } from "./types";
 
-export const catalogVersion = "1.2.0";
+export const catalogVersion = "2.0.0";
 
 export const categories = {
   branding: {
@@ -117,10 +117,7 @@ export const services = {
     category: "web-development",
     label: "MarkerKnowledge.services.landing-page.label",
     summary: "MarkerKnowledge.services.landing-page.summary",
-    price: {
-      kind: "fixed",
-      amountMinor: 2200000
-    },
+    price: { kind: "modular" },
     code: "W01",
     duration: {
       kind: "weeks",
@@ -128,9 +125,6 @@ export const services = {
       max: 3
     },
     standard: "web",
-    scopeLimits: {
-      pages: 1
-    },
     includes: [
       "MarkerKnowledge.services.landing-page.includes.page",
       "MarkerKnowledge.services.landing-page.includes.design",
@@ -143,10 +137,7 @@ export const services = {
     category: "web-development",
     label: "MarkerKnowledge.services.corporate-website.label",
     summary: "MarkerKnowledge.services.corporate-website.summary",
-    price: {
-      kind: "fixed",
-      amountMinor: 4500000
-    },
+    price: { kind: "modular" },
     code: "W02",
     duration: {
       kind: "weeks",
@@ -154,10 +145,6 @@ export const services = {
       max: 6
     },
     standard: "web",
-    scopeLimits: {
-      maxCustomViews: 6,
-      maxCatalogs: 1
-    },
     options: {
       "with-catalogs": {
         label: "MarkerKnowledge.services.corporate-website.options.with-catalogs",
@@ -168,19 +155,9 @@ export const services = {
         }
       }
     },
-    includes: [
-      "MarkerKnowledge.services.corporate-website.includes.views",
-      "MarkerKnowledge.services.corporate-website.includes.catalogs",
-      "MarkerKnowledge.services.corporate-website.includes.blog",
-      "MarkerKnowledge.services.corporate-website.includes.editorialCms",
-      "MarkerKnowledge.services.corporate-website.includes.editorialSeo",
-      "MarkerKnowledge.services.corporate-website.includes.details",
-      "MarkerKnowledge.services.corporate-website.includes.cms"
-    ],
     excludes: ["MarkerKnowledge.services.corporate-website.excludes.organicServices"],
     notes: [
       "MarkerKnowledge.services.corporate-website.notes.catalogScope",
-      "MarkerKnowledge.services.corporate-website.notes.dynamicPages",
       "MarkerKnowledge.services.corporate-website.notes.advanced"
     ]
   },
@@ -188,27 +165,13 @@ export const services = {
     category: "web-development",
     label: "MarkerKnowledge.services.ecommerce.label",
     summary: "MarkerKnowledge.services.ecommerce.summary",
-    price: {
-      kind: "minimum",
-      amountMinor: 6000000
-    },
+    price: { kind: "modular" },
     code: "W03",
     duration: {
       kind: "weeks",
       min: 6,
       max: 8
     },
-    includes: [
-      "MarkerKnowledge.services.ecommerce.includes.ux",
-      "MarkerKnowledge.services.ecommerce.includes.next",
-      "MarkerKnowledge.services.ecommerce.includes.cms",
-      "MarkerKnowledge.services.ecommerce.includes.catalog",
-      "MarkerKnowledge.services.ecommerce.includes.cart",
-      "MarkerKnowledge.services.ecommerce.includes.stripe",
-      "MarkerKnowledge.services.ecommerce.includes.seo",
-      "MarkerKnowledge.services.ecommerce.includes.measurement",
-      "MarkerKnowledge.services.ecommerce.includes.launch"
-    ],
     excludes: [
       "MarkerKnowledge.services.ecommerce.excludes.users",
       "MarkerKnowledge.services.ecommerce.excludes.loyalty",
@@ -365,46 +328,6 @@ export const complements = {
       "MarkerKnowledge.complements.additional-language.notes.translations"
     ]
   },
-  "additional-catalog": {
-    category: "web-development",
-    label: "MarkerKnowledge.complements.additional-catalog.label",
-    price: {
-      kind: "minimum",
-      amountMinor: 500000
-    },
-    selection: {
-      kind: "requires-service",
-      service: "corporate-website"
-    },
-    basis: "unit",
-    quantity: {
-      kind: "nonnegative-integer"
-    },
-    appliesBeyond: "maxCatalogs",
-    notes: [
-      "MarkerKnowledge.complements.additional-catalog.notes.threshold"
-    ]
-  },
-  "additional-view": {
-    category: "web-development",
-    label: "MarkerKnowledge.complements.additional-view.label",
-    price: {
-      kind: "minimum",
-      amountMinor: 300000
-    },
-    selection: {
-      kind: "requires-service",
-      service: "corporate-website"
-    },
-    basis: "unit",
-    quantity: {
-      kind: "nonnegative-integer"
-    },
-    appliesBeyond: "maxCustomViews",
-    notes: [
-      "MarkerKnowledge.complements.additional-view.notes.threshold"
-    ]
-  },
   "special-functionality": {
     category: "web-development",
     label: "MarkerKnowledge.complements.special-functionality.label",
@@ -413,7 +336,7 @@ export const complements = {
     },
     selection: {
       kind: "compatible-services",
-      services: ["landing-page", "corporate-website", "ecommerce", "custom-platform"]
+      services: ["landing-page", "corporate-website", "custom-platform"]
     },
     basis: "scope",
     examples: [

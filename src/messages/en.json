@@ -693,40 +693,19 @@
           "with-catalogs": "With catalogs"
         },
         "label": "Corporate Website",
-        "includes": {
-          "views": "Custom views with distinct structures.",
-          "catalogs": "Editable catalog.",
-          "blog": "Article listing and dynamic article detail template, separate from the custom views.",
-          "details": "Dynamic entries for products, services, or properties.",
-          "cms": "Custom Sanity content management dashboard.",
-          "editorialCms": "Article management through Sanity.",
-          "editorialSeo": "Fields and technical foundations for SEO."
-        },
         "notes": {
-          "catalogScope": "Standard catalogs include listings, categories, conventional filters, and dynamic detail pages.",
-          "dynamicPages": "Catalog listings and detail templates count as custom views. One detail template can serve many products without adding a view per product. Unused editorial structures do not increase the custom view allowance.",
+          "catalogScope": "Listing, dynamic detail template, Sanity content model, editing tools, and individual SEO and metadata fields.",
           "advanced": "Configurators, real-time availability, custom calculations, bookings, and advanced features require individual assessment."
         },
-        "summary": "A custom website with tailored views, an editable catalog, and editorial infrastructure.",
+        "summary": "A custom website composed of the pages and editable sections you choose.",
         "excludes": {
           "organicServices": "Ongoing article production, keyword research, content strategy, and ongoing organic search services."
         }
       },
       "ecommerce": {
         "label": "E-commerce",
-        "includes": {
-          "ux": "Custom UX/UI design.",
-          "next": "Development with Next.js.",
-          "cms": "Sanity content management dashboard.",
-          "catalog": "Editable product catalog with categories and individual product pages.",
-          "cart": "Shopping cart and guest checkout.",
-          "stripe": "Stripe payment integration.",
-          "seo": "Initial technical SEO.",
-          "measurement": "Measurement tools.",
-          "launch": "Setup and launch."
-        },
         "excludes": {
-          "users": "User registration, customer accounts, and purchase history.",
+          "users": "Customer accounts and purchase history are quoted as add-on features.",
           "loyalty": "Loyalty programs.",
           "erp": "ERP integrations.",
           "logistics": "Special logistics automations."
@@ -734,7 +713,7 @@
         "notes": {
           "details": "Shipping, taxes, variants, and other commercial features are confirmed for each project."
         },
-        "summary": "An online store with a product catalog, shopping cart, and payment integration."
+        "summary": "A custom store with editable products, a commerce module, and optional features."
       },
       "custom-platform": {
         "label": "Custom Platform",
@@ -815,18 +794,6 @@
         "label": "Additional Language",
         "notes": {
           "translations": "The client supplies the translations."
-        }
-      },
-      "additional-catalog": {
-        "label": "Additional Catalog",
-        "notes": {
-          "threshold": "Applies to catalogs beyond the allowance included in a corporate website."
-        }
-      },
-      "additional-view": {
-        "label": "Additional Custom View",
-        "notes": {
-          "threshold": "Applies to custom views beyond the corporate website allowance."
         }
       },
       "special-functionality": {
@@ -927,7 +894,7 @@
       },
       "web-types": {
         "question": "How do a landing page, a corporate website, and an e-commerce site differ?",
-        "answer": "A landing page brings content together on a single page. A corporate website has distinct views and can include catalogs. An e-commerce site adds a cart and payments."
+        "answer": "Landing pages, corporate websites, and online stores share a web foundation. A landing includes one page, a corporate site is built from pages and catalogs, and a store adds a commerce module."
       },
       "cms": {
         "question": "Can I manage my website content?",
@@ -969,6 +936,43 @@
         "question": "How is digital marketing quoted?",
         "answer": "It requires individual assessment and can be indicated as an interest alongside branding or web development."
       }
+    },
+    "webModules": {
+      "web-infrastructure": {
+        "label": "Base web infrastructure",
+        "design": "Visual direction and a shared graphic system.",
+        "technologies": "Next.js and Sanity CMS setup.",
+        "shared": "Navigation, footer, shared components, and responsive foundations.",
+        "foundations": "Technical SEO and GEO foundations and general measurement setup.",
+        "delivery": "Configuration, launch, and existing development warranty."
+      },
+      "static-page": {
+        "label": "Static page",
+        "scope": "A custom informational structure of conventional scope."
+      },
+      "catalog-section": {
+        "label": "Catalog section",
+        "scope": "Listing, dynamic detail template, Sanity content model, editing tools, and individual SEO and metadata fields.",
+        "limits": "Unlimited content entry and special features are outside this rate."
+      },
+      "commerce-module": {
+        "label": "E-commerce module",
+        "checkout": "Cart, guest checkout, and Stripe integration.",
+        "orders": "Order processing, basic order administration, pricing, and availability.",
+        "fulfillment": "Purchase confirmations and basic delivery setup."
+      }
+    },
+    "commerceFeatures": {
+      "user-accounts": "User accounts and sign-in",
+      "purchase-history": "Purchase history",
+      "discount-codes": "Discount codes",
+      "favorites": "Favorites list",
+      "product-reviews": "Product reviews and ratings",
+      "loyalty-program": "Points and rewards program",
+      "shipping-integration": "Carrier integrations",
+      "erp-integration": "ERP or external inventory integration",
+      "recurring-payments": "Subscriptions and recurring payments",
+      "other-features": "Other features"
     }
   },
   "MarkerQuotation": {
@@ -989,9 +993,11 @@
       "categories": "How can we help?",
       "branding": "Let’s build a brand that represents you.",
       "web": "What do you need your website to do?",
-      "corporate": "What would you like to show on your website?",
       "webExtras": "Let’s help your website reach further.",
-      "result": "Your next project is taking shape."
+      "result": "Your next project is taking shape.",
+      "structure": "What would you like to show on your website?",
+      "commerce": "How would you like your store to work?",
+      "marketing": "What would you like to achieve with your marketing strategy?"
     },
     "context": {
       "optional": "Optional question",
@@ -1018,43 +1024,9 @@
       "plusTax": "{amount} + VAT",
       "minimumPlusTax": "From {amount} + VAT"
     },
-    "corporate": {
-      "description": "Choose the sections and features you need. We’ll help you estimate your site structure.",
-      "sections": "Company information",
-      "views": "Custom views",
-      "counts": "{selected} in your project · {included} included · {extra} additional",
-      "editorial": "Editorial infrastructure included ({count} structures)",
-      "blogListing": "Article listing or blog",
-      "articleDetail": "Article detail view",
-      "editorialNote": "Includes article management in Sanity and technical SEO foundations. These structures are separate from the custom views.",
-      "options": {
-        "home": "Home",
-        "about": "About us",
-        "contact": "Contact"
-      },
-      "informationCount": "Other informational sections",
-      "informationExamples": "For example, history, team, certifications, or facilities.",
-      "serviceGroup": "How would you like to present your services?",
-      "modes": {
-        "none": "I don’t need a services section",
-        "overview": "General overview of services",
-        "individual": "Services with individual pages"
-      },
-      "organic": "Recommended if you want to improve the organic visibility of individual services.",
-      "managedGroup": "Other editable content",
-      "managedExplanation": "Each group includes a listing and a detail design reused for its items. We’ll confirm the final structure with you.",
-      "managed": {
-        "products": "Products",
-        "projects": "Projects or case studies",
-        "properties": "Properties or developments"
-      },
-      "managedCount": "Other editable content groups",
-      "extraManaged": "{count, plural, one {# additional content management system} other {# additional content management systems}}",
-      "extraManagedLine": "Additional content management system",
-      "extraManagedExplanation": "The scope includes one content management system. Additional systems have their own charge, shown in the estimate."
-    },
     "webExtras": {
-      "included": "{count, plural, one {# language included in the base scope.} other {# languages included in the base scope.}}"
+      "included": "{count, plural, one {# language included in the base scope.} other {# languages included in the base scope.}}",
+      "languageScope": "The rate covers conventional implementation. Specialized internationalization may need an assessment."
     },
     "actions": {
       "back": "Back",
@@ -1076,7 +1048,9 @@
       "web": "Select a web development option.",
       "quantity": "Review the quantities. Use whole numbers greater than or equal to zero.",
       "overflow": "Reduce the quantities to get a calculable estimate.",
-      "configuration": "Review your project selections before continuing."
+      "configuration": "Review your project selections before continuing.",
+      "webContent": "Select at least one page or catalog section.",
+      "commercePage": "Select at least one informational page for your store."
     },
     "summary": {
       "title": "Your project",
@@ -1120,12 +1094,11 @@
       "terms": "Timelines and terms",
       "webConditions": "Web development terms",
       "assessment": "We’ll review your scope with you to estimate the investment.",
-      "quantity": "{label} · {count, number}",
-      "customStructures": "{views, plural, one {# custom structure} other {# custom structures}}"
+      "quantity": "{label} · {count, number}"
     },
     "lead": {
       "title": "Keep your proposal.",
-      "description": "Get your project details by email. We’ll also share your request with our team so we can guide you if you’d like to continue.",
+      "description": "Get your project details by email. We’ll also share your request with our team so we can guide you through the next steps.",
       "submit": "Email me my proposal",
       "email": "Email address",
       "name": "Name (optional)",
@@ -1168,7 +1141,8 @@
         "inProgress": "This request is still being processed. Try again in a moment.",
         "rateLimit": "The temporary request limit has been reached. Try again later.",
         "unavailable": "Email is unavailable for now. Your estimate is still available."
-      }
+      },
+      "confirmEmail": "Email provided: {email}"
     },
     "mail": {
       "reference": "Proposal reference",
@@ -1182,7 +1156,52 @@
       "consentAt": "Consent record timestamp",
       "internalCatalogs": "Internal catalogs",
       "subject": "Your preliminary proposal from Marker",
-      "internalSubject": "New proposal request"
+      "internalSubject": "New proposal request",
+      "brochurePages": "Requested brochure pages: {count, number}",
+      "brochureComplex": "Brochure with a custom scope pending assessment.",
+      "multilingual": "Multilingual platform scope"
+    },
+    "commerce": {
+      "description": "Customize your customers’ shopping experience and the features your business needs.",
+      "requires": "Requires {feature}."
+    },
+    "webContent": {
+      "description": "Build a website tailored to your business. Choose the pages and content you need to estimate your investment.",
+      "pageGroup": "Informational pages",
+      "catalogGroup": "Catalog sections",
+      "catalogDescription": "Catalog sections include a content management system for adding, editing, and publishing new entries without building a page from scratch each time.",
+      "otherPages": "Other informational pages",
+      "otherCatalogs": "Other catalogs",
+      "blogHint": "Recommended for SEO and GEO.",
+      "requiredProducts": "Required for the store to work.",
+      "reviewDraft": "We kept your compatible answers. Configure web development again to review the investment under the new model.",
+      "pages": {
+        "home": "Home",
+        "about": "About us",
+        "contact": "Contact",
+        "faq": "Frequently asked questions"
+      },
+      "catalogs": {
+        "services": "Services · listing and detail page",
+        "products": "Products · listing and detail page",
+        "projects": "Projects or case studies · listing and detail page",
+        "properties": "Properties or developments · listing and detail page",
+        "blog": "Blog · listing and article page"
+      }
+    },
+    "marketing": {
+      "description": "Tell us which goals you’d like to achieve. Our team can guide you and shape a proposal around your business needs.",
+      "optional": "Select the goals you’re interested in. This question is optional.",
+      "needs": "Your digital marketing goals",
+      "goals": {
+        "leads": "Generate leads and business opportunities.",
+        "ads": "Launch digital advertising.",
+        "organic": "Improve organic visibility through SEO and GEO.",
+        "content": "Develop a content strategy.",
+        "positioning": "Strengthen my brand positioning.",
+        "measurement": "Measure and improve my results.",
+        "advice": "I need advice on defining a strategy."
+      }
     }
   }
 }

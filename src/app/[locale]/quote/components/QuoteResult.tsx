@@ -2,6 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { categories, complements, services } from "@/features/marker-knowledge/catalog";
+import { commerceFeatures, webModules } from "@/features/marker-knowledge/webModel";
 import { webPolicy } from "@/features/marker-knowledge/policies";
 import type { MessageKey } from "@/features/marker-knowledge/types";
 import type { Quote } from "@/features/marker-quotation/types";
@@ -28,8 +29,9 @@ export default function QuoteResult({ quote, draft, projects, onEdit, onReset, p
 }) {
   const t = useTranslations("MarkerQuotation");
   const knowledge = useTranslations();
-  const corporate = quote.configuration.web?.service === "corporate-website" ? quote.configuration.web : undefined;
-  const extras = quote.lines.filter(({ reference }) => reference.kind === "complement");
+  const web = quote.configuration.web;
+  const structure = web && "structure" in web ? web.structure : undefined;
+  const extras = quote.lines.filter(({ reference }) => reference.kind === "complement" || reference.kind === "commerce-feature");
 
   function scopeDetails(scope: Scope) {
     return <>
@@ -54,24 +56,36 @@ export default function QuoteResult({ quote, draft, projects, onEdit, onReset, p
               <summary>{t("result.scopeDetails")}</summary>
               <div>{scopeDetails(service)}</div>
             </details>
-            {id === "corporate-website" && corporate && <>
-              <p>{t("result.customStructures", { views: corporate.customViews })}</p>
-              <ul className="quote__scopeSections" role="list">
-                {draft.structure.sections.map((key) => <li key={key}>{t(`corporate.options.${key}`)}</li>)}
-                {draft.structure.services !== "none" && <li>{t(`corporate.modes.${draft.structure.services}`)}</li>}
-                {draft.structure.managed.map((key) => <li key={key}>{t(`corporate.managed.${key}`)}</li>)}
-                {draft.structure.informationCount > 0 && <li>{t("corporate.informationCount")} · {draft.structure.informationCount}</li>}
-                {draft.structure.managedCount > 0 && <li>{t("corporate.managedCount")} · {draft.structure.managedCount}</li>}
-              </ul>
-            </>}
+            {id === web?.service && structure && <ul className="quote__scopeSections" role="list">
+              {structure.pages.map((key) => <li key={key}>{t(`webContent.pages.${key}`)}</li>)}
+              {structure.catalogs.map((key) => <li key={key}>{t(`webContent.catalogs.${key}`)}</li>)}
+              {structure.otherPages > 0 && <li>{t("webContent.otherPages")} · {structure.otherPages}</li>}
+              {structure.otherCatalogs > 0 && <li>{t("webContent.otherCatalogs")} · {structure.otherCatalogs}</li>}
+            </ul>}
           </article>;
         })}
-        {quote.configuration.digitalMarketing && <p>{knowledge("MarkerKnowledge.policies.marketing.summary")}</p>}
+        {quote.lines.map(({ reference }) => {
+          if (reference.kind !== "web-module") return null;
+          const webModule = webModules[reference.id];
+          return <details className="quote__details" key={reference.id}>
+            <summary>{knowledge(webModule.label)}</summary><div>{scopeDetails(webModule)}</div>
+          </details>;
+        })}
+        {quote.configuration.digitalMarketing && <>
+          <p>{knowledge("MarkerKnowledge.policies.marketing.summary")}</p>
+          {Boolean(draft.marketingGoals?.length) && <>
+            <h3>{t("marketing.needs")}</h3>
+            <ul className="quote__scopeSections" role="list">
+              {draft.marketingGoals?.map((goal) => <li key={goal}>{t(`marketing.goals.${goal}`)}</li>)}
+            </ul>
+          </>}
+        </>}
         {extras.length > 0 && <div className="quote__resultExtras">
           <h3>{t("result.extras")}</h3>
           {extras.map(({ reference, quantity }) => {
-            if (reference.kind !== "complement") return null;
-            const complement = complements[reference.id];
+            const complement = reference.kind === "complement" ? complements[reference.id]
+              : reference.kind === "commerce-feature" ? commerceFeatures[reference.id] : undefined;
+            if (!complement) return null;
             return <details key={reference.id} className="quote__details">
               <summary>{t("result.quantity", { label: knowledge(complement.label), count: quantity })}</summary>
               <div>{scopeDetails(complement)}</div>

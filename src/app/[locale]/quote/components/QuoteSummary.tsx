@@ -1,9 +1,9 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
-import { categories, complements, services } from "@/features/marker-knowledge/catalog";
+import { getOffering } from "@/features/marker-quotation/offering";
 import { commercialPolicy } from "@/features/marker-knowledge/policies";
-import type { OfferingReference, Quote } from "@/features/marker-quotation/types";
+import type { Quote } from "@/features/marker-quotation/types";
 
 export function useQuoteMoney() {
   const locale = useLocale();
@@ -14,12 +14,6 @@ export function useQuoteMoney() {
   return (minor: number) => formatter.format(minor / commercialPolicy.minorUnitsPerMajor);
 }
 
-function offering(reference: OfferingReference) {
-  if (reference.kind === "service") return services[reference.id];
-  if (reference.kind === "complement") return complements[reference.id];
-  return categories[reference.id];
-}
-
 export default function QuoteSummary({ quote, final = false, incomplete = false }: {
   quote?: Quote;
   final?: boolean;
@@ -28,6 +22,8 @@ export default function QuoteSummary({ quote, final = false, incomplete = false 
   const t = useTranslations("MarkerQuotation");
   const knowledge = useTranslations();
   const money = useQuoteMoney();
+  const web = quote?.configuration.web;
+  const structure = web && "structure" in web ? web.structure : undefined;
   return (
     <section className={`quote__summary${final ? " quote__summary--final" : " quote__summary--preview"}${quote?.amounts ? " quote__summary--priced" : ""}`} aria-label={t("summary.title")}>
       <h2>{t(final ? "result.investment" : "summary.title")}</h2>
@@ -51,7 +47,11 @@ export default function QuoteSummary({ quote, final = false, incomplete = false 
             {quote.lines.map(({ reference, quantity, pricing, unitAmountMinor, amountMinor }) => (
               <li key={reference.id}>
                 <span>
-                  {reference.id === "additional-catalog" ? t("corporate.extraManagedLine") : knowledge(offering(reference).label)}
+                  {knowledge(getOffering(reference).label)}
+                  {structure && reference.id === "static-page" && structure.pages.length > 0 &&
+                    <small>{structure.pages.map((id) => t(`webContent.pages.${id}`)).join(" · ")}</small>}
+                  {structure && reference.id === "catalog-section" && structure.catalogs.length > 0 &&
+                    <small>{structure.catalogs.map((id) => t(`webContent.catalogs.${id}`)).join(" · ")}</small>}
                   {quantity > 1 && <small>{t("summary.units", { quantity, price: money(unitAmountMinor) })}</small>}
                 </span>
                 <span>{pricing === "minimum" ? t("price.minimum", { amount: money(amountMinor) }) : money(amountMinor)}</span>
@@ -62,7 +62,7 @@ export default function QuoteSummary({ quote, final = false, incomplete = false 
             <div className="quote__pending">
               <h3>{t("summary.pending")}</h3>
               <ul>{quote.pending.map(({ reference, reason }) => (
-                <li key={`${reference.id}-${reason}`}>{reference.id === "additional-catalog" ? t("corporate.extraManagedLine") : knowledge(offering(reference).label)}{reason === "special-applications" && ` · ${t("branding.special")}`}</li>
+                <li key={`${reference.id}-${reason}`}>{knowledge(getOffering(reference).label)}{reason === "special-applications" && ` · ${t("branding.special")}`}</li>
               ))}</ul>
             </div>
           )}

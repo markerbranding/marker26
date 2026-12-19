@@ -2,6 +2,8 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { catalogVersion } from "../marker-knowledge/catalog";
 import { calculateQuote } from "./calculateQuote";
+import type { WebStructure } from "./webStructure";
+import type { CommerceFeatureId } from "../marker-knowledge/webModel";
 import type { QuoteConfiguration, QuoteIssue } from "./types";
 
 type Selection = Omit<QuoteConfiguration, "catalogVersion">;
@@ -9,9 +11,15 @@ type Selection = Omit<QuoteConfiguration, "catalogVersion">;
 const strategy = "brand-strategy";
 const naming = "naming";
 const identity = "visual-identity";
-const corporate = { service: "corporate-website", catalogs: 0, customViews: 6 } as const;
+const home: WebStructure = { pages: ["home"], otherPages: 0, catalogs: [], otherCatalogs: 0 };
+const basePages = ["home", "about", "contact"] satisfies WebStructure["pages"];
+const company = (pages: WebStructure["pages"], catalogs: WebStructure["catalogs"] = [], otherPages = 0) =>
+  ({ service: "corporate-website", structure: { pages, catalogs, otherPages, otherCatalogs: 0 } } as const);
+const store = (pages: WebStructure["pages"] = ["home"], catalogs: WebStructure["catalogs"] = ["products"], features: CommerceFeatureId[] = []) =>
+  ({ service: "ecommerce", structure: { pages, catalogs, otherPages: 0, otherCatalogs: 0 }, features } as const);
+const corporate = company(basePages, ["projects", "blog"]);
 const landing = { service: "landing-page" } as const;
-const ecommerce = { service: "ecommerce" } as const;
+const ecommerce = store();
 const fullBranding = { services: [strategy, naming, identity] } satisfies NonNullable<Selection["branding"]>;
 
 function quote(selection: Selection) {
@@ -33,20 +41,27 @@ const commercialCases: readonly [
   ["brochure and manual", { branding: { services: [identity], brochure: true, extendedGuidelines: true } }, 40_000],
   ["landing", { web: landing }, 22_000],
   ["bilingual landing", { web: { ...landing, additionalLanguages: 1 } }, 27_000],
-  ["corporate without catalogs", { web: corporate }, 45_000],
-  ["six custom views and blog", { web: { ...corporate, blog: true } }, 45_000],
-  ["one catalog and blog", { web: { ...corporate, catalogs: 1, blog: true } }, 45_000],
-  ["four custom views and blog", { web: { ...corporate, customViews: 4, blog: true } }, 45_000],
-  ["one extra custom view", { web: { ...corporate, customViews: 7 } }, 48_000, true],
-  ["two extra custom views", { web: { ...corporate, customViews: 8 } }, 51_000, true],
-  ["one extra catalog", { web: { ...corporate, catalogs: 2 } }, 50_000, true],
-  ["independent excesses", { web: { ...corporate, catalogs: 2, customViews: 8 } }, 56_000, true],
-  ["bilingual corporate", { web: { ...corporate, additionalLanguages: 1 } }, 50_000],
-  ["independent excesses and language", { web: { ...corporate, catalogs: 2, customViews: 8, additionalLanguages: 1 } }, 61_000, true],
-  ["ecommerce", { web: ecommerce }, 60_000, true],
-  ["bilingual ecommerce", { web: { ...ecommerce, additionalLanguages: 1 } }, 65_000, true],
-  ["full branding and bilingual corporate", { branding: fullBranding, web: { ...corporate, additionalLanguages: 1 } }, 120_000],
-  ["identity, corporate and marketing", { branding: { services: [identity] }, web: corporate, digitalMarketing: true }, 70_000, false, "partial"],
+  ["corporate with one static page", { web: company(["home"]) }, 22_000],
+  ["corporate home and blog", { web: company(["home"], ["blog"]) }, 28_500],
+  ["corporate with three static pages", { web: company(basePages) }, 29_000],
+  ["corporate with four static pages", { web: company(basePages, [], 1) }, 32_500],
+  ["corporate with three pages and one catalog", { web: company(basePages, ["products"]) }, 35_500],
+  ["corporate with three pages and two catalogs", { web: corporate }, 42_000],
+  ["corporate with four pages and two catalogs", { web: company(basePages, ["projects", "blog"], 1) }, 45_500],
+  ["corporate with two pages and three catalogs", { web: company(["home", "contact"], ["services", "products", "blog"]) }, 45_000],
+  ["corporate with three pages and three catalogs", { web: company(basePages, ["services", "products", "blog"]) }, 48_500],
+  ["corporate with three pages, two catalogs and language", { web: { ...corporate, additionalLanguages: 1 } }, 47_000],
+  ["store with home and products", { web: ecommerce }, 49_000],
+  ["store with three pages and products", { web: store(basePages) }, 56_000],
+  ["store with four pages, products and blog", { web: store([...basePages, "faq"], ["products", "blog"]) }, 66_000],
+  ["store with customer accounts", { web: store(basePages, ["products"], ["user-accounts"]) }, 64_000, true],
+  ["store with accounts, history and discounts", { web: store(basePages, ["products"], ["user-accounts", "purchase-history", "discount-codes"]) }, 72_000, true],
+  ["store with additional language", { web: { ...ecommerce, additionalLanguages: 1 } }, 54_000],
+  ["full branding and corporate", { branding: fullBranding, web: corporate }, 112_000],
+  ["full branding and four-page bilingual corporate", { branding: fullBranding, web: { ...company(basePages, ["projects", "blog"], 1), additionalLanguages: 1 } }, 120_500],
+  ["full branding and minimum commerce", { branding: fullBranding, web: ecommerce }, 119_000],
+  ["identity, corporate and marketing", { branding: { services: [identity] }, web: corporate, digitalMarketing: true }, 67_000, false, "partial"],
+  ["store with pending feature", { web: store(["home"], ["products"], ["erp-integration"]) }, 49_000, false, "partial"],
   ["landing with special integration", { web: { ...landing, specialFunctionality: true } }, 22_000, false, "partial"],
   ["custom platform", { web: { service: "custom-platform" } }, null, false, "custom-valuation"],
   ["marketing only", { digitalMarketing: true }, null, false, "custom-valuation"],
@@ -78,8 +93,18 @@ const invalidCases: readonly [string, object, QuoteIssue["code"]][] = [
   ["empty configuration", {}, "empty-configuration"],
   ["two web services", { web: [corporate, landing] }, "invalid-input"],
   ["catalogs on landing", { web: { ...landing, catalogs: 1 } }, "invalid-input"],
-  ["missing catalogs", { web: { service: corporate.service, customViews: 8 } }, "invalid-input"],
-  ["missing views", { web: { service: corporate.service, catalogs: 0 } }, "invalid-input"],
+  ["old corporate totals", { web: { service: corporate.service, customViews: 8, catalogs: 1 } }, "invalid-input"],
+  ["empty corporate", { web: company([]) }, "content-required"],
+  ["commerce without products", { web: store(["home"], ["blog"]) }, "products-required"],
+  ["commerce without static pages", { web: store([]) }, "page-required"],
+  ["purchase history dependency", { web: store(["home"], ["products"], ["purchase-history"]) }, "required-feature"],
+  ["favorites dependency", { web: store(["home"], ["products"], ["favorites"]) }, "required-feature"],
+  ["duplicate pages", { web: company(["home", "home"]) }, "invalid-input"],
+  ["duplicate catalogs", { web: company(["home"], ["blog", "blog"]) }, "invalid-input"],
+  ["duplicate features", { web: store(["home"], ["products"], ["user-accounts", "user-accounts"]) }, "invalid-input"],
+  ["commerce features in corporate", { web: { ...corporate, features: ["user-accounts"] } }, "invalid-input"],
+  ["duplicate special path in ecommerce", { web: { ...ecommerce, specialFunctionality: true } }, "invalid-input"],
+  ["unreasonable counter", { web: { ...corporate, structure: { ...home, otherPages: 1001 } } }, "invalid-input"],
   ["paid languages on custom platform", { web: { service: "custom-platform", additionalLanguages: 1 } }, "invalid-input"],
   ["old catalog", { catalogVersion: "1.0.0", web: landing }, "catalog-version-mismatch"],
 ];
@@ -96,12 +121,12 @@ for (const [name, selection, error] of invalidCases) {
 test("tax, payment terms, independent timelines and deterministic JSON", () => {
   const selection = { branding: fullBranding, web: { ...corporate, additionalLanguages: 1 } };
   const result = quote(selection);
-  assert.deepEqual(result.amounts, { subtotalMinor: 12_000_000, taxMinor: 1_920_000, totalMinor: 13_920_000 });
+  assert.deepEqual(result.amounts, { subtotalMinor: 11_700_000, taxMinor: 1_872_000, totalMinor: 13_572_000 });
   assert.deepEqual(result.payment, { depositPercent: 50, completionPercent: 50, appliesPer: "contracted-stage-or-service" });
   assert.deepEqual(result.validity, { calendarDays: 30 });
   assert.deepEqual(result.timelines, [
     { category: "branding", estimate: { kind: "weeks", min: 8, max: 8, approximate: true } },
-    { category: "web-development", estimate: { kind: "weeks", min: 4, max: 6 } },
+    { category: "web-development", estimate: { kind: "weeks", min: 5, max: 7 } },
   ]);
   assert.equal(JSON.stringify(result), JSON.stringify(quote(selection)));
   assert.deepEqual(result, JSON.parse(JSON.stringify(result)));
@@ -114,7 +139,7 @@ test("other confirmed timeline configurations", () => {
     assert.deepEqual(quote({ branding: { services: [...ids] } }).timelines[0].estimate,
       { kind: "weeks", min: weeks, max: weeks, approximate: true });
   }
-  assert.deepEqual(quote({ web: { ...corporate, catalogs: 1 } }).timelines[0].estimate, { kind: "weeks", min: 5, max: 7 });
+  assert.deepEqual(quote({ web: corporate }).timelines[0].estimate, { kind: "weeks", min: 5, max: 7 });
 });
 
 test("zero remains explicit and does not add a line", () => {
@@ -138,15 +163,26 @@ test("special scopes are pending without creating a price", () => {
 });
 
 test("partial estimate can also be a minimum", () => {
-  const result = quote({ web: ecommerce, digitalMarketing: true });
+  const result = quote({ web: store(["home"], ["products"], ["user-accounts"]), digitalMarketing: true });
   assert.equal(result.status, "partial");
   assert.equal(result.isMinimum, true);
 });
 
-test("editorial infrastructure does not change custom view allowance or lines", () => {
-  const web = { ...corporate, customViews: 7 };
-  const withBlog = quote({ web: { ...web, blog: true } });
-  const withoutBlog = quote({ web: { ...web, blog: false } });
-  assert.deepEqual(withBlog.lines, withoutBlog.lines);
-  assert.equal(withBlog.lines.find(({ reference }) => reference.id === "additional-view")?.quantity, 1);
+test("removing blog and home changes only selected units", () => {
+  assert.equal(quote({ web: company(["home"], ["blog"]) }).amounts?.subtotalMinor, 2_850_000);
+  assert.equal(quote({ web: company(["home"]) }).amounts?.subtotalMinor, 2_200_000);
+  assert.equal(quote({ web: company([], ["blog"]) }).amounts?.subtotalMinor, 2_500_000);
+  assert.equal(quote({ web: store(["faq"]) }).amounts?.subtotalMinor, 4_900_000);
+});
+
+test("each web mode charges infrastructure once and catalog views are never static pages", () => {
+  for (const web of [landing, corporate, ecommerce]) {
+    const { lines } = quote({ web });
+    assert.equal(lines.filter(({ reference }) => reference.id === "web-infrastructure").length, 1);
+    assert.equal(lines.find(({ reference }) => reference.id === "web-infrastructure")?.quantity, 1);
+  }
+  const { lines } = quote({ web: corporate });
+  assert.equal(lines.find(({ reference }) => reference.id === "static-page")?.quantity, 3);
+  assert.equal(lines.find(({ reference }) => reference.id === "catalog-section")?.quantity, 2);
+  assert(!lines.some(({ reference }) => reference.id === "commerce-module"));
 });

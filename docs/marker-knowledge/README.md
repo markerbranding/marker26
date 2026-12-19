@@ -24,8 +24,12 @@ const relatedServices = faq["identity-price"].services;
 
 Los consumidores resuelven las claves de localización en su idioma. En next-intl pueden consultarse como claves completas desde el traductor raíz o sin el prefijo `MarkerKnowledge.` desde el traductor de ese namespace.
 
-Para actualizar una tarifa, modifica el precio de la oferta en `catalog.ts`. `amountMinor` se guarda en centavos de MXN y la política indica cómo convertirlo a pesos. Si la tarifa pasa a requerir valoración, usa `{ kind: "custom" }`. Actualiza `catalogVersion` al publicar cambios comerciales. La versión 1.2.0 actualiza el alcance corporativo y conserva los identificadores existentes. El motor registra la versión utilizada en cada cotización. Git conserva el historial de versiones.
+Para actualizar una tarifa, modifica la fuente de la oferta en `catalog.ts` o `webModel.ts`. `amountMinor` se guarda en centavos de MXN y la política indica cómo convertirlo a pesos. Si la tarifa pasa a requerir valoración, usa `{ kind: "custom" }`. Actualiza `catalogVersion` al publicar cambios comerciales. La versión mayor 2.0.0 sustituye los paquetes web y cambia el contrato de configuración. `webModel.ts` centraliza las tarifas por módulo y funcionalidad. Las tarifas son preliminares para revisión interna. El motor registra la versión utilizada en cada cotización. Git conserva el historial de versiones.
 
 Marker Quotation consulta el catálogo y las políticas mediante su [motor de cotización](QUOTATION_RULES.md). La [interfaz del cotizador](QUOTATION_UX.md) usa ese motor. Marker AI podrá recuperar las mismas referencias para responder preguntas o invocar ese motor.
 
 El catálogo y los mensajes reúnen conocimiento comercial destinado a consulta. Los campos marcados como provisionales o pendientes deben presentarse como tales. Mantén costos internos, credenciales, márgenes y datos de clientes fuera de este módulo y de los archivos de traducciones. Si más adelante existe conocimiento reservado, mantenlo separado y restringe su acceso desde la integración que lo consuma.
+
+## Publicación y dirección de arte
+
+La [guía de analítica y publicación](ANALYTICS.md) reúne el catálogo de eventos, consentimiento, verificaciones y requisitos pendientes externos. El [contrato de la interfaz](UI_CONTRACT.md) identifica los componentes y las clases que deben conservarse durante el refinamiento.

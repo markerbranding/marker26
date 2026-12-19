@@ -56,7 +56,7 @@ export const aboutData = {
     {
       key: "clients",
       prefix: "+",
-      number: 80,
+      number: 15,
     },
   ] satisfies ColdNumberBase[],
 } as const;

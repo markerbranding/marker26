@@ -1,53 +1,40 @@
 import assert from "node:assert/strict";
 import { randomUUID } from "node:crypto";
 import { test } from "node:test";
+import { readFileSync } from "node:fs";
+import { createTranslator } from "use-intl/core";
 import { catalogVersion } from "../marker-knowledge/catalog";
-import { calculateQuote } from "./calculateQuote";
 import { createProposalDelivery, type IssuedProposal } from "./proposalDelivery";
 import { buildProposalMail } from "./proposalMail";
 import { proposalRequestSchema, type ProposalRequest } from "./submission";
 import { getWebTotals, webStructureSchema, type WebStructure } from "./webStructure";
 
-const base: WebStructure = { sections: ["home", "about", "contact"], informationCount: 0, services: "none", managed: [], managedCount: 0 };
+const base: WebStructure = { pages: ["home", "about", "contact"], otherPages: 0, catalogs: [], otherCatalogs: 0 };
 
-for (const [name, options, views, catalogs, amount] of [
-  ["corporate sections", {}, 3, 0, 45_000],
-  ["general service overview", { services: "overview" }, 4, 0, 45_000],
-  ["individual service pages", { services: "individual" }, 5, 1, 45_000],
-  ["individual services and informational section", { services: "individual", informationCount: 1 }, 6, 1, 45_000],
-  ["individual services and projects", { services: "individual", managed: ["projects"] }, 7, 2, 53_000],
-  ["products and projects", { managed: ["products", "projects"] }, 7, 2, 53_000],
-  ["other manageable content", { managedCount: 2 }, 7, 2, 53_000],
-] satisfies [string, Partial<WebStructure>, number, number, number][]) {
-  test(name, () => {
-    const totals = getWebTotals({ ...base, ...options });
-    assert.deepEqual(totals, { customViews: views, catalogs });
-    for (const blog of [true, false]) {
-      const result = calculateQuote({ catalogVersion, web: { service: "corporate-website", blog, ...totals } });
-      assert(result.ok);
-      assert.equal(result.quote.amounts?.subtotalMinor, amount * 100);
-      assert.equal(result.quote.isMinimum, amount > 45_000);
-    }
+for (const [options, pages, catalogs] of [
+  [{}, 3, 0], [{ otherPages: 2 }, 5, 0], [{ catalogs: ["services", "blog"], otherCatalogs: 3 }, 3, 5],
+] satisfies [Partial<WebStructure>, number, number][]) {
+  test(`derives ${pages} pages and ${catalogs} catalogs from selections`, () => {
+    assert.deepEqual(getWebTotals({ ...base, ...options }), { pages, catalogs });
   });
 }
 
 const request = (overrides: Partial<ProposalRequest> = {}): ProposalRequest => ({
   requestKey: randomUUID(),
   locale: "es",
-  configuration: { catalogVersion, web: { service: "ecommerce" } },
+  configuration: { catalogVersion, web: { service: "ecommerce", structure: { ...base, pages: ["home"], catalogs: ["products"] }, features: [] } },
   contact: { email: "prospect@example.test", marketingConsent: false },
   ...overrides,
 });
 
 test("isolated detail, duplicates, incompatible structures and forged prices are rejected", () => {
-  assert(!webStructureSchema.safeParse({ ...base, sections: ["serviceDetail"] }).success);
-  assert(!webStructureSchema.safeParse({ ...base, sections: ["home", "home"] }).success);
-  assert(!webStructureSchema.safeParse({ ...base, services: ["overview", "individual"] }).success);
+  assert(!webStructureSchema.safeParse({ ...base, pages: ["serviceDetail"] }).success);
+  assert(!webStructureSchema.safeParse({ ...base, pages: ["home", "home"] }).success);
   assert(!proposalRequestSchema.safeParse({ ...request(), amount: 1 }).success);
-  assert(!proposalRequestSchema.safeParse(request({ structures: base })).success);
-  const configuration = { catalogVersion, web: { service: "corporate-website" as const, ...getWebTotals(base), blog: true } };
-  assert(proposalRequestSchema.safeParse(request({ structures: base, configuration })).success);
-  assert(!proposalRequestSchema.safeParse(request({ structures: { ...base, managedCount: 1 }, configuration })).success);
+  assert(!proposalRequestSchema.safeParse({ ...request(), structures: base }).success);
+  const configuration = { catalogVersion, web: { service: "corporate-website" as const, structure: base } };
+  assert(proposalRequestSchema.safeParse(request({ configuration })).success);
+  assert(!proposalRequestSchema.safeParse({ ...request({ configuration }), configuration: { ...configuration, web: { ...configuration.web, catalogs: 1 } } }).success);
 });
 
 test("email, field bounds, optional consent and spam trap", () => {
@@ -83,7 +70,7 @@ test("recalculates, emits Merida calendar dates, and records consent without cha
   assert.equal(result.status, 200);
   assert.equal(calls.length, 2);
   const { proposal } = calls[0];
-  assert.equal(proposal.quote.amounts?.subtotalMinor, 6_000_000);
+  assert.equal(proposal.quote.amounts?.subtotalMinor, 4_900_000);
   assert.equal(proposal.issueDate, "2026-12-16");
   assert.equal(proposal.validThrough, "2027-01-15");
   assert.match(JSON.stringify(proposal), /marker-commercial-communications/);
@@ -102,6 +89,10 @@ test("stale catalogue and forged amount do not invoke mail", async () => {
   assert.equal((await deliver({ ...data, subtotal: 1 }, "test")).status, 400);
   assert.deepEqual(await deliver({ ...data, configuration: { ...data.configuration, catalogVersion: "1.0.0" } }, "test"),
     { status: 409, body: { code: "catalog_changed" } });
+  assert.deepEqual(await deliver({
+    ...data,
+    configuration: { catalogVersion: "1.2.0", web: { service: "corporate-website", catalogs: 0, customViews: 3, blog: true } },
+  }, "test"), { status: 409, body: { code: "catalog_changed" } });
   assert.equal(calls.length, 0);
 });
 
@@ -146,3 +137,62 @@ test("partial and custom quote emails omit unpriced amounts", async () => {
   assert.equal((await deliver(partial, "test")).status, 200);
   assert.equal(calls[2].proposal.quote.status, "partial");
 });
+
+test("marketing goals are optional, unique and limited to active digital marketing", () => {
+  const active = request({ configuration: { catalogVersion, digitalMarketing: true } });
+  assert(proposalRequestSchema.safeParse(active).success);
+  assert(proposalRequestSchema.safeParse({ ...active, marketingGoals: ["leads", "organic"] }).success);
+  for (const goals of [["leads", "leads"], ["unknown"], ["<script>"]]) {
+    assert(!proposalRequestSchema.safeParse({ ...active, marketingGoals: goals }).success);
+  }
+  assert(!proposalRequestSchema.safeParse({ ...request(), marketingGoals: ["leads"] }).success);
+});
+
+test("personalized assessment omits budget perception and keeps independent consent", async () => {
+  const { calls, deliver } = setup();
+  const data = request({ configuration: { catalogVersion, digitalMarketing: true }, marketingGoals: ["advice"] });
+  assert.equal((await deliver({ ...data, contact: { ...data.contact, budget: "higher" } }, "test")).status, 400);
+  assert.equal(calls.length, 0);
+  assert.equal((await deliver(data, "test")).status, 200);
+  assert.equal(calls[0].proposal.quote.amounts, null);
+  assert.equal(calls[0].proposal.request.contact.marketingConsent, false);
+  assert.deepEqual(calls[0].proposal.request.marketingGoals, ["advice"]);
+});
+
+for (const locale of ["es", "en"] as const) {
+  test(`both localized templates preserve modular selections and marketing goals (${locale})`, async () => {
+    const { calls, deliver } = setup();
+    const data = request({
+      locale,
+      configuration: { catalogVersion, digitalMarketing: true,
+        web: { service: "ecommerce", structure: { ...base, catalogs: ["products", "blog"] },
+          features: ["user-accounts", "recurring-payments"], additionalLanguages: 1 },
+      },
+      marketingGoals: ["ads", "organic"],
+      contact: { email: "prospect@example.test", marketingConsent: false, notes: "<img src=x>", company: "Internal only" },
+    });
+    assert.equal((await deliver(data, "test")).status, 200);
+    const { proposal } = calls[0];
+    assert.equal(proposal.quote.amounts?.subtotalMinor, 7_550_000);
+    assert.equal(proposal.quote.status, "partial");
+    assert.equal(proposal.quote.isMinimum, true);
+    const messages = JSON.parse(readFileSync(`src/messages/${locale}.json`, "utf8"));
+    const config = { locale, messages, onError: (error: unknown) => { throw error; } };
+    const t = createTranslator({ ...config, namespace: "MarkerQuotation" });
+    const knowledge = createTranslator(config);
+    const mail = buildProposalMail(proposal, t, knowledge);
+    for (const part of Object.values(mail)) {
+      assert(part.text.includes(proposal.id));
+      for (const key of ["webContent.pages.about", "webContent.catalogs.blog", "marketing.goals.ads", "marketing.goals.organic", "summary.partialNote"]) {
+        assert(part.text.includes(t(key)), key);
+      }
+      assert(part.text.includes(knowledge("MarkerKnowledge.commerceFeatures.user-accounts")));
+      assert(part.text.includes(knowledge("MarkerKnowledge.commerceFeatures.recurring-payments")));
+      assert(part.text.includes(knowledge("MarkerKnowledge.complements.additional-language.label")));
+      assert(part.html.includes(`lang="${locale}"`));
+    }
+    assert(mail.internal.html.includes("&lt;img src=x&gt;"));
+    assert(!mail.prospect.text.includes("Internal only"));
+    assert(mail.internal.text.includes(t("mail.consentAt")));
+  });
+}

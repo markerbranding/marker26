@@ -32,7 +32,8 @@ type CommercialOffering = {
   readonly notes?: readonly MessageKey[];
 };
 
-export type Service = CommercialOffering & {
+export type Service = Omit<CommercialOffering, "price"> & {
+  readonly price: Price | { readonly kind: "modular" };
   readonly code: `B0${number}` | `W0${number}`;
   readonly duration: Estimate;
   readonly standard?: "web";
@@ -51,7 +52,6 @@ export type Complement<ServiceId extends string> = CommercialOffering & {
   readonly basis: "one-time" | "unit" | "intervention" | "scope";
   readonly quantity?: { readonly kind: "nonnegative-integer" };
   readonly scopeLimits?: Readonly<Record<string, number>>;
-  readonly appliesBeyond?: "maxCatalogs" | "maxCustomViews";
   readonly examplesByScope?: {
     readonly standard: readonly MessageKey[];
     readonly special: readonly MessageKey[];

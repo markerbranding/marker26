@@ -1,4 +1,6 @@
 import { createHash, randomUUID } from "node:crypto";
+import { z } from "zod";
+import { catalogVersion } from "../marker-knowledge/catalog";
 import { calculateQuote } from "./calculateQuote";
 import { proposalRequestSchema, type DeliveryStatus, type ProposalRequest } from "./submission";
 import type { Quote } from "./types";
@@ -34,6 +36,7 @@ type Receipt = {
   busy: boolean;
 };
 
+const versionEnvelope = z.object({ configuration: z.object({ catalogVersion: z.string() }) });
 const minute = 60_000;
 const receiptLifetime = 24 * 60 * minute;
 const hash = (value: string) => createHash("sha256").update(value).digest("hex");
@@ -67,6 +70,10 @@ export function createProposalDelivery({ now, noticeUrl, prepare, send }: Depend
   }> {
     const timestamp = now().getTime();
     if (!allow(`source:${hash(source)}`, 20, timestamp)) return { status: 429, body: { code: "rate_limit" } };
+    const version = versionEnvelope.safeParse(input);
+    if (version.success && version.data.configuration.catalogVersion !== catalogVersion) {
+      return { status: 409, body: { code: "catalog_changed" } };
+    }
     const parsed = proposalRequestSchema.safeParse(input);
     if (!parsed.success) return { status: 400, body: { code: "invalid" } };
     const request = parsed.data;
@@ -74,6 +81,8 @@ export function createProposalDelivery({ now, noticeUrl, prepare, send }: Depend
     if (!result.ok) return result.errors.some(({ code }) => code === "catalog-version-mismatch")
       ? { status: 409, body: { code: "catalog_changed" } }
       : { status: 400, body: { code: "invalid" } };
+
+    if (!result.quote.amounts && request.contact.budget) return { status: 400, body: { code: "invalid" } };
 
     for (const [key, receipt] of receipts) if (!receipt.busy && receipt.expires <= timestamp) receipts.delete(key);
     const { requestKey, ...content } = request;

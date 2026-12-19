@@ -78,6 +78,8 @@
     transition: background-color .18s ease;
     &:hover { background: var(--color-white); }
     &:has(:checked) { background: var(--color-gray); }
+    &:has(:disabled) { cursor: default; }
+    &:has(:disabled:not(:checked)) { opacity: .72; }
     &:has(:focus-visible) { outline: 2px solid var(--color-secondary-s); outline-offset: -2px; }
     input {
       appearance: none;
@@ -132,29 +134,14 @@
     output { min-inline-size: 2ch; text-align: center; font-variant-numeric: tabular-nums; }
   }
   .quote__progress { width: min(100%, 32rem); display: grid; gap: .5rem; }
-  .quote__segments, .quote__capacity {
+  .quote__segments {
     display: flex;
     align-items: center;
     gap: .3rem;
     span { flex: 1; height: .28rem; background: var(--color-gray); }
   }
-  .quote__segments [data-progress="complete"], .quote__capacity [data-filled] { background: var(--color-secondary-dark); }
-  .quote__segments [data-progress="current"], .quote__capacity b { background: var(--color-accent); }
-  .quote__capacity b { padding-inline: .45rem; color: var(--color-white); font-size: var(--size-xs); }
-  .quote__counts {
-    display: grid;
-    gap: .8rem;
-    dt { font-weight: 500; }
-    dd { font-size: var(--size-sm); }
-  }
-  .quote__editorial {
-    display: grid;
-    gap: .65rem;
-    padding: 1rem;
-    background: var(--color-gray);
-    ul { padding-inline-start: 1.2em; }
-    p { font-size: var(--size-sm); }
-  }
+  .quote__segments [data-progress="complete"] { background: var(--color-secondary-dark); }
+  .quote__segments [data-progress="current"] { background: var(--color-accent); }
   .quote__feedback:empty { display: none; }
   .quote__feedback { color: var(--color-accent-dark); }
   .quote__actions {

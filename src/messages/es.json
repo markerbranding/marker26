@@ -9,15 +9,15 @@
     "quote": "Cotizar"
   },
   "Home": {
-    "heroTitle": "Branding, publicidad y desarrollo web",
-    "heroSubtitle": "Creamos estrategias de marca para crecer tu negocio.",
-    "heroDescription": "Nos especializamos en crear marcas a través del diseño de estrategias de posicionamiento para las empresas, con base en la identificación de sus valores y la estructura de diferenciadores.",
+    "heroTitle": "Agencia de branding, desarrollo web y marketing digital",
+    "heroSubtitle": "Hacemos visible el valor de tu marca.",
+    "heroDescription": "Integramos estrategia, creatividad y tecnología para construir marcas que se diferencian, experiencias digitales que conectan y nuevas oportunidades de crecimiento.",
     "heroPrimaryCta": "Más información",
     "heroSecondaryCta": "Ver proyectos",
     "servicesTitle": "Nuestros servicios",
     "introTitle": "Enfoque",
-    "introH2": "Nos especializamos en crear marcas a través del diseño de estrategias de posicionamiento para las empresas, con base en la identificación de sus valores y la estructura de diferenciadores.",
-    "introP": "Nos especializamos en crear marcas a través del diseño de estrategias de posicionamiento para las empresas.",
+    "introH2": "Creemos que las mejores soluciones comienzan por comprender los desafíos de cada negocio. Cuestionamos lo establecido y exploramos nuevas posibilidades desde la estrategia, la creatividad y la tecnología.",
+    "introP": "Más que desarrollar proyectos, buscamos construir soluciones que aporten valor a la operación y competitividad de las empresas.",
     "recentProjectsPrefix": "Portafolio",
     "recentProjectsTitle": "Proyectos destacados",
     "recentProjectsCta": "Ver portafolio",
@@ -30,50 +30,50 @@
     "introValueDescription": "Y lo sabemos con certeza porque te ofrecemos"
   },
   "About": {
-    "heroTitle": "Agencia especializada en branding y comunicación",
+    "heroTitle": "Agencia creativa de branding y marketing",
     "heroSubtitle": "En Marker encontrarás a un equipo multidisciplinario.",
-    "heroDescription": "En Marker encontrarás a un equipo multidisciplinario apasionado por lo que hace y motivado por lo que puede lograr para tu marca.",
+    "heroDescription": "Trabajamos de la mano con emprendedores y empresas en México para dar vida a nuevas ideas de negocio, fortalecer marcas consolidadas y explorar nuevas posibilidades de crecimiento.",
     "heroPrimaryCta": "Más de nosotros",
     "whatWeDoTitle": "Quiénes somos & qué hacemos",
-    "whatWeDoDescription": "Somos una agencia creativa que inicia en 2019 con la visión de ayudar a otras empresas a lograr un posicionamiento en el mercado, a través de una comunicación efectiva y relevante para su audiencia. Lo hacemos mediante estrategias que logren identificar y conocer al consumidor meta, los valores que persigue y desea obtener a cambio.",
+    "whatWeDoDescription": "Marker nace en 2019 con la visión de ayudar a las empresas a descubrir su potencial y construir marcas capaces de diferenciarse. Nuestra experiencia en distintos sectores nos ha permitido ampliar nuestra perspectiva, evolucionar nuestras capacidades e integrar nuevas disciplinas y tecnologías para ofrecer soluciones cada vez más completas, alineadas con los desafíos y las necesidades de nuestros clientes.",
     "coldNumbers": {
       "years": {
-        "title": "Años",
-        "description": "Creando marcas, experiencias digitales y estrategias que generan valor."
+        "title": "Años de trayectoria",
+        "description": "Construyendo marcas y desarrollando soluciones creativas."
       },
       "projects": {
         "title": "Proyectos realizados",
-        "description": "Proyectos desarrollados para empresas de diferentes industrias y mercados."
+        "description": "Transformando ideas y desafíos en soluciones con valor estratégico."
       },
       "clients": {
-        "title": "Nichos satisfechos",
-        "description": "Marcas que han confiado en nosotros para construir y fortalecer su presencia."
+        "title": "Sectores de negocio",
+        "description": "Una diversidad de industrias que amplía nuestra perspectiva y capacidad de resolución."
       }
     },
     "motivationTitle": "Motivación",
     "motivationSubtitle": "Qué nos motiva",
     "motivationDescription": [
-      "Los retos… y el branding lo es. Nos motiva encarar cada proyecto de forma independiente e integral porque ninguna marca es igual, desde su visión, valores, productos, servicios, hasta su operación y forma de hacer las cosas, todo forma parte de la ecuación para alcanzar un resultado exitoso."
+      "Los retos… y el branding lo es. Nos motiva encarar cada proyecto de forma independiente e integral porque ninguna marca es igual. Su visión, valores, productos, servicios, operación y forma de hacer las cosas son parte de la ecuación para alcanzar un resultado exitoso."
     ],
-    "motivationParagraph1": "Los retos… y el branding lo es. Nos motiva encarar cada proyecto de forma independiente e integral porque ninguna marca es igual, desde su visión, valores, productos, servicios, hasta su operación y forma de hacer las cosas, todo forma parte de la ecuación para alcanzar.",
-    "motivationParagraph2": "Los retos… y el branding lo es. Nos motiva encarar cada proyecto de forma independiente e integral porque ninguna marca es igual, desde su visión, valores, productos, servicios, hasta su operación.",
+    "motivationParagraph1": "Cada empresa tiene su propia historia, visión, aspiraciones y manera de hacer las cosas. Nos interesa conocer lo que sucede detrás de cada marca, formular las preguntas correctas y trabajar junto a nuestros clientes para descubrir posibilidades que quizá aún no han explorado.",
+    "motivationParagraph2": "Ayudamos a nuevas marcas a encontrar su lugar en el mercado y trazar un camino claro para su construcción y evolución. Acompañamos también a marcas establecidas en sus procesos de crecimiento, lanzamiento de nuevos productos y proyectos de rebranding.",
     "motivationImageAlt": "Nuestra motivación como agencia de branding",
     "teamTitle": "Marker es liderado por",
     "team":{
       "miguel": {
         "name": "Miguel Espinosa",
         "position": "Director creativo",
-        "description": "Diseñador gráfico y director creativo con más de 15 años de experiencia en el desarrollo de marcas, diseño de identidad corporativa, diseño web y marketing digital."
+        "description": "Diseñador gráfico con más de 20 años de trayectoria profesional, especializado en estrategia de marca, identidad visual y experiencias digitales. Integra su experiencia en branding y conocimientos de desarrollo web para construir soluciones a la medida de cada negocio."
       },
       "oswaldo": {
         "name": "Oswaldo Ancona",
         "position": "Director administrativo",
-        "description": "Diseñador gráfico y director de proyectos con más de 10 años de experiencia en el desarrollo de marcas, diseño de identidad corporativa, diseño web y marketing digital."
+        "description": "Especializado en el desarrollo de software y soluciones tecnológicas a la medida. Su trabajo se enfoca en transformar las necesidades de cada proyecto en plataformas funcionales, robustas y escalables."
       },
       "adibe": {
         "name": "Adibe Mena",
         "position": "Directora de marketing",
-        "description": "Diseñador gráfico y director de proyectos con más de 10 años de experiencia en el desarrollo de marcas, diseño de identidad corporativa, diseño web y marketing digital."
+        "description": "Con 15 años de experiencia en marketing, desarrolla estrategias digitales orientadas a fortalecer el posicionamiento de las marcas, alineando las acciones de marketing digital con su estrategia de marca, tono de comunicación y objetivos comerciales."
       }
     }
   },
@@ -198,22 +198,22 @@
     "items": {
       "branding": {
         "title": "Branding + Estrategia de marca",
-        "excerpt": "Para lograrlo partimos de la esencia de la marca: quién es, qué hace, cómo lo hace, para quién lo hace, qué lo motiva, a quién debe interesarle, por qué debe interesarle, son algunos de los cuestionamiento que debemos formularnos para dar inicio a la estrategia.",
+        "excerpt": "Investigamos el contexto de cada negocio, su entorno competitivo y las necesidades de sus públicos para descubrir oportunidades de diferenciación y definir estrategias de posicionamiento que orienten sus decisiones de marca y  su comunicación.",
         "cta": "Ver servicio"
       },
       "identity": {
         "title": "Logo + Identidad visual",
-        "excerpt": "Para lograrlo partimos de la esencia de la marca: quién es, qué hace, cómo lo hace, para quién lo hace, qué lo motiva, a quién debe interesarle, por qué debe interesarle, son algunos de los cuestionamiento que debemos formularnos para dar inicio a la estrategia.",
+        "excerpt": "Traducimos la estrategia de marca en nombres, logotipos y sistemas de identidad visual con personalidad propia, diseñados para generar reconocimiento, mantener la coherencia en sus diferentes puntos de contacto y acompañar la evolución del negocio.",
         "cta": "Ver servicio"
       },
       "web": {
         "title": "Desarrollo web + SEO",
-        "excerpt": "Para lograrlo partimos de la esencia de la marca: quién es, qué hace, cómo lo hace, para quién lo hace, qué lo motiva, a quién debe interesarle, por qué debe interesarle, son algunos de los cuestionamiento que debemos formularnos para dar inicio a la estrategia.",
+        "excerpt": "Diseñamos y desarrollamos plataformas web a la medida que integran identidad de marca, gestión de contenidos, funcionalidades y automatizaciones, con tecnologías orientadas al rendimiento, la seguridad y la visibilidad en buscadores e inteligencia artificial.",
         "cta": "Ver servicio"
       },
       "marketing": {
-        "title": "Publicidad",
-        "excerpt": "Para lograrlo partimos de la esencia de la marca: quién es, qué hace, cómo lo hace, para quién lo hace, qué lo motiva, a quién debe interesarle, por qué debe interesarle, son algunos de los cuestionamiento que debemos formularnos para dar inicio a la estrategia.",
+        "title": "Marketing B2B y B2C",
+        "excerpt": "Integramos estrategia, creatividad, publicidad y tecnología para construir ecosistemas digitales orientados a la captación de clientes, conectando contenidos, canales y herramientas de medición con los objetivos comerciales de cada empresa.",
         "cta": "Ver servicio"
       }
     }
@@ -870,40 +870,19 @@
           "with-catalogs": "Con catálogos"
         },
         "label": "Sitio web corporativo",
-        "includes": {
-          "views": "Vistas personalizadas con estructuras diferentes.",
-          "catalogs": "Catálogo administrable.",
-          "blog": "Listado de artículos y plantilla dinámica de detalle de artículo, independientes de las vistas personalizadas.",
-          "details": "Fichas dinámicas de productos, servicios o propiedades.",
-          "cms": "Panel de administración personalizado con Sanity.",
-          "editorialCms": "Administración de artículos mediante Sanity.",
-          "editorialSeo": "Campos y fundamentos técnicos para SEO."
-        },
         "notes": {
-          "catalogScope": "Los catálogos estándar incluyen listado, categorías, filtros convencionales y ficha dinámica.",
-          "dynamicPages": "Los listados y fichas de catálogo cuentan como vistas personalizadas. Una ficha puede mostrar múltiples productos sin generar una vista por producto. Las estructuras editoriales no utilizadas no amplían el límite de vistas personalizadas.",
+          "catalogScope": "Listado, plantilla dinámica de detalle, modelo de contenido en Sanity, administración y campos individuales de SEO y metadatos.",
           "advanced": "Configuradores, disponibilidad en tiempo real, cálculos personalizados, reservaciones y funciones avanzadas requieren valoración específica."
         },
-        "summary": "Un sitio a medida con vistas personalizadas, catálogo administrable e infraestructura editorial.",
+        "summary": "Un sitio a medida compuesto por las páginas y secciones administrables que elijas.",
         "excludes": {
           "organicServices": "Producción recurrente de artículos, investigación de palabras clave, estrategia de contenidos y posicionamiento orgánico continuo."
         }
       },
       "ecommerce": {
         "label": "E-commerce",
-        "includes": {
-          "ux": "Diseño UX/UI personalizado.",
-          "next": "Desarrollo con Next.js.",
-          "cms": "Panel de administración con Sanity.",
-          "catalog": "Catálogo administrable de productos con categorías y fichas individuales.",
-          "cart": "Carrito y proceso de compra sin registro obligatorio.",
-          "stripe": "Integración de pagos mediante Stripe.",
-          "seo": "SEO técnico inicial.",
-          "measurement": "Herramientas de medición.",
-          "launch": "Configuración y publicación."
-        },
         "excludes": {
-          "users": "Registro de usuarios, cuentas de clientes e historial de compras.",
+          "users": "Las cuentas de clientes y su historial se cotizan como funcionalidades adicionales.",
           "loyalty": "Programas de lealtad.",
           "erp": "Integraciones con ERP.",
           "logistics": "Automatizaciones logísticas especiales."
@@ -911,7 +890,7 @@
         "notes": {
           "details": "Envíos, impuestos, variantes y otras funcionalidades comerciales se confirman según el proyecto."
         },
-        "summary": "Una tienda con catálogo de productos, carrito e integración de pagos."
+        "summary": "Una tienda a medida con productos administrables, módulo transaccional y funcionalidades a elegir."
       },
       "custom-platform": {
         "label": "Plataforma personalizada",
@@ -992,18 +971,6 @@
         "label": "Idioma adicional",
         "notes": {
           "translations": "El cliente proporciona las traducciones."
-        }
-      },
-      "additional-catalog": {
-        "label": "Catálogo adicional",
-        "notes": {
-          "threshold": "Aplica al exceder los catálogos incluidos en el sitio corporativo."
-        }
-      },
-      "additional-view": {
-        "label": "Vista personalizada adicional",
-        "notes": {
-          "threshold": "Aplica a vistas personalizadas que exceden el alcance del sitio corporativo."
         }
       },
       "special-functionality": {
@@ -1104,7 +1071,7 @@
       },
       "web-types": {
         "question": "¿En qué se distinguen una landing page, un sitio corporativo y un e-commerce?",
-        "answer": "Una landing page concentra el contenido en una página. Un sitio corporativo incluye distintas vistas y puede incorporar catálogos. Un e-commerce incorpora carrito y pagos."
+        "answer": "Landing, corporativo y e-commerce comparten una infraestructura web. La landing incluye una página, el corporativo se configura por páginas y catálogos y la tienda suma un módulo transaccional."
       },
       "cms": {
         "question": "¿Puedo administrar el contenido de mi sitio?",
@@ -1146,6 +1113,43 @@
         "question": "¿Cómo se cotiza Marketing Digital?",
         "answer": "Requiere valoración personalizada y puede indicarse como interés junto con Branding o Desarrollo Web."
       }
+    },
+    "webModules": {
+      "web-infrastructure": {
+        "label": "Infraestructura web base",
+        "design": "Dirección visual y sistema gráfico general.",
+        "technologies": "Configuración de Next.js y Sanity CMS.",
+        "shared": "Navegación, footer, componentes compartidos y fundamentos responsive.",
+        "foundations": "Fundamentos técnicos para SEO y GEO y configuración general de medición.",
+        "delivery": "Configuración, publicación y garantía de desarrollo vigente."
+      },
+      "static-page": {
+        "label": "Página estática",
+        "scope": "Estructura informativa personalizada de alcance convencional."
+      },
+      "catalog-section": {
+        "label": "Sección tipo catálogo",
+        "scope": "Listado, plantilla dinámica de detalle, modelo de contenido en Sanity, administración y campos individuales de SEO y metadatos.",
+        "limits": "La carga ilimitada de contenidos y las funcionalidades especiales quedan fuera de la tarifa."
+      },
+      "commerce-module": {
+        "label": "Módulo de comercio electrónico",
+        "checkout": "Carrito, checkout como invitado e integración con Stripe.",
+        "orders": "Procesamiento y administración básica de pedidos, precios y disponibilidad.",
+        "fulfillment": "Confirmaciones de compra y configuración básica de entrega."
+      }
+    },
+    "commerceFeatures": {
+      "user-accounts": "Cuentas de usuario e inicio de sesión",
+      "purchase-history": "Historial de compras",
+      "discount-codes": "Códigos de descuento",
+      "favorites": "Lista de favoritos",
+      "product-reviews": "Reseñas y valoraciones de productos",
+      "loyalty-program": "Programa de puntos y recompensas",
+      "shipping-integration": "Integración con paqueterías",
+      "erp-integration": "Integración con ERP o inventario externo",
+      "recurring-payments": "Suscripciones y pagos recurrentes",
+      "other-features": "Otras funcionalidades"
     }
   },
   "MarkerQuotation": {
@@ -1166,9 +1170,11 @@
       "categories": "¿En qué podemos ayudarte?",
       "branding": "Construyamos una marca que te represente.",
       "web": "¿Qué necesitas que haga tu sitio web?",
-      "corporate": "¿Qué te gustaría mostrar en tu sitio web?",
       "webExtras": "Hagamos que tu sitio llegue más lejos.",
-      "result": "Tu próximo proyecto comienza a tomar forma."
+      "result": "Tu próximo proyecto comienza a tomar forma.",
+      "structure": "¿Qué te gustaría mostrar en tu sitio web?",
+      "commerce": "¿Cómo quieres que funcione tu tienda?",
+      "marketing": "¿Qué te gustaría conseguir con tu estrategia de marketing?"
     },
     "context": {
       "optional": "Pregunta opcional",
@@ -1195,43 +1201,9 @@
       "plusTax": "{amount} + IVA",
       "minimumPlusTax": "Desde {amount} + IVA"
     },
-    "corporate": {
-      "description": "Selecciona las secciones y funcionalidades que consideras necesarias. Te ayudaremos a estimar la estructura de tu sitio.",
-      "sections": "Información corporativa",
-      "views": "Vistas personalizadas",
-      "counts": "{selected} en tu proyecto · {included} de base · {extra} adicionales",
-      "editorial": "Infraestructura editorial incluida ({count} estructuras)",
-      "blogListing": "Listado de artículos o blog",
-      "articleDetail": "Vista de detalle de artículo",
-      "editorialNote": "Incluye administración de artículos en Sanity y fundamentos técnicos para SEO. Estas estructuras son independientes de las vistas personalizadas.",
-      "options": {
-        "home": "Inicio",
-        "about": "Nosotros",
-        "contact": "Contacto"
-      },
-      "informationCount": "Otras secciones informativas",
-      "informationExamples": "Por ejemplo, historia, equipo, certificaciones o instalaciones.",
-      "serviceGroup": "¿Cómo quieres presentar tus servicios?",
-      "modes": {
-        "none": "No necesito una sección de servicios",
-        "overview": "Presentación general de servicios",
-        "individual": "Servicios con páginas individuales"
-      },
-      "organic": "Recomendado si deseas trabajar la visibilidad orgánica de servicios específicos.",
-      "managedGroup": "Otros contenidos administrables",
-      "managedExplanation": "Cada grupo incluye un listado y un diseño de ficha que se reutiliza para sus elementos. Confirmaremos la arquitectura definitiva contigo.",
-      "managed": {
-        "products": "Productos",
-        "projects": "Proyectos o casos de éxito",
-        "properties": "Propiedades o desarrollos"
-      },
-      "managedCount": "Otros grupos de contenido administrable",
-      "extraManaged": "{count, plural, one {# sistema de contenidos administrables adicional} other {# sistemas de contenidos administrables adicionales}}",
-      "extraManagedLine": "Sistema de contenidos administrables adicional",
-      "extraManagedExplanation": "El alcance incluye un sistema de contenidos administrables. Los sistemas adicionales tienen su propio cargo, visible en el resumen."
-    },
     "webExtras": {
-      "included": "{count, plural, one {# idioma incluido en el alcance base.} other {# idiomas incluidos en el alcance base.}}"
+      "included": "{count, plural, one {# idioma incluido en el alcance base.} other {# idiomas incluidos en el alcance base.}}",
+      "languageScope": "La tarifa cubre la implementación convencional. Necesidades especiales de internacionalización pueden requerir valoración."
     },
     "actions": {
       "back": "Anterior",
@@ -1253,7 +1225,9 @@
       "web": "Selecciona una modalidad de desarrollo web.",
       "quantity": "Revisa las cantidades. Usa números enteros iguales o mayores que cero.",
       "overflow": "Reduce las cantidades para obtener una estimación calculable.",
-      "configuration": "Revisa las selecciones de tu proyecto antes de continuar."
+      "configuration": "Revisa las selecciones de tu proyecto antes de continuar.",
+      "webContent": "Selecciona al menos una página o sección tipo catálogo.",
+      "commercePage": "Selecciona al menos una página informativa para tu tienda."
     },
     "summary": {
       "title": "Tu proyecto",
@@ -1297,12 +1271,11 @@
       "terms": "Tiempos y condiciones",
       "webConditions": "Condiciones de desarrollo web",
       "assessment": "Revisaremos contigo el alcance para estimar la inversión.",
-      "quantity": "{label} · {count, number}",
-      "customStructures": "{views, plural, one {# estructura personalizada} other {# estructuras personalizadas}}"
+      "quantity": "{label} · {count, number}"
     },
     "lead": {
       "title": "Conserva tu propuesta.",
-      "description": "Recibe por correo los detalles de tu proyecto. Compartiremos también tu solicitud con nuestro equipo para poder orientarte si deseas continuar.",
+      "description": "Recibe por correo los detalles de tu proyecto. Compartiremos también tu solicitud con nuestro equipo para poder orientarte en los siguientes pasos.",
       "submit": "Recibir mi propuesta",
       "email": "Correo electrónico",
       "name": "Nombre (opcional)",
@@ -1345,7 +1318,8 @@
         "inProgress": "Esta solicitud sigue en proceso. Intenta de nuevo en un momento.",
         "rateLimit": "Se alcanzó el límite temporal de solicitudes. Intenta más tarde.",
         "unavailable": "El servicio de correo no está disponible por ahora. Tu estimación sigue visible."
-      }
+      },
+      "confirmEmail": "Correo indicado: {email}"
     },
     "mail": {
       "reference": "Identificador de propuesta",
@@ -1359,7 +1333,52 @@
       "consentAt": "Fecha y hora del consentimiento registrado",
       "internalCatalogs": "Catálogos internos",
       "subject": "Tu propuesta preliminar de Marker",
-      "internalSubject": "Nueva solicitud de propuesta"
+      "internalSubject": "Nueva solicitud de propuesta",
+      "brochurePages": "Páginas solicitadas para el brochure: {count, number}",
+      "brochureComplex": "Brochure con alcance especial sujeto a valoración.",
+      "multilingual": "Alcance multilingüe de la plataforma"
+    },
+    "commerce": {
+      "description": "Personaliza la experiencia de compra de tus clientes y las funcionalidades que necesita tu negocio.",
+      "requires": "Requiere {feature}."
+    },
+    "webContent": {
+      "description": "Construye un sitio a la medida de tu empresa. Selecciona las páginas y contenidos que necesitas para conocer tu inversión estimada.",
+      "pageGroup": "Páginas informativas",
+      "catalogGroup": "Secciones tipo catálogo",
+      "catalogDescription": "Las secciones tipo catálogo cuentan con un sistema de administración que te permite agregar, editar y publicar nuevos contenidos sin desarrollar una página desde cero cada vez.",
+      "otherPages": "Otras páginas informativas",
+      "otherCatalogs": "Otros catálogos",
+      "blogHint": "Recomendado para trabajar SEO y GEO.",
+      "requiredProducts": "Necesario para el funcionamiento de la tienda.",
+      "reviewDraft": "Conservamos tus respuestas compatibles. Vuelve a configurar el desarrollo web para revisar la inversión con el nuevo modelo.",
+      "pages": {
+        "home": "Inicio",
+        "about": "Nosotros",
+        "contact": "Contacto",
+        "faq": "Preguntas frecuentes"
+      },
+      "catalogs": {
+        "services": "Servicios · listado y página individual",
+        "products": "Productos · listado y página individual",
+        "projects": "Proyectos o casos de éxito · listado y página individual",
+        "properties": "Propiedades o desarrollos · listado y página individual",
+        "blog": "Blog · listado y página de artículo"
+      }
+    },
+    "marketing": {
+      "description": "Cuéntanos qué objetivos te interesa alcanzar. Nuestro equipo podrá orientarte y definir una propuesta de acuerdo con las necesidades de tu empresa.",
+      "optional": "Selecciona los objetivos que te interesan. Esta pregunta es opcional.",
+      "needs": "Tus objetivos de Marketing Digital",
+      "goals": {
+        "leads": "Generar prospectos y oportunidades comerciales.",
+        "ads": "Implementar publicidad digital.",
+        "organic": "Mejorar el posicionamiento orgánico SEO y GEO.",
+        "content": "Desarrollar una estrategia de contenidos.",
+        "positioning": "Fortalecer el posicionamiento de mi marca.",
+        "measurement": "Medir y optimizar mis resultados.",
+        "advice": "Necesito asesoría para definir una estrategia."
+      }
     }
   }
 }

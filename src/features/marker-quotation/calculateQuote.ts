@@ -1,5 +1,7 @@
 import { catalogVersion, complements, services } from "../marker-knowledge/catalog";
 import { brandingPolicy, commercialPolicy } from "../marker-knowledge/policies";
+import { commerceFeatureIds, commerceFeatures, webModules, webStructurePolicy, type WebModuleId } from "../marker-knowledge/webModel";
+import { getWebTotals } from "./webStructure";
 import type { Price } from "../marker-knowledge/types";
 import type { OfferingReference, PendingConcept, Quote, QuoteLine, QuoteResult, QuoteWarning } from "./types";
 import { validateQuote } from "./validation";
@@ -78,33 +80,32 @@ export function calculateQuote(input: unknown): QuoteResult {
   }
 
   if (web) {
-    add({ kind: "service", id: web.service }, services[web.service].price);
-    const corporate = services["corporate-website"];
-    const estimate = web.service === "corporate-website" && web.catalogs > 0
-      ? corporate.options["with-catalogs"].duration
+    const totals = "structure" in web ? getWebTotals(web.structure) : { pages: webStructurePolicy.landingPages, catalogs: 0 };
+    const estimate = web.service === "corporate-website" && totals.catalogs > 0
+      ? services["corporate-website"].options["with-catalogs"].duration
       : services[web.service].duration;
     timelines.push({ category: "web-development", estimate });
-    const firstExtraLine = lines.length;
-
-    if (web.service === "corporate-website") {
-      const catalog = complements["additional-catalog"];
-      const view = complements["additional-view"];
-      add({ kind: "complement", id: "additional-catalog" }, catalog.price,
-        Math.max(0, web.catalogs - corporate.scopeLimits[catalog.appliesBeyond]));
-      add({ kind: "complement", id: "additional-view" }, view.price,
-        Math.max(0, web.customViews - corporate.scopeLimits[view.appliesBeyond]));
-    }
+    const special = "specialFunctionality" in web && web.specialFunctionality;
     if (web.service === "custom-platform") {
-      if (web.multilingual) {
-        pending.push({ reference: { kind: "service", id: web.service }, reason: "multilingual-scope" });
-      }
+      add({ kind: "service", id: web.service }, services[web.service].price);
+      if (web.multilingual) pending.push({ reference: { kind: "service", id: web.service }, reason: "multilingual-scope" });
     } else {
+      function addModule(id: WebModuleId, quantity = 1) {
+        add({ kind: "web-module", id }, webModules[id].price, quantity);
+      }
+      addModule("web-infrastructure");
+      addModule("static-page", totals.pages);
+      addModule("catalog-section", totals.catalogs);
+      if (web.service === "ecommerce") {
+        addModule("commerce-module");
+        for (const id of commerceFeatureIds) {
+          if (web.features.includes(id)) add({ kind: "commerce-feature", id }, commerceFeatures[id].price);
+        }
+      }
       add({ kind: "complement", id: "additional-language" }, complements["additional-language"].price, web.additionalLanguages ?? 0);
     }
-    if (web.specialFunctionality) {
-      add({ kind: "complement", id: "special-functionality" }, complements["special-functionality"].price);
-    }
-    if (lines.length > firstExtraLine || web.specialFunctionality) {
+    if (special) add({ kind: "complement", id: "special-functionality" }, complements["special-functionality"].price);
+    if (web.service !== "custom-platform" || special) {
       warnings.push({ code: "timeline-subject-to-scope", category: "web-development" });
     }
     if (brandingServices.length > 0) warnings.push({ code: "joint-schedule-to-confirm" });

@@ -6,6 +6,8 @@ import { useLocale, useTranslations } from "next-intl";
 import type { ProjectDiscipline } from "@/app/globals/data/projects.data";
 import type { ServiceId } from "@/features/marker-knowledge/catalog";
 
+import { analyticsContext, quoteAnalytics } from "./quoteAnalytics";
+
 export type ContextProject = {
   slug: string;
   thumbnail: string;
@@ -38,6 +40,9 @@ export default function RelatedProjects({ projects, compact = false }: { project
   const t = useTranslations("MarkerQuotation");
   const locale = useLocale();
   if (!projects.length) return null;
+  const trackProject = (slug: string) => quoteAnalytics.track(
+    "quote_related_project_clicked", { ...analyticsContext(locale), related_project_slug: slug }, { key: slug },
+  );
 
   return (
     <div className={compact ? "quote__related quote__related--compact" : "quote__related"}>
@@ -45,7 +50,8 @@ export default function RelatedProjects({ projects, compact = false }: { project
       <ul role="list">
         {projects.map(({ slug, thumbnail, client, description }) => (
           <li key={slug}>
-            <Link href={`/${locale}/projects/${slug}`} target="_blank" rel="noopener noreferrer" prefetch={false}>
+            <Link href={`/${locale}/projects/${slug}`} target="_blank" rel="noopener noreferrer" prefetch={false}
+              onClick={() => trackProject(slug)} onAuxClick={(event) => { if (event.button === 1) trackProject(slug); }}>
               <Image src={thumbnail} alt="" width={640} height={400} sizes={compact ? "(max-width: 1024px) 120px, 260px" : "(max-width: 768px) 90vw, 30vw"} />
               <div>
                 <h3>{client} <span aria-hidden="true">↗</span></h3>

@@ -2,6 +2,8 @@ import { z } from "zod";
 import { catalogVersion, complements } from "../marker-knowledge/catalog";
 import { brandingPolicy } from "../marker-knowledge/policies";
 
+import { commerceFeatureIds, requiredCommerceFeature, webStructurePolicy } from "../marker-knowledge/webModel";
+import { getWebTotals, unique, webStructureSchema } from "./webStructure";
 import type { QuoteIssue } from "./types";
 
 const quantity = z.number().int().nonnegative();
@@ -27,14 +29,13 @@ export const quoteConfigurationSchema = z.strictObject({
   branding: branding.optional(),
   web: z.discriminatedUnion("service", [
     z.strictObject({ service: z.literal("landing-page"), ...webOptions }),
+    z.strictObject({ service: z.literal("corporate-website"), ...webOptions, structure: webStructureSchema }),
     z.strictObject({
-      service: z.literal("corporate-website"),
-      ...webOptions,
-      catalogs: quantity,
-      customViews: quantity,
-      blog: z.boolean().optional(),
+      service: z.literal("ecommerce"),
+      structure: webStructureSchema,
+      additionalLanguages: webOptions.additionalLanguages,
+      features: z.array(z.enum(commerceFeatureIds)).max(commerceFeatureIds.length).refine(unique),
     }),
-    z.strictObject({ service: z.literal("ecommerce"), ...webOptions }),
     z.strictObject({
       service: z.literal("custom-platform"),
       multilingual: z.boolean().optional(),
@@ -85,9 +86,29 @@ export function validateQuote(input: unknown) {
   }
   if (data.web) {
     const web = data.web;
+    if (web.service === "corporate-website" || web.service === "ecommerce") {
+      const { pages, catalogs } = getWebTotals(web.structure);
+      if (web.service === "corporate-website" && pages + catalogs < webStructurePolicy.minimumCorporateUnits) {
+        errors.push({ code: "content-required", path: ["web", "structure"] });
+      }
+      if (web.service === "ecommerce") {
+        if (pages < webStructurePolicy.minimumCommercePages) {
+          errors.push({ code: "page-required", path: ["web", "structure", "pages"] });
+        }
+        if (!web.structure.catalogs.includes(webStructurePolicy.requiredCommerceCatalog)) {
+          errors.push({ code: "products-required", path: ["web", "structure", "catalogs"] });
+        }
+        for (const id of web.features) {
+          const requiredFeature = requiredCommerceFeature(id);
+          if (requiredFeature && !web.features.includes(requiredFeature)) {
+            errors.push({ code: "required-feature", path: ["web", "features"], requiredFeature });
+          }
+        }
+      }
+    }
     const options = [
       ["additionalLanguages", "additional-language", "additionalLanguages" in web && (web.additionalLanguages ?? 0) > 0],
-      ["specialFunctionality", "special-functionality", web.specialFunctionality === true],
+      ["specialFunctionality", "special-functionality", "specialFunctionality" in web && web.specialFunctionality === true],
     ] as const;
     for (const [field, id, enabled] of options) {
       const { services } = complements[id].selection;

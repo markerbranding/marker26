@@ -1,5 +1,6 @@
 // app/[locale]/layout.tsx
 import "@/app/globals/styles/globals.scss";
+import AnalyticsBootstrap from "@/app/globals/analytics/AnalyticsBootstrap";
 import type { ReactNode } from "react";
 import type { Metadata, Viewport } from "next";
 import { NextIntlClientProvider } from "next-intl";
@@ -56,7 +57,7 @@ export default async function LocaleLayout({
 }) {
   const { locale } = await params;
 
-  if (!locales.includes(locale as any)) {
+  if (!locales.some((supportedLocale) => supportedLocale === locale)) {
     notFound();
   }
 
@@ -73,6 +74,7 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} className={myFont.variable}>
       <body>
+        <AnalyticsBootstrap containerId={process.env.NEXT_PUBLIC_GTM_ID} />
         <NextIntlClientProvider locale={locale} messages={messages}>
           <LenisProvider>
             <Nav />
