@@ -5,6 +5,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { budgetOptions, proposalRequestSchema, startOptions, type DeliveryStatus, type ProposalRequest } from "@/features/marker-quotation/submission";
 import type { Quote } from "@/features/marker-quotation/types";
 import type { Draft } from "./quotationState";
+import Svg from "@/app/globals/components/img/Svg";
 
 import { deliveryEvents } from "@/features/marker-quotation/analyticsPayload";
 import { analyticsContext, quoteAnalytics } from "./quoteAnalytics";
@@ -154,9 +155,13 @@ export default function ProposalForm({ quote, draft, privacyUrl, delivery, onDel
                 
                 <div className="quote__actions">
                   {error === "catalogChanged"
-                    ? <button type="button" className="quote__action" onClick={() => window.location.reload()}>{t("lead.review")}</button>
+                    ? <button type="button" className="quote__action" onClick={() => window.location.reload()}>
+                      {t("lead.review")}
+                      <Svg variant="Reload" />
+                    </button>
                     : (!received || needsRetry) && <button type="submit" className="quote__action" disabled={sending}>
                       {t(sending ? "lead.sending" : locked ? "lead.retry" : "lead.submit")}
+                      <Svg variant="Send" />
                     </button>}
                 </div>
               </fieldset>

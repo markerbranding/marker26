@@ -12,6 +12,7 @@ import type { Draft } from "./quotationState";
 import ProposalForm, { type ProposalDelivery } from "./ProposalForm";
 import { analyticsContext, quoteAnalytics } from "./quoteAnalytics";
 import RelatedProjects, { type ContextProject } from "./RelatedProjects";
+import Svg from "@/app/globals/components/img/Svg";
 
 type Scope = {
   label: MessageKey;
@@ -122,14 +123,27 @@ export default function QuoteResult({ quote, draft, projects, onEdit, onReset, p
           <div><ul role="list">{webPolicy.conditions.map((key) => <li key={key}>{knowledge(key)}</li>)}</ul></div>
         </details>}
       </div>
-      <RelatedProjects projects={projects} />
+      
       <ProposalForm quote={quote} draft={draft} privacyUrl={privacyUrl} previewMode={previewMode} delivery={delivery} onDelivery={setDelivery} />
+
+      <RelatedProjects projects={projects} />
+
       <div className="quote__actions">
-        <button className="quote__back" type="button" onClick={onEdit}>{t("actions.edit")}</button>
-        <button className="quote__back" type="button" onClick={onReset}>{t("actions.restart")}</button>
+        <button className="quote__back" type="button" onClick={onEdit}>
+          <Svg variant="Edit" />
+          {t("actions.edit")}
+        </button>
+        <button className="quote__back" type="button" onClick={onReset}>
+          <Svg variant="Reload" />
+          {t("actions.restart")}
+        </button>
         <Link className="quote__back" href={`/${locale}/contact`} onClick={() => {
           if (!preview) quoteAnalytics.track("quote_contact_clicked", { ...analyticsContext(locale), contact_channel: "contact_page" });
-        }}>{t("actions.contact")}</Link>
+        }}>
+          <Svg variant="Contact" />
+          {t("actions.contact")}
+          
+        </Link>
         {delivery?.prospect && <a className="quote__back" href={`/${locale}/projects`} target="_blank" rel="noopener noreferrer">{t("lead.explore")}</a>}
       </div>
     </div>

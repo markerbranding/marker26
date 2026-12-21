@@ -8,7 +8,7 @@ La ruta localizada vive en `src/app/[locale]/quote`. Sus estilos están en `page
 | `Quotation.tsx` | Flujo adaptativo y foco. `.quote__intro`, `.quote__flow`, `.quote__progress`, `.quote__segments`, `.quote__step`, `.quote__aside` y `.quote__actions`. |
 | `QuoteControls.tsx` | Radios y checkboxes nativos, grupos y cantidades. `.quote__choice`, `.quote__quantity` y `.quote__stepper`. Conservar estados seleccionado, deshabilitado y foco. |
 | `WebContent.tsx` | Páginas y catálogos, con selección de Productos obligatoria para e-commerce. `.quote__sections`. |
-| `QuoteSummary.tsx` | Estado de inversión, líneas, pendientes, subtotal, IVA y total. `.quote__summary`, modificadores `--preview`, `--final`, `--priced`, `.quote__lines`, `.quote__total` y `.quote__pending`. |
+| `QuoteSummary.tsx` | Estado de inversión, líneas, pendientes, subtotal, IVA y total. `.quote__summary`, modificadores `--preview`, `--final`, `--priced`, `.quote__lines`, `.quote__total` y `.quote__pending`. El contenido comercial del panel usa `.quote__commercial` para el bloque, `.quote__commercial-service` para cada servicio y `.quote__commercial-points` para sus diferenciadores. |
 | `QuoteResult.tsx` | Propuesta, alcance, condiciones, edición y portafolio. `.quote__proposal`, `.quote__resultBlock`, `.quote__details` y `.quote__terms`. |
 | `ProposalForm.tsx` | Captación, validación, consentimiento independiente, envío, reintento y confirmación. `.quote__leadForm`, `.quote__leadGrid`, `.quote__consent` y `.quote__actions`. |
 | `RelatedProjects.tsx` | Portafolio contextual y enlaces en pestaña nueva. `.quote__related` y `.quote__related--compact`. |

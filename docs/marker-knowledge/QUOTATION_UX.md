@@ -32,8 +32,10 @@ El namespace `MarkerQuotation` contiene preguntas, acciones y mensajes. Los nomb
 
 ## Portafolio y siguientes fases
 
-El servidor prepara una ficha localizada por proyecto a partir de `projects.data.ts`, con los datos de portada, texto de tarjeta y disciplinas. El configurador muestra hasta una coincidencia contextual y el resultado hasta tres. Se priorizan las coincidencias específicas de disciplina y se omite el bloque cuando no hay coincidencias. Los enlaces abren una pestaña nueva para conservar el borrador.
+El servidor prepara una ficha localizada por proyecto a partir de `projects.data.ts`, con los datos de portada, texto de tarjeta y disciplinas. El configurador y el resultado muestran hasta tres proyectos únicos. Se priorizan las coincidencias de disciplinas específicas y los proyectos que abarcan varias categorías activas. Se omite el bloque cuando no hay coincidencias. Los enlaces abren una pestaña nueva para conservar el borrador.
 
 El resultado conserva la estimación disponible y ofrece [recibir la propuesta por correo](PROPOSAL_DELIVERY.md) cuando está configurado el aviso de privacidad. La ruta de envío recalcula la configuración en servidor.
 
 Para la siguiente revisión de dirección de arte, la ruta conserva sus clases y composición en `page.scss`, `Quotation.tsx`, `QuoteControls.tsx`, `QuoteSummary.tsx`, `QuoteResult.tsx` y `ProposalForm.tsx`.
+
+Durante la configuración, el panel lateral presenta una introducción comercial si no hay servicios seleccionados, diferenciadores de los servicios activos mientras no exista un importe calculable y el desglose económico al obtenerlo. Los textos bilingües se centralizan en `MarkerKnowledge.quotationPanel`. El resultado final conserva el estado de valoración personalizada cuando corresponde.

@@ -4,7 +4,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
 import type { ProjectDiscipline } from "@/app/globals/data/projects.data";
-import type { ServiceId } from "@/features/marker-knowledge/catalog";
+import { services, type ServiceId } from "@/features/marker-knowledge/catalog";
+import type { CategoryId } from "@/features/marker-knowledge/types";
 
 import { analyticsContext, quoteAnalytics } from "./quoteAnalytics";
 
@@ -26,14 +27,44 @@ const disciplinesByService: Record<ServiceId, readonly ProjectDiscipline[]> = {
   "custom-platform": ["web-development"],
 };
 
-export function selectRelated(projects: ContextProject[], serviceIds: readonly ServiceId[], limit: number) {
-  return projects.map((project) => {
-    const matches = serviceIds.filter((id) => disciplinesByService[id].some((key) => project.disciplines.includes(key)));
-    return { project, score: matches.filter((id) => id !== "custom-platform").length * 2 + Number(matches.includes("custom-platform")) };
-  }).filter(({ score }) => score > 0)
-    .sort((a, b) => b.score - a.score)
-    .slice(0, limit)
-    .map(({ project }) => project);
+const disciplinesByCategory: Record<CategoryId, readonly ProjectDiscipline[]> = {
+  branding: ["brand-strategy", "naming", "logo-design", "visual-identity"],
+  "web-development": ["web-design", "web-development", "landing-page", "corporate-website", "ecommerce"],
+  "digital-marketing": ["social-media-design"],
+};
+
+export function selectRelated(projects: ContextProject[], categoryIds: readonly CategoryId[], serviceIds: readonly ServiceId[]) {
+  const selections = [...new Set(categoryIds)].map((category) => ({
+    category,
+    services: [...new Set(serviceIds)].filter((service) => services[service].category === category),
+  }));
+  const ranked = projects.map((project) => {
+    let categories = 0;
+    let specificCategories = 0;
+    let specificServices = 0;
+    const matches = (disciplines: readonly ProjectDiscipline[]) => disciplines.some((id) => project.disciplines.includes(id));
+
+    for (const selection of selections) {
+      const count = selection.services.filter((id) => matches(disciplinesByService[id])).length;
+      if (count) {
+        categories++;
+        specificCategories++;
+        specificServices += count;
+      } else if (!selection.services.length && matches(disciplinesByCategory[selection.category])) {
+        categories++;
+      }
+    }
+
+    return { project, categories, specificCategories, specificServices };
+  }).filter(({ categories }) => categories > 0)
+    .sort((a, b) => b.specificCategories - a.specificCategories || b.categories - a.categories || b.specificServices - a.specificServices);
+
+  const seen = new Set<string>();
+  return ranked.filter(({ project }) => {
+    if (seen.has(project.slug)) return false;
+    seen.add(project.slug);
+    return true;
+  }).slice(0, 3).map(({ project }) => project);
 }
 
 export default function RelatedProjects({ projects, compact = false }: { projects: ContextProject[]; compact?: boolean }) {

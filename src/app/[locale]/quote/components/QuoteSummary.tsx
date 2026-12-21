@@ -1,6 +1,8 @@
 "use client";
 
 import { useLocale, useTranslations } from "next-intl";
+import { categories } from "@/features/marker-knowledge/catalog";
+import type { CategoryId } from "@/features/marker-knowledge/types";
 import { getOffering } from "@/features/marker-quotation/offering";
 import { commercialPolicy } from "@/features/marker-knowledge/policies";
 import type { Quote } from "@/features/marker-quotation/types";
@@ -14,16 +16,38 @@ export function useQuoteMoney() {
   return (minor: number) => formatter.format(minor / commercialPolicy.minorUnitsPerMajor);
 }
 
-export default function QuoteSummary({ quote, final = false, incomplete = false }: {
+export default function QuoteSummary({ quote, final = false, selectedCategories = [] }: {
   quote?: Quote;
   final?: boolean;
-  incomplete?: boolean;
+  selectedCategories?: readonly CategoryId[];
 }) {
   const t = useTranslations("MarkerQuotation");
   const knowledge = useTranslations();
   const money = useQuoteMoney();
   const web = quote?.configuration.web;
   const structure = web && "structure" in web ? web.structure : undefined;
+  if (!final && !quote?.amounts) {
+    const multiple = selectedCategories.length > 1;
+    const empty = selectedCategories.length === 0;
+    const topic = empty ? "empty" : multiple ? "integrated" : selectedCategories[0];
+    return (
+      <section className="quote__summary quote__summary--preview quote__commercial" aria-live="polite">
+        <h2>{knowledge(`MarkerKnowledge.quotationPanel.${topic}.title`)}</h2>
+        {(multiple || empty) && <p>{knowledge(`MarkerKnowledge.quotationPanel.${topic}.description`)}</p>}
+        {selectedCategories.map((category) => (
+          <div className="quote__commercial-service" key={category}>
+            {multiple && <h3>{knowledge(categories[category].label)}</h3>}
+            <ul className="quote__commercial-points">
+              {["first", "second", "third"].map((point) => (
+                <li key={point}>{knowledge(`MarkerKnowledge.quotationPanel.${category}.${point}`)}</li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </section>
+    );
+  }
+
   return (
     <section className={`quote__summary${final ? " quote__summary--final" : " quote__summary--preview"}${quote?.amounts ? " quote__summary--priced" : ""}`} aria-label={t("summary.title")}>
       <h2>{t(final ? "result.investment" : "summary.title")}</h2>
@@ -41,7 +65,7 @@ export default function QuoteSummary({ quote, final = false, incomplete = false 
               {quote.isMinimum ? t("price.minimum", { amount: money(quote.amounts.totalMinor) }) : money(quote.amounts.totalMinor)}</dd></div>
             </>}
           </dl>
-        ) : <p>{t(quote ? "result.assessment" : "summary.empty")}</p>}
+        ) : <p>{t("result.assessment")}</p>}
       </div>
       {quote && (
         <>
@@ -71,8 +95,7 @@ export default function QuoteSummary({ quote, final = false, incomplete = false 
         </>
       )}
 
-      {incomplete && <p className="quote__note">{t("summary.incomplete")}</p>}
-      {quote?.status === "partial" && <p className="quote__note">{t("summary.partialNote")}</p>}
+      {quote?.status === "partial" && <p className="quote__note"><span>* </span>{t("summary.partialNote")}</p>}
     </section>
   );
 }

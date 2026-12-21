@@ -799,6 +799,34 @@
     "backHome": "Volver al inicio"
   },
   "MarkerKnowledge": {
+    "quotationPanel": {
+      "empty": {
+        "title": "Construimos valor.",
+        "description": "Integramos estrategia, creatividad y tecnología para desarrollar soluciones alineadas con las necesidades y objetivos de cada empresa."
+      },
+      "integrated": {
+        "title": "Una visión integral de tu marca.",
+        "description": "Al integrar nuestros servicios, podemos dar continuidad a la estrategia, la identidad visual, la experiencia digital y la comunicación de tu empresa."
+      },
+      "branding": {
+        "title": "Más allá de una identidad visual.",
+        "first": "Investigación del mercado y su entorno competitivo.",
+        "second": "Identificación de oportunidades de diferenciación.",
+        "third": "Desarrollo de marcas con fundamentos estratégicos y un lenguaje visual propio."
+      },
+      "web-development": {
+        "title": "Una plataforma digital que crece contigo.",
+        "first": "Diseño y programación a la medida, sin plantillas prediseñadas.",
+        "second": "Autonomía para administrar y ampliar tus contenidos.",
+        "third": "Desarrollo orientado al rendimiento, la seguridad y el posicionamiento SEO y GEO."
+      },
+      "digital-marketing": {
+        "title": "Comunicación orientada a objetivos.",
+        "first": "Estrategias alineadas con las necesidades comerciales de tu empresa.",
+        "second": "Integración de contenidos, publicidad y tecnología.",
+        "third": "Medición de resultados para orientar la toma de decisiones."
+      }
+    },
     "categories": {
       "branding": "Branding",
       "web-development": "Desarrollo Web",
@@ -1238,8 +1266,6 @@
       "tax": "IVA",
       "total": "Total con IVA",
       "preview": "Inversión estimada",
-      "empty": "La inversión aparecerá al elegir servicios con tarifa.",
-      "incomplete": "Vista previa de lo configurado. Aún faltan selecciones.",
       "partialNote": "Los conceptos por valorar quedan fuera del importe calculado.",
       "preliminary": "Esta estimación es preliminar y está sujeta a confirmación de alcance y condiciones comerciales.",
       "timelines": "Tiempos de referencia",
@@ -1280,7 +1306,7 @@
       "previewSuccess": "Simulación completada. No se envió ningún correo.",
       "title": "Enviar propuesta a tu correo.",
       "description": "Recibe por correo los detalles de tu cotización.",
-      "submit": "Recibir mi propuesta",
+      "submit": "Recibir mi propuesta por correo",
       "email": "Correo electrónico",
       "name": "Nombre (opcional)",
       "company": "Empresa (opcional)",

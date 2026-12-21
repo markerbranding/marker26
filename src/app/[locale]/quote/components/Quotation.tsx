@@ -192,11 +192,11 @@ export default function Quotation({ portfolio, privacyUrl, previewMode }: {
   const editableExtras = draft.web && draft.web !== "custom-platform" ? draft.web : undefined;
   const extras = editableExtras ? draft.webExtras[editableExtras] : undefined;
   const atResult = step === "result";
-  const chosen = quote?.selectedServices ?? [];
-  const relevant = step === "branding" ? chosen.filter((id) => services[id].category === "branding")
-    : ["web", "structure", "commerce", "webExtras"].includes(step) ? chosen.filter((id) => services[id].category === "web-development")
-    : step === "marketing" ? [] : chosen;
-  const related = selectRelated(portfolio, relevant, atResult ? 3 : 1);
+  const selectedServices = [
+    ...(draft.categories.includes("branding") ? draft.branding : []),
+    ...(draft.categories.includes("web-development") && draft.web ? [draft.web] : []),
+  ];
+  const related = selectRelated(portfolio, draft.categories, selectedServices);
   const progress = (
     <div className="quote__progress">
       <p className="quote__eyebrow">{t("progress", { step: position, total: steps.length - 1 })}</p>
@@ -381,7 +381,7 @@ export default function Quotation({ portfolio, privacyUrl, previewMode }: {
         </div>
         <div className="col__right quote__aside">
           <div className="quote__summary-container">
-            <QuoteSummary quote={quote} incomplete={incomplete} />
+            <QuoteSummary quote={quote} selectedCategories={draft.categories} />
             <RelatedProjects projects={related} compact />
           </div>
         </div>

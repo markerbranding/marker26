@@ -30,7 +30,7 @@
   .quote__intro {
     background: #e2e7eb;
     justify-content: flex-start;
-    padding-top: calc((1 - var(--stack)) * calc(var(--nav-height) + 3rem) + var(--stack) * calc(var(--nav-height) + 2rem));
+    padding-top: calc((1 - var(--stack)) * 7vh + var(--stack) * 2rem);
     .column__2 {
       --left: 60;
       --right: 40;
@@ -41,7 +41,7 @@
       //border-radius: var(--radius);
       //padding: calc((1 - var(--stack)) * 5vh + var(--stack) * 1.5rem);
       .col__left{
-        padding: calc((1 - var(--stack)) * 5vh + var(--stack) * 1.5rem);
+        padding: calc((1 - var(--stack)) * 5vh + var(--stack) * 1rem);
         .quote__eyebrow{
           color: var(--color-secondary-dark);
         }
@@ -97,16 +97,16 @@
 
   .quote__flow {
     justify-content: flex-start;
-    padding-top: calc((1 - var(--stack)) * calc(var(--nav-height) + 3rem) + var(--stack) * calc(var(--nav-height) + 2rem));
+    padding-top: calc((1 - var(--stack)) * 7vh + var(--stack) * 2rem);
     .column__2 {
       --left: 64;
       --right: 36;
-      gap: calc((1 - var(--stack)) * 2rem + var(--stack) * 1.5rem);
+      gap: calc((1 - var(--stack)) * 2rem + var(--stack) * 1rem);
       align-items: stretch;
       background-color: #ffffff85;
       box-shadow: 0px 0px 50px rgba(0,0,0,0.1);
       border: 1px solid #fff;
-      padding: calc((1 - var(--stack)) * 2rem + var(--stack) * 1.5rem);
+      padding: calc((1 - var(--stack)) * 2rem + var(--stack) * 1rem);
     }
     .col__left {
       background-color: #8fa3b324;
@@ -138,6 +138,13 @@
     font-size: var(--size-sm);
     opacity: .85;
     margin-bottom: 0;
+    a{
+      color: var(--color-secondary-dark);
+      text-decoration: none;
+      &:hover{
+        text-decoration: underline;
+      }
+    }
   }
 
   .quote__benefits {
@@ -316,16 +323,16 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: .75rem 1.25rem;
+    gap: calc((1 - var(--stack)) * 0.7rem + var(--stack) * 0.3rem);
     padding-block-end: env(safe-area-inset-bottom);
     border-top: 1px solid rgb(from var(--color-gray-dark) r g b / 0.5);
     padding-top: calc((1 - var(--stack)) * 1rem + var(--stack) * 0.8rem);
   }
   .quote__action, .quote__back {
     //min-block-size: 3rem;
-    padding-left: calc((1 - var(--stack)) * 0.6rem + var(--stack) * 0.5rem);
-    padding-right: calc((1 - var(--stack)) * 1.2rem + var(--stack) * 1rem);
-    padding-block: calc((1 - var(--stack)) * 0.6rem + var(--stack) * 0.5rem);
+    padding-left: calc((1 - var(--stack)) * 0.6rem + var(--stack) * 0.3rem);
+    padding-right: calc((1 - var(--stack)) * 1.2rem + var(--stack) * 0.5rem);
+    padding-block: calc((1 - var(--stack)) * 0.6rem + var(--stack) * 0.3rem);
     cursor: pointer;
     display: inline-flex;
     align-items: center;
@@ -351,8 +358,8 @@
     }
   }
   .quote__action {
-    padding-left: calc((1 - var(--stack)) * 1.2rem + var(--stack) * 1rem);
-    padding-right: calc((1 - var(--stack)) * 0.6rem + var(--stack) * 0.5rem);
+    padding-left: calc((1 - var(--stack)) * 1.2rem + var(--stack) * 0.5rem);
+    padding-right: calc((1 - var(--stack)) * 0.6rem + var(--stack) * 0.3rem);
     background: var(--color-primary);
     color: var(--color-white);
     border-radius: 2rem;
@@ -365,7 +372,7 @@
       height: auto;
       aspect-ratio: 1 / 1;
       //transform: scale(0);
-      transition: transform 0.3s ease-in-out;
+      transition: transform 0.3s ease-in-out, background-color 0.3s ease;
       path{
           fill: var(--color-accent);
       }
@@ -388,6 +395,10 @@
     }
     &:hover{
       background-color: var(--color-gray-light);
+      svg{
+        background-color: #fff;
+      }
+      
     }
   }
 
@@ -404,6 +415,8 @@
       display: grid;
       gap: calc((1 - var(--stack)) * 1rem + var(--stack) * 0.8rem);
       width: 100%;
+      //background-color: var(--color-primary-dark);
+      //padding: calc((1 - var(--stack)) * 1.5rem + var(--stack) * 1rem);
     }
   }
   .quote__summary {
@@ -415,6 +428,31 @@
     padding: 1rem 0;
     //border-top: 2px solid var(--color-primary-dark);
     font-size: var(--size-sm);
+    background-color: var(--color-primary-dark);
+    padding: calc((1 - var(--stack)) * 1.5rem + var(--stack) * 1rem);
+    h2{
+      color: var(--color-gray);
+    }
+    p{
+      color: var(--color-gray);
+      font-size: var(--size-sm);
+    }
+    ul.quote__commercial-points{
+      padding-left: 1rem;
+      li{
+        color: var(--color-gray);
+        font-size: var(--size-sm);
+        list-style-type: square;
+        &::marker{
+          color: var(--color-accent-lighter);
+        }
+      }
+    }
+    .quote__commercial-service{
+      h3{
+        color: var(--color-secondary-lighter);
+      }
+    }
   }
   .quote__pending{
     h3{
@@ -442,20 +480,23 @@
     display: flex;
     gap: .35rem 1rem;
     justify-content: space-between;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     small { display: block; }
   }
   .quote__total {
     flex-direction: column;
     dd { font-size: var(--size-2xl); font-weight: 500; line-height: 1.12; }
+    dt{
+      color: var(--color-accent-lighter) !important;
+    }
   }
   .quote__summary--priced {
     background: var(--color-primary-dark);
     color: var(--color-white);
-    padding: 1.35rem;
+    padding: calc((1 - var(--stack)) * 1.5rem + var(--stack) * 1rem);
     border: 0;
     dt{
-      color: var(--color-accent-lighter);
+      color: var(--color-secondary-lighter);
     }
     dd{
       color: var(--color-white);
@@ -470,7 +511,14 @@
     h2, h3, p, li, a { color: var(--color-white); }
     li { border-color: #ffffff2e; }
     a:focus-visible { outline-color: var(--color-secondary-lighter); }
-    .quote__note { opacity: 1; }
+    .quote__note {
+      opacity: 1;
+      font-size: var(--size-xs);
+      color: var(--color-gray-light);
+      span{
+        color: var(--color-accent-lighter);
+      }
+    }
   }
   .quote__summary--final {
     font-size: var(--size-md);
@@ -495,8 +543,19 @@
     padding-block-start: 1.25rem;
     display: grid;
     gap: 1rem;
+    button{
+      svg{
+        padding: 0.2rem;
+        path{
+          fill: var(--color-primary);
+        }
+      }
+    }
     p{
-      font-size: var(--size-sm);
+      font-size: var(--size-xs);
+      a{
+        font-size: inherit;
+      }
     }
     form { display: grid; gap: .85rem; }
     fieldset {
@@ -611,7 +670,7 @@
       align-items: center;
       gap: 0.5rem;
       cursor: pointer;
-      margin-top: calc((1 - var(--stack)) * 0.8rem + var(--stack) * 0.5rem);
+      margin-top: 0;//calc((1 - var(--stack)) * 0.8rem + var(--stack) * 0.5rem);
       input[type="checkbox"] {
           appearance: none;
           -webkit-appearance: none;
@@ -768,6 +827,18 @@
       line-height: 1.3;
     }
   }
+
+  .quote__flow--result{
+    .quote__related{
+      ul{
+        li{
+          img{
+            margin-bottom: calc((1 - var(--stack)) * 0.8rem + var(--stack) * 0.5rem);
+          }
+        }
+      }
+    }
+  }
   .quote__related {
     background-color: #ffffff6d;
     border: 1px solid #fff;
@@ -787,7 +858,9 @@
           transition: background-color 0.3s ease, border-color 0.3s ease;
           img{
             border-radius: 0.4rem;
-            margin-bottom: calc((1 - var(--stack)) * 0.8rem + var(--stack) * 0.5rem);
+            //margin-bottom: calc((1 - var(--stack)) * 0.8rem + var(--stack) * 0.5rem);
+            aspect-ratio: 1.8 / 1;
+            border: 1px solid var(--color-secondary);
           }
           h3{
             color: var(--color-primary);
@@ -899,7 +972,13 @@
   @media (max-width: 1024px) {
     .quote__intro .column__2 { align-items: start; }
     .quote__flow .col__left { display: contents; }
-    .quote__flow .column__2 { flex-direction: column; gap: 1rem; }
+    .quote__flow .column__2 {
+      flex-direction: column;
+      gap: 1rem;
+      .col__right{
+        margin-top: 3rem;
+      }
+    }
     .quote__aside { position: static; width: 100%; flex-basis: auto; }
     .quote__summary--preview .quote__lines { display: none; }
     .quote__summary--preview.quote__summary--priced { padding: 1rem; }

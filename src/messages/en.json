@@ -622,6 +622,34 @@
     "backHome": "Volver al inicio"
   },
   "MarkerKnowledge": {
+    "quotationPanel": {
+      "empty": {
+        "title": "We build value.",
+        "description": "We bring strategy, creativity and technology together to develop solutions aligned with each company’s needs and goals."
+      },
+      "integrated": {
+        "title": "A complete view of your brand.",
+        "description": "By bringing our services together, we can create continuity across your strategy, visual identity, digital experience and communications."
+      },
+      "branding": {
+        "title": "Beyond a visual identity.",
+        "first": "Research into the market and its competitive landscape.",
+        "second": "Identification of opportunities to stand out.",
+        "third": "Brand development with strategic foundations and a distinctive visual language."
+      },
+      "web-development": {
+        "title": "A digital platform that grows with you.",
+        "first": "Custom design and development without prebuilt templates.",
+        "second": "Control over managing and expanding your content.",
+        "third": "Development focused on performance, security and visibility through SEO and GEO."
+      },
+      "digital-marketing": {
+        "title": "Communication with clear objectives.",
+        "first": "Strategies aligned with your company’s commercial needs.",
+        "second": "Integration of content, advertising and technology.",
+        "third": "Measurement that helps guide business decisions."
+      }
+    },
     "categories": {
       "branding": "Branding",
       "web-development": "Web Development",
@@ -1061,8 +1089,6 @@
       "tax": "VAT",
       "total": "Total including VAT",
       "preview": "Estimated investment",
-      "empty": "Your investment will appear when you choose priced services.",
-      "incomplete": "Preview of your current configuration. Some selections are still missing.",
       "partialNote": "Items pending assessment are excluded from the calculated amount.",
       "preliminary": "This estimate is preliminary and subject to confirmation of scope and commercial terms.",
       "timelines": "Estimated timelines",
