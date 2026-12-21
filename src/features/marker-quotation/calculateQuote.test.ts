@@ -42,26 +42,28 @@ const commercialCases: readonly [
   ["landing", { web: landing }, 22_000],
   ["bilingual landing", { web: { ...landing, additionalLanguages: 1 } }, 27_000],
   ["corporate with one static page", { web: company(["home"]) }, 22_000],
-  ["corporate home and blog", { web: company(["home"], ["blog"]) }, 28_500],
+  ["corporate home and blog", { web: company(["home"], ["blog"]) }, 27_500],
   ["corporate with three static pages", { web: company(basePages) }, 29_000],
   ["corporate with four static pages", { web: company(basePages, [], 1) }, 32_500],
-  ["corporate with three pages and one catalog", { web: company(basePages, ["products"]) }, 35_500],
-  ["corporate with three pages and two catalogs", { web: corporate }, 42_000],
-  ["corporate with four pages and two catalogs", { web: company(basePages, ["projects", "blog"], 1) }, 45_500],
-  ["corporate with two pages and three catalogs", { web: company(["home", "contact"], ["services", "products", "blog"]) }, 45_000],
-  ["corporate with three pages and three catalogs", { web: company(basePages, ["services", "products", "blog"]) }, 48_500],
-  ["corporate with three pages, two catalogs and language", { web: { ...corporate, additionalLanguages: 1 } }, 47_000],
-  ["store with home and products", { web: ecommerce }, 49_000],
-  ["store with three pages and products", { web: store(basePages) }, 56_000],
-  ["store with four pages, products and blog", { web: store([...basePages, "faq"], ["products", "blog"]) }, 66_000],
-  ["store with customer accounts", { web: store(basePages, ["products"], ["user-accounts"]) }, 64_000, true],
-  ["store with accounts, history and discounts", { web: store(basePages, ["products"], ["user-accounts", "purchase-history", "discount-codes"]) }, 72_000, true],
-  ["store with additional language", { web: { ...ecommerce, additionalLanguages: 1 } }, 54_000],
-  ["full branding and corporate", { branding: fullBranding, web: corporate }, 112_000],
-  ["full branding and four-page bilingual corporate", { branding: fullBranding, web: { ...company(basePages, ["projects", "blog"], 1), additionalLanguages: 1 } }, 120_500],
-  ["full branding and minimum commerce", { branding: fullBranding, web: ecommerce }, 119_000],
-  ["identity, corporate and marketing", { branding: { services: [identity] }, web: corporate, digitalMarketing: true }, 67_000, false, "partial"],
-  ["store with pending feature", { web: store(["home"], ["products"], ["erp-integration"]) }, 49_000, false, "partial"],
+  ["corporate with three pages and one catalog", { web: company(basePages, ["products"]) }, 34_500],
+  ["corporate with three pages and two catalogs", { web: corporate }, 40_000],
+  ["corporate with four pages and two catalogs", { web: company(basePages, ["projects", "blog"], 1) }, 43_500],
+  ["corporate with two pages and three catalogs", { web: company(["home", "contact"], ["services", "products", "blog"]) }, 42_000],
+  ["corporate with three pages and three catalogs", { web: company(basePages, ["services", "products", "blog"]) }, 45_500],
+  ["corporate with three pages and four catalogs", { web: company(basePages, ["services", "products", "projects", "blog"]) }, 51_000],
+  ["corporate with four pages and three catalogs", { web: company([...basePages, "faq"], ["services", "products", "blog"]) }, 49_000],
+  ["corporate with three pages, two catalogs and language", { web: { ...corporate, additionalLanguages: 1 } }, 45_000],
+  ["store with home and products", { web: ecommerce }, 48_000],
+  ["store with three pages and products", { web: store(basePages) }, 55_000],
+  ["store with four pages, products and blog", { web: store([...basePages, "faq"], ["products", "blog"]) }, 64_000],
+  ["store with customer accounts", { web: store(basePages, ["products"], ["user-accounts"]) }, 63_000, true],
+  ["store with accounts, history and discounts", { web: store(basePages, ["products"], ["user-accounts", "purchase-history", "discount-codes"]) }, 71_000, true],
+  ["store with additional language", { web: { ...ecommerce, additionalLanguages: 1 } }, 53_000],
+  ["full branding and corporate", { branding: fullBranding, web: corporate }, 110_000],
+  ["full branding and four-page bilingual corporate", { branding: fullBranding, web: { ...company(basePages, ["projects", "blog"], 1), additionalLanguages: 1 } }, 118_500],
+  ["full branding and minimum commerce", { branding: fullBranding, web: ecommerce }, 118_000],
+  ["identity, corporate and marketing", { branding: { services: [identity] }, web: corporate, digitalMarketing: true }, 65_000, false, "partial"],
+  ["store with pending feature", { web: store(["home"], ["products"], ["erp-integration"]) }, 48_000, false, "partial"],
   ["landing with special integration", { web: { ...landing, specialFunctionality: true } }, 22_000, false, "partial"],
   ["custom platform", { web: { service: "custom-platform" } }, null, false, "custom-valuation"],
   ["marketing only", { digitalMarketing: true }, null, false, "custom-valuation"],
@@ -121,7 +123,7 @@ for (const [name, selection, error] of invalidCases) {
 test("tax, payment terms, independent timelines and deterministic JSON", () => {
   const selection = { branding: fullBranding, web: { ...corporate, additionalLanguages: 1 } };
   const result = quote(selection);
-  assert.deepEqual(result.amounts, { subtotalMinor: 11_700_000, taxMinor: 1_872_000, totalMinor: 13_572_000 });
+  assert.deepEqual(result.amounts, { subtotalMinor: 11_500_000, taxMinor: 1_840_000, totalMinor: 13_340_000 });
   assert.deepEqual(result.payment, { depositPercent: 50, completionPercent: 50, appliesPer: "contracted-stage-or-service" });
   assert.deepEqual(result.validity, { calendarDays: 30 });
   assert.deepEqual(result.timelines, [
@@ -169,10 +171,10 @@ test("partial estimate can also be a minimum", () => {
 });
 
 test("removing blog and home changes only selected units", () => {
-  assert.equal(quote({ web: company(["home"], ["blog"]) }).amounts?.subtotalMinor, 2_850_000);
+  assert.equal(quote({ web: company(["home"], ["blog"]) }).amounts?.subtotalMinor, 2_750_000);
   assert.equal(quote({ web: company(["home"]) }).amounts?.subtotalMinor, 2_200_000);
-  assert.equal(quote({ web: company([], ["blog"]) }).amounts?.subtotalMinor, 2_500_000);
-  assert.equal(quote({ web: store(["faq"]) }).amounts?.subtotalMinor, 4_900_000);
+  assert.equal(quote({ web: company([], ["blog"]) }).amounts?.subtotalMinor, 2_400_000);
+  assert.equal(quote({ web: store(["faq"]) }).amounts?.subtotalMinor, 4_800_000);
 });
 
 test("each web mode charges infrastructure once and catalog views are never static pages", () => {

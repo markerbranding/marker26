@@ -54,9 +54,9 @@ export default function RelatedProjects({ projects, compact = false }: { project
               onClick={() => trackProject(slug)} onAuxClick={(event) => { if (event.button === 1) trackProject(slug); }}>
               <Image src={thumbnail} alt="" width={640} height={400} sizes={compact ? "(max-width: 1024px) 120px, 260px" : "(max-width: 768px) 90vw, 30vw"} />
               <div>
-                <h3>{client} <span aria-hidden="true">↗</span></h3>
+                <h3>{client}</h3>
                 <p>{description}</p>
-                <small>{t("portfolio.newTab")}</small>
+                <small>{t("portfolio.newTab")} <span aria-hidden="true">↗</span></small>
               </div>
             </Link>
           </li>

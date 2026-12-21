@@ -19,7 +19,7 @@ El resultado válido contiene la configuración validada, servicios en orden de 
 - `complete` indica que todos los conceptos seleccionados tienen tarifa calculable. `partial` combina importes calculados y conceptos pendientes. `custom-valuation` devuelve `amounts: null`.
 - `isMinimum` indica que alguna línea calculada usa tarifa mínima, independientemente del estado. No hay descuentos automáticos.
 - Una sola infraestructura por proyecto web cotizable, más páginas estáticas y catálogos seleccionados. Landing incluye exactamente una página. E-commerce añade el módulo transaccional. Los listados y fichas se cobran por catálogo y carrito y checkout pertenecen al módulo. Idiomas y funcionalidades calculables se suman según sus propias tarifas.
-- Landing con una página suma 22,000 MXN. Con Inicio y Blog, corporativo suma 28,500 MXN. La tienda de 56,000 MXN con cuentas, historial y descuentos resulta desde 72,000 MXN. Todos los ejemplos son antes de IVA.
+- Landing con una página suma 22,000 MXN. Con Inicio y Blog, corporativo suma 27,500 MXN. La tienda de 55,000 MXN con cuentas, historial y descuentos resulta desde 71,000 MXN. Todos los ejemplos son antes de IVA.
 - Los productos y sumas se realizan con `bigint` en centavos de MXN. El IVA se aplica al subtotal y se redondea una vez al centavo más cercano, con mitades hacia arriba. Si el total supera el rango de enteros seguros de JavaScript, se devuelve `amount-out-of-range`. La respuesta contiene números seguros serializables.
 - Los plazos se presentan por categoría. Los extras pueden modificar los tiempos y la planificación conjunta requiere confirmación. Cualquier fecha de vencimiento se calcula fuera del motor a partir de una fecha de emisión explícita. El anticipo y cierre aplican por etapa o servicio.
 
@@ -40,9 +40,9 @@ El ejemplo devuelve el siguiente JSON.
 {
   "ok": true,
   "quote": {
-    "catalogVersion": "2.0.0",
+    "catalogVersion": "2.1.0",
     "currency": "MXN",
-    "configuration": { "catalogVersion": "2.0.0", "digitalMarketing": true },
+    "configuration": { "catalogVersion": "2.1.0", "digitalMarketing": true },
     "selectedServices": [],
     "lines": [],
     "pending": [

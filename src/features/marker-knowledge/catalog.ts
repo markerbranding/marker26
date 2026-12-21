@@ -1,6 +1,6 @@
 import type { Category, CategoryId, Complement, Service } from "./types";
 
-export const catalogVersion = "2.0.0";
+export const catalogVersion = "2.1.0";
 
 export const categories = {
   branding: {

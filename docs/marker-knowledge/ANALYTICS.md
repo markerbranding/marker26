@@ -20,7 +20,7 @@ Todos los eventos incluyen `quote_flow_id` (UUID aleatorio por recorrido), `cata
 |---|---|---|
 | `quote_started` | Interacción | Inicio explícito del recorrido. |
 | `quote_service_selected` | Interacción | Confirmación de áreas. `selected_services` contiene IDs separados por coma y `marketing_selected` indica si se eligió Marketing Digital. |
-| `quote_step_completed` | Interacción | Avance válido con Continuar o Ver estimación. `step_id` y `step_index` identifican el paso confirmado, con índice a partir de 1. Omitir una pregunta no cuenta como responderla. |
+| `quote_step_completed` | Interacción | Avance válido con Continuar o Ver estimación. `step_id` y `step_index` identifican el paso confirmado, con índice a partir de 1. |
 | `quote_completed` | Microconversión | Primer acceso por acción del usuario a una estimación válida. `quote_status`, `is_minimum`, `has_pending_valuation`, `marketing_selected` y, cuando aplican, `branding_services`, `web_type`, `static_pages_count`, `catalogs_count`, `ecommerce_features_count`, `additional_languages_count`, `estimated_subtotal` y `currency`. |
 | `quote_email_submitted` | Microconversión | Primera solicitud válida enviada al endpoint, con `quote_status`. |
 | `generate_lead` | Conversión comercial principal | El servidor confirma aceptación de la notificación interna por el proveedor, incluso si sigue pendiente el correo del prospecto. Incluye `quote_status`, `is_minimum` y `has_pending_valuation`. |
@@ -54,7 +54,7 @@ NODE_PATH="$PWD/node_modules" node --test "$build_dir"/features/marker-quotation
 ## Lista de publicación
 
 - **Terminado en código:** emisión tipada, bloqueo por defecto, medición por acción y deduplicación local, confirmación interna como conversión y pruebas con simuladores.
-- **Antes de publicar el formulario:** aprobar el aviso HTTPS y restaurar los enlaces del footer y Contacto en ambos idiomas o enlazarlos al aviso aprobado. Verificar que `QUOTE_PRIVACY_URL` entrega un documento accesible. El código valida la sintaxis y HTTPS. El equipo debe comprobar el contenido y la respuesta de la URL.
+- **Antes de publicar el formulario:** aprobar el aviso localizado, confirmar los datos pendientes y configurar `QUOTE_PRIVACY_APPROVED=true` tras revisar el texto.
 - **Antes de publicar el envío:** configurar las variables de Resend y destinatarios, verificar el dominio remitente y probar recepción en ambos buzones autorizados. Validar en un entorno de revisión de Vercel la URL, el origen, el encabezado de IP, fallos parciales y el tiempo disponible de ejecución. [Requisitos de envío](PROPOSAL_DELIVERY.md)
 - **Antes de activar la medición:** aprobar el mecanismo de consentimiento, conectarlo al adaptador, configurar el contenedor y GA4 y completar Preview y DebugView. La primera publicación puede operar con medición desactivada.
 - **Decisión comercial:** aprobación final de alcance, tarifas y textos visibles.

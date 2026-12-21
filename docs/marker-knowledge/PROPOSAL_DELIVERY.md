@@ -20,7 +20,9 @@ La respuesta de envío contiene `id`, `prospect` e `internal`. Un indicador verd
 - **Prospecto** recibe la estimación localizada en HTML y texto plano, con alcance, configuración, inversión, pendientes, plazos, condiciones, identificador y datos de Marker.
 - **Marker** recibe un correo independiente con el mismo identificador que incorpora contexto, datos de contacto, totales internos, respuestas y registro de consentimiento. El registro incluye la elección, su propósito, el aviso mostrado y el momento de captura. La dirección del prospecto se usa como Reply-To del correo interno.
 
-Configura `RESEND_API_KEY` y `RESEND_FROM_EMAIL` con el remitente autorizado. `QUOTE_RECEIVER_EMAIL` admite uno o varios correos internos separados por comas. `QUOTE_PRIVACY_URL` debe apuntar a un aviso vigente y accesible por HTTPS. Las rutas de aviso enlazadas por Contacto y Footer devuelven 404 en este repositorio. La captación permanece inactiva hasta configurar el aviso aprobado. La URL del aviso es pública y las credenciales permanecen exclusivamente en servidor.
+Configura `RESEND_API_KEY` y `RESEND_FROM_EMAIL` con el remitente autorizado. `QUOTE_RECEIVER_EMAIL` es opcional y tiene prioridad. Si se omite, se utiliza `CONTACT_RECEIVER_EMAIL`. La lista puede contener uno o varios correos separados por comas. Una lista configurada con direcciones inválidas bloquea el envío para evitar entregas imprevistas. Las credenciales permanecen exclusivamente en servidor.
+
+El formulario usa `/es/legal/privacy` o `/en/legal/privacy` y el registro interno usa la misma ruta bajo el dominio canónico de Marker. `QUOTE_PRIVACY_URL` queda retirada. Hasta aprobar el aviso, deja `QUOTE_PRIVACY_APPROVED` sin definir. Solo configura `QUOTE_PRIVACY_APPROVED=true` tras revisar y actualizar los borradores. La aprobación se exige en todos los entornos para envíos reales.
 
 ## Datos, errores y límites operativos
 
@@ -45,7 +47,7 @@ NODE_PATH="$PWD/node_modules" node --test "$build_dir"/marker-quotation/*.test.j
 ## Prueba real controlada desde localhost
 
 1. Verifica el dominio remitente en Resend y prepara una clave habilitada para enviar desde ese dominio. Usa dos buzones propios o autorizados, uno como prospecto y otro como destinatario interno.
-2. Configura localmente `RESEND_API_KEY`, `RESEND_FROM_EMAIL`, `QUOTE_RECEIVER_EMAIL` y `QUOTE_PRIVACY_URL`. Mantén los valores en el entorno local. Reinicia el servidor de desarrollo tras configurarlos.
+2. Tras aprobar el aviso, configura localmente `RESEND_API_KEY`, `RESEND_FROM_EMAIL`, `QUOTE_PRIVACY_APPROVED=true` y el buzón interno de prueba en `QUOTE_RECEIVER_EMAIL` o `CONTACT_RECEIVER_EMAIL`. Mantén los valores en el entorno local. Reinicia el servidor de desarrollo tras configurarlos.
 3. Entra a `http://localhost:3000/es/quote` o `http://localhost:3000/en/quote`. Completa una configuración y solicita la propuesta con el buzón de prueba como correo indicado. Deja desmarcado el consentimiento y anota el identificador mostrado.
 4. Busca el correo al prospecto y la notificación interna. Comprueba que comparten identificador, que los importes coinciden con el cotizador y que Reply-To del interno apunta al correo de prueba. Verifica en Resend los estados de cada mensaje y comprueba recepción en los buzones. La confirmación del cotizador refleja aceptación por el proveedor.
 5. Si falla, revisa la respuesta de `POST /api/quote` en la pestaña Network. Un 503 indica configuración de envío no disponible, 409 puede pedir actualizar catálogo o indicar que la solicitud sigue en proceso, 429 indica límite temporal y 502 indica que el correo del prospecto sigue pendiente. Los indicadores `prospect` e `internal` muestran qué canal fue aceptado. Ante un fallo parcial, reintenta desde la misma pantalla.
@@ -55,3 +57,10 @@ Para publicar, confirma el enlace al aviso vigente, verifica el remitente y los 
 ## Medición en producción
 
 La aceptación del correo interno alimenta la conversión principal cuando existe autorización de analítica. La medición no interviene en el envío ni registra correos ni identificadores de propuesta. Ver [consentimiento, pruebas y requisitos de publicación](ANALYTICS.md). Para una apertura limitada y supervisada, los límites locales ofrecen mitigación básica. Verificar en un entorno de revisión de Vercel que el origen, la IP del proxy y los tiempos de ejecución funcionan con las variables configuradas. El estado local no protege de forma global contra repeticiones o abuso entre instancias.
+
+
+## Vista previa para dirección creativa
+
+En el entorno local, añade `QUOTE_FORM_PREVIEW=success` o `QUOTE_FORM_PREVIEW=error` a `.env.local` y reinicia `next dev`. Completa una estimación para abrir el mismo formulario de producción. Usa datos de prueba. La vista previa se identifica en pantalla, conserva la validación y simula el resultado elegido. La vista previa enlaza al borrador interno del aviso, con una etiqueta que identifica el modo simulado. El formulario de valoración sin importe conserva la omisión de la pregunta de presupuesto.
+
+La simulación queda en el navegador y no llama al endpoint, registra prospectos ni emite las conversiones de estimación, contacto o envío desde el formulario. El modo se ignora en producción. Para deshabilitarlo, elimina `QUOTE_FORM_PREVIEW` y reinicia el servidor.

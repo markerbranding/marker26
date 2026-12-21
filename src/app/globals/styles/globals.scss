@@ -16,6 +16,7 @@
 
   --color-accent: #c80025;
   --color-accent-light: #d61a30;
+  --color-accent-lighter: #ff5d5d;
   --color-accent-dark: #ae0020;
 
   --color-gray: #e0e0e0;
@@ -230,6 +231,7 @@ h2 {
   font-weight: 500;
   line-height: 1.1;
   margin-bottom: 0.5rem;
+  letter-spacing: -.015em;
 }
 
 h3 {

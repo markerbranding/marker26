@@ -21,11 +21,11 @@ El [catálogo TypeScript](../../src/features/marker-knowledge/catalog.ts) es la 
 
 ## Referencias del modelo modular
 
-El [modelo TypeScript](../../src/features/marker-knowledge/webModel.ts) contiene las tarifas por unidad. Como ejemplos antes de IVA, landing suma 22,000 MXN, corporativo con Inicio y Blog suma 28,500 MXN y e-commerce con Inicio y Productos suma 49,000 MXN. El precio de entrada se calcula desde las mismas partidas.
+El [modelo TypeScript](../../src/features/marker-knowledge/webModel.ts) contiene las tarifas por unidad. Como ejemplos antes de IVA, landing suma 22,000 MXN, corporativo con Inicio y Blog suma 27,500 MXN y e-commerce con Inicio y Productos suma 48,000 MXN. El catálogo tiene una tarifa unitaria de 5,500 MXN. Productos usa la misma partida en e-commerce. El precio de entrada se calcula desde las mismas partidas.
 
 ## Confirmaciones pendientes
 
-- Las tarifas 2.0.0 son preliminares y requieren revisión comercial de Marker antes de publicación.
+- Las tarifas 2.1.0 son preliminares y requieren revisión comercial de Marker antes de publicación.
 - Conservar los plazos como referencia inicial y revisarlos con los datos de productividad de Marker Dev Master. Las unidades adicionales no generan semanas automáticamente.
 
 - Por proyecto, confirmar plazos de complementos y aplicaciones especiales, condiciones de e-commerce como envíos, impuestos y variantes, y diagnóstico de mantenimiento.

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { useLenis } from "@/app/globals/components/lenis/LenisProvider";
 import { categories, complements, services } from "@/features/marker-knowledge/catalog";
@@ -15,11 +16,19 @@ import { commerceFeatureIds, commerceFeatures, requiredCommerceFeature } from "@
 import { Choice, Quantity, toggle } from "./QuoteControls";
 import WebContent from "./WebContent";
 import { draftKey, getSteps, getWebEntryPrice, initialDraft, readDraft, serializeDraft, toConfiguration, webOptions, type Draft, type Step } from "./quotationState";
+import Svg from "@/app/globals/components/img/Svg";
 
 import { quoteMetrics, serviceSelection } from "@/features/marker-quotation/analyticsPayload";
 import { analyticsContext, quoteAnalytics } from "./quoteAnalytics";
 
-export default function Quotation({ portfolio, privacyUrl }: { portfolio: ContextProject[]; privacyUrl?: string }) {
+import { useQuoteFooterMeasurements } from "./useQuoteFooterMeasurements";
+
+export default function Quotation({ portfolio, privacyUrl, previewMode }: {
+  portfolio: ContextProject[];
+  privacyUrl?: string;
+  previewMode?: "success" | "error";
+}) {
+  useQuoteFooterMeasurements();
   const t = useTranslations("MarkerQuotation");
   const analytics = analyticsContext(useLocale());
   const knowledge = useTranslations();
@@ -111,14 +120,17 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
   const validationError = result && !result.ok && result.errors.some(({ code }) => code !== "empty-configuration")
     ? result.errors.find(({ code }) => code !== "empty-configuration")
     : undefined;
-  const protection = step === "categories" && !draft.categories.length ? "categories"
+  const missingAnswer = step === "context" && !draft.context ? "context"
+    : step === "marketing" && !draft.marketingGoals?.length ? "marketing"
+    : undefined;
+  const protection = missingAnswer ?? (step === "categories" && !draft.categories.length ? "categories"
     : step === "branding" && !draft.branding.length ? "branding"
     : step === "web" && !draft.web ? "web"
     : steps[position + 1] === "result" && (!quote || incomplete) ? "configuration"
-    : undefined;
+    : undefined);
 
   function completeEstimate() {
-    if (quote) quoteAnalytics.track("quote_completed", { ...analytics, ...quoteMetrics(quote) });
+    if (quote && !previewMode) quoteAnalytics.track("quote_completed", { ...analytics, ...quoteMetrics(quote) });
   }
 
   function advance() {
@@ -151,13 +163,24 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
             <p className="quote__eyebrow">{t("intro.label")}</p>
             <h1 ref={heading} tabIndex={-1}>{t("intro.title")}</h1>
             <p className="quote__lead">{t("intro.description")}</p>
-            <button className="quote__action" type="button" onClick={advance} disabled={!storageReady}>{t("intro.start")}</button>
-            <p className="quote__note">{t("intro.note")}</p>
-          </div>
-          <div className="col__right">
+            <button className="quote__action" type="button" onClick={advance} disabled={!storageReady}>
+              {t("intro.start")}
+              <Svg variant="ArrowClassic" />
+            </button>
+            <p className="quote__note"><span>*</span>{t("intro.note")}</p>
             <ol className="quote__benefits">
               {(["identify", "configure", "investment"] as const).map((id) => <li key={id}>{t(`intro.${id}`)}</li>)}
             </ol>
+          </div>
+          <div className="col__right">
+            <Image
+              className="quote__intro-image"
+              src="/quote/quote_intro_example_b.jpg"
+              alt=""
+              width={800}
+              height={800}
+              sizes="(max-width: 1024px) 100vw, 40vw"
+            />
           </div>
         </div>
       </section>
@@ -184,19 +207,26 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
   );
   if (atResult && quote) return (
     <section className="quote__flow quote__flow--result">
-      <div className="column__1">
-        {progress}
-        {catalogNotice}
-        <h1 ref={heading} tabIndex={-1}>{t("steps.result")}</h1>
-        <QuoteResult key={JSON.stringify(quote.configuration)} quote={quote} draft={draft} projects={related} onEdit={() => goTo("categories")} onReset={restart} privacyUrl={privacyUrl} />
+      <div className="column__2">
+        <div className="col__left">
+          {progress}
+          {catalogNotice}
+          <h1 ref={heading} tabIndex={-1}>{t("steps.result")}</h1>
+          <QuoteResult key={JSON.stringify(quote.configuration)} quote={quote} draft={draft} projects={related} onEdit={() => goTo("categories")} onReset={restart} privacyUrl={privacyUrl} previewMode={previewMode} />
+        </div>
+        <div className="col__right quote__aside">
+          <div className="quote__summary-container">
+            <QuoteSummary quote={quote} final />
+          </div>
+        </div>
       </div>
     </section>
   );
-  const stepError = validationError?.code === "content-required" ? "webContent"
+  const stepError = missingAnswer ?? (validationError?.code === "content-required" ? "webContent"
     : validationError?.code === "page-required" ? "commercePage"
     : validationError?.code === "amount-out-of-range" ? "overflow"
     : validationError?.code === "invalid-input" ? "quantity"
-    : protection ?? "configuration";
+    : protection ?? "configuration");
 
   return (
     <section className="quote__flow">
@@ -208,7 +238,7 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
           <div key={step} className="quote__step">
             {step === "context" && (
               <fieldset>
-                <legend>{t("context.optional")}</legend>
+                <h2>{t("context.instructions")}</h2>
                 {businessStages.map((id) => <Choice key={id} name="businessStage" checked={draft.context === id}
                   onChange={() => update({ context: id })}>{t(`context.${id}`)}</Choice>)}
               </fieldset>
@@ -217,7 +247,7 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
               <>
                 <p>{t("categories.description")}</p>
                 <fieldset>
-                  <legend className="quote__sr">{t("steps.categories")}</legend>
+                  <h2 className="quote__sr">{t("steps.categories")}</h2>
                   {(Object.keys(categories) as (keyof typeof categories)[]).map((id) => (
                     <Choice key={id} checked={draft.categories.includes(id)} onChange={() => update({ categories: toggle(draft.categories, id) })}>
                       <strong>{knowledge(categories[id].label)}</strong>
@@ -231,7 +261,7 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
               <>
                 <p>{t("marketing.description")}</p>
                 <fieldset>
-                  <legend>{t("marketing.optional")}</legend>
+                  <h2>{t("marketing.instructions")}</h2>
                   {marketingGoalIds.map((id) => <Choice key={id} checked={draft.marketingGoals?.includes(id) ?? false}
                     onChange={() => update({ marketingGoals: toggle(draft.marketingGoals ?? [], id) })}>
                     {t(`marketing.goals.${id}`)}
@@ -243,7 +273,7 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
               <>
                 <p className="quote__note">{t("price.beforeTax")}</p>
                 <fieldset>
-                  <legend className="quote__sr">{t("steps.branding")}</legend>
+                  <h2 className="quote__sr">{t("steps.branding")}</h2>
                   {brandingPolicy.stageOrder.map((id) => (
                     <Choice key={id} checked={draft.branding.includes(id)} onChange={() => update({ branding: toggle(draft.branding, id) })}>
                       <strong>{knowledge(services[id].label)}</strong>
@@ -254,7 +284,7 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
                 </fieldset>
                 {draft.branding.includes("visual-identity") && (
                   <fieldset>
-                    <legend>{t("branding.extras")}</legend>
+                    <h2>{t("branding.extras")}</h2>
                     {(["corporate-brochure", "extended-brand-guidelines"] as const).map((id) => {
                       const field = id === "corporate-brochure" ? "brochure" : "extendedGuidelines";
                       return <Choice key={id} checked={draft[field]} onChange={() => update({ [field]: !draft[field] })}>
@@ -274,7 +304,7 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
               <>
                 <p className="quote__note">{t("price.beforeTax")}</p>
                 <fieldset>
-                  <legend className="quote__sr">{t("steps.web")}</legend>
+                  <h2 className="quote__sr">{t("steps.web")}</h2>
                   {webOptions.map((id) => (
                     <Choice key={id} name="webService" checked={draft.web === id} onChange={() => update({ web: id })}>
                       <strong>{knowledge(services[id].label)}</strong>
@@ -289,14 +319,13 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
               mode={structureMode}
               structure={draft.structures[structureMode]}
               onChange={(structure) => update({ structures: { ...draft.structures, [structureMode]: structure } })}
-              tariff={tariff}
             />}
             {step === "commerce" && (
               <>
                 <p>{t("commerce.description")}</p>
                 <p className="quote__note">{t("price.beforeTax")}</p>
                 <fieldset>
-                  <legend className="quote__sr">{t("steps.commerce")}</legend>
+                  <h2 className="quote__sr">{t("steps.commerce")}</h2>
                   {commerceFeatureIds.map((id) => {
                     const feature = commerceFeatures[id];
                     const dependency = requiredCommerceFeature(id);
@@ -332,23 +361,31 @@ export default function Quotation({ portfolio, privacyUrl }: { portfolio: Contex
           </div>
           <div className="quote__feedback" role="alert">{attempted && (protection || validationError) && t(`errors.${stepError}`)}</div>
 
+          <div className="quote__actions">
+            <button className="quote__back back__icon" type="button" onClick={() => goTo(steps[position - 1])}>
+              <Svg variant="ArrowClassic" />
+              {t("actions.back")}
+            </button>
+
+            <button className="quote__back" type="button" onClick={restart}>
+              <Svg variant="Reload" />
+              {t("actions.restart")}</button>
+
+            <button className="quote__action" type="button" onClick={advance}>
+              {t(steps[position + 1] === "result" ? "actions.result" : "actions.next")}
+              <Svg variant="ArrowClassic" />
+            </button>
+
+        </div>
+
         </div>
         <div className="col__right quote__aside">
-          <QuoteSummary quote={quote} incomplete={incomplete} />
-          <RelatedProjects projects={related} compact />
+          <div className="quote__summary-container">
+            <QuoteSummary quote={quote} incomplete={incomplete} />
+            <RelatedProjects projects={related} compact />
+          </div>
         </div>
-        <div className="quote__actions">
-          <button className="quote__back" type="button" onClick={() => goTo(steps[position - 1])}>{t("actions.back")}</button>
-          {step === "context" && <button className="quote__back" type="button" onClick={() => { update({ context: undefined }); goTo("categories"); }}>{t("actions.skip")}</button>}
-          {step === "marketing" && <button className="quote__back" type="button" onClick={() => {
-            if (!quote || incomplete) { setAttempted(true); return; }
-            update({ marketingGoals: undefined });
-            completeEstimate();
-            goTo("result");
-          }}>{t("actions.skip")}</button>}
-          <button className="quote__back" type="button" onClick={restart}>{t("actions.restart")}</button>
-          <button className="quote__action" type="button" onClick={advance}>{t(steps[position + 1] === "result" ? "actions.result" : "actions.next")}</button>
-        </div>
+
       </div>
     </section>
   );

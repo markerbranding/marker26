@@ -5,11 +5,11 @@ Las rutas localizadas son `/es/quote` y `/en/quote`. La página de servidor loca
 ## Recorrido
 
 1. Introducción con la propuesta editorial y acceso al recorrido.
-2. Contexto de la empresa opcional. La respuesta se conserva como contexto y queda fuera de la configuración económica.
+2. Contexto de la empresa obligatorio. La respuesta se conserva como contexto y queda fuera de la configuración económica.
 3. Selección múltiple de Branding, Desarrollo Web y Marketing Digital.
 4. Si se selecciona Branding, elección de servicios y complementos. Los complementos están disponibles con identidad visual.
 5. Si se selecciona Desarrollo Web, elección de una modalidad. Corporativo y e-commerce comparten la pantalla de páginas y catálogos. E-commerce agrega una pantalla de funcionalidades. Landing, corporativo y e-commerce tienen una pantalla de complementos. La plataforma personalizada pasa a valoración.
-6. Si se selecciona Marketing Digital, pregunta opcional de objetivos. Las respuestas solo aportan contexto comercial.
+6. Si se selecciona Marketing Digital, selección de al menos un objetivo. Las respuestas solo aportan contexto comercial.
 7. Resultado con inversión preliminar, conceptos por valorar, plazos por categoría, condiciones y un enlace al Contacto del idioma activo.
 
 ## Estado y cálculo
@@ -18,7 +18,7 @@ Las rutas localizadas son `/es/quote` y `/en/quote`. La página de servidor loca
 
 Al regresar se conservan las respuestas. Una categoría desactivada, los complementos de otra modalidad web y los de identidad visual sin su servicio principal quedan fuera de la configuración activa. Si se vuelve a activar la selección, se recupera su borrador. Los complementos web se guardan por modalidad. La entrada al cotizador empieza sin servicios contratados.
 
-El configurador preselecciona Inicio y, en corporativo, Blog. Ambas selecciones son editables. Productos es obligatorio en e-commerce y la tienda requiere una página informativa. Cada catálogo agrega un listado y su plantilla de detalle mediante una sola tarifa. El paso de tienda separa funcionalidades con tarifa mínima y valoración, y bloquea las dependientes hasta seleccionar cuentas. Al quitar cuentas, se retiran las funcionalidades dependientes. Los borradores de corporativo y e-commerce se conservan independientemente al alternar modalidad.
+El configurador corporativo preselecciona únicamente Inicio. Blog sigue disponible como recomendación y se conservan las selecciones de borradores compatibles. Productos es obligatorio en e-commerce y la tienda requiere una página informativa. Cada catálogo agrega un listado y su plantilla de detalle mediante una sola tarifa. El paso de tienda separa funcionalidades con tarifa mínima y valoración, y bloquea las dependientes hasta seleccionar cuentas. Al quitar cuentas, se retiran las funcionalidades dependientes. Los borradores de corporativo y e-commerce se conservan independientemente al alternar modalidad.
 
 El borrador en `sessionStorage` usa el esquema 2. Al leer borradores de paquetes, se retienen las selecciones compatibles, el contexto y los complementos web como borrador. Corporativo y tienda requieren volver a elegir el alcance. Se muestra un aviso antes de cotizar. JSON inválido o esquemas desconocidos se descartan. Los datos personales permanecen en memoria y la acción de nuevo proyecto elimina el borrador.
 

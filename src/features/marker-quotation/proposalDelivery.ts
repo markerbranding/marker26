@@ -20,7 +20,7 @@ type Channel = "prospect" | "internal";
 
 type Dependencies = {
   now: () => Date;
-  noticeUrl: string;
+  noticeUrl: (locale: ProposalRequest["locale"]) => string;
   prepare: (proposal: IssuedProposal) => Promise<Record<Channel, Mail>>;
   send: (channel: Channel, mail: Mail, proposal: IssuedProposal, idempotencyKey: string) => Promise<boolean>;
 };
@@ -121,7 +121,7 @@ export function createProposalDelivery({ now, noticeUrl, prepare, send }: Depend
       ...calendarDates(receipt.issuedAt, result.quote.validity.calendarDays),
       quote: result.quote,
       request,
-      consentContext: { purpose: "marker-commercial-communications", noticeUrl, capturedAt: receipt.issuedAt },
+      consentContext: { purpose: "marker-commercial-communications", noticeUrl: noticeUrl(request.locale), capturedAt: receipt.issuedAt },
     };
 
     receipt.busy = true;

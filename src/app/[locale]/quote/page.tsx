@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import PageBackgroundSetter from "@/app/globals/components/background/PageBackgroundSetter";
 import { projects } from "@/app/globals/data/projects.data";
-import { getQuotePrivacyUrl } from "@/features/marker-quotation/quotePrivacy";
+import { getQuoteDeliveryConfig, getQuoteFormPreview } from "@/features/marker-quotation/deliveryConfig";
+import { getQuotePrivacyPath } from "@/features/marker-quotation/quotePrivacy";
 import Quotation from "./components/Quotation";
 import "./page.scss";
 
@@ -35,8 +36,8 @@ export default async function QuotePage({ params }: Props) {
   });
   return (
     <main id="MarkerQuotation">
-      <PageBackgroundSetter color="var(--color-initial)" navMode="light" />
-      <Quotation portfolio={portfolio} privacyUrl={getQuotePrivacyUrl()} />
+      <PageBackgroundSetter color="#e2e7eb" navMode="light" />
+      <Quotation portfolio={portfolio} privacyUrl={getQuoteDeliveryConfig() || getQuoteFormPreview() ? getQuotePrivacyPath(locale) : undefined} previewMode={getQuoteFormPreview()} />
     </main>
   );
 }

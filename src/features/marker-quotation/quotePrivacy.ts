@@ -1,9 +1,7 @@
-export function getQuotePrivacyUrl() {
-  try {
-    const url = new URL(process.env.QUOTE_PRIVACY_URL ?? "");
-    if (url.protocol === "https:" && !url.username && !url.password) return url.href;
-  } catch {
-    // The repository's referenced privacy page must be supplied before collecting information.
-  }
-  return undefined;
+export function getQuotePrivacyPath(locale: string) {
+  return `/${locale === "en" ? "en" : "es"}/legal/privacy`;
+}
+
+export function getQuotePrivacyUrl(locale: string) {
+  return new URL(getQuotePrivacyPath(locale), "https://marker.com.mx").href;
 }

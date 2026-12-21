@@ -1000,7 +1000,7 @@
       "marketing": "What would you like to achieve with your marketing strategy?"
     },
     "context": {
-      "optional": "Optional question",
+      "instructions": "Select one option.",
       "new": "I’m about to start a new business.",
       "growing": "My business is operating and growing.",
       "established": "We are an established business.",
@@ -1031,7 +1031,6 @@
     "actions": {
       "back": "Back",
       "next": "Continue",
-      "skip": "Skip",
       "result": "See estimate",
       "contact": "Contact Marker",
       "edit": "Edit my project",
@@ -1043,6 +1042,8 @@
       "custom-valuation": "Custom assessment"
     },
     "errors": {
+      "context": "Select your current business stage.",
+      "marketing": "Select at least one digital marketing goal.",
       "categories": "Select at least one area to continue.",
       "branding": "Select at least one branding service.",
       "web": "Select a web development option.",
@@ -1097,6 +1098,9 @@
       "quantity": "{label} · {count, number}"
     },
     "lead": {
+      "previewNotice": "Development preview. No email will be sent and this request will not be recorded.",
+      "previewPrivacy": "Privacy notice pending configuration.",
+      "previewSuccess": "Simulation complete. No email was sent.",
       "title": "Keep your proposal.",
       "description": "Get your project details by email. We’ll also share your request with our team so we can guide you through the next steps.",
       "submit": "Email me my proposal",
@@ -1135,6 +1139,7 @@
       "explore": "Explore projects (opens in a new tab)",
       "updatedCatalog": "We updated your estimate using the current catalog. Review the amounts before requesting your proposal.",
       "errors": {
+        "previewError": "Simulated error. Review this form state.",
         "catalogChanged": "The catalog has changed. Review the updated estimate before requesting delivery.",
         "network": "We couldn’t confirm your request. You can retry it.",
         "invalid": "Check your email address and request details.",
@@ -1191,7 +1196,7 @@
     },
     "marketing": {
       "description": "Tell us which goals you’d like to achieve. Our team can guide you and shape a proposal around your business needs.",
-      "optional": "Select the goals you’re interested in. This question is optional.",
+      "instructions": "Select at least one goal.",
       "needs": "Your digital marketing goals",
       "goals": {
         "leads": "Generate leads and business opportunities.",
@@ -1202,6 +1207,66 @@
         "measurement": "Measure and improve my results.",
         "advice": "I need advice on defining a strategy."
       }
+    }
+  },
+  "Legal": {
+    "draft": "Draft subject to Marker’s review.",
+    "updated": "Draft last updated",
+    "privacy": {
+      "title": "Privacy notice",
+      "description": "Draft describing personal data processing on the Marker website.",
+      "sections": [
+        {
+          "title": "Controller and contact",
+          "body": "Marker is the trade name used on this website. The published contact address is Periférico Norte, Calle 11 #306 x 12-A, Santa Gertrudis Copó, postal code 97305, Mérida, Yucatán, Mexico. The controller’s legal identity and address for purposes of this notice will be confirmed before the final version is published."
+        },
+        {
+          "title": "Data and primary purposes",
+          "body": "The contact form requests identification and contact details, city, company, service of interest, budget and comments as applicable. The quotation tool lets you configure an estimate. When email delivery is enabled it requests your email address and accepts optional name, company and commercial responses. These details are used to respond to inquiries, prepare and send proposals, and follow up. The forms do not require sensitive personal data. Please avoid including it in free-text fields."
+        },
+        {
+          "title": "Newsletter and marketing communications",
+          "body": "The newsletter requests an email address and consent to subscribe. The quotation tool offers a separate, initially unchecked option to authorize marketing communications. Requesting a proposal does not subscribe you, and you can receive it without agreeing to that secondary purpose."
+        },
+        {
+          "title": "Providers and retention",
+          "body": "Resend handles form and proposal emails when configured. HubSpot handles newsletter subscriptions when configured. The site integrates Google Maps to display the location on the Contact page. Provider agreements and roles, applicable transfers, and retention criteria and periods remain under review. The quote draft can be stored temporarily in the browser tab without storing the form’s personal details."
+        },
+        {
+          "title": "ARCO rights and withdrawal",
+          "body": "You can request access, rectification, cancellation or objection regarding the processing of your data, limit secondary uses, or request withdrawal of consent. For initial guidance, email info@marker.com.mx and indicate what you would like to request. The formal channel, identity verification and procedure will be confirmed in the final notice."
+        },
+        {
+          "title": "Cookies, analytics and changes",
+          "body": "The quotation tool uses session storage to preserve the draft. Loading Google Tag Manager requires configuration and analytics authorization and is disabled by default. Marketing consent does not enable analytics. The final notice will explain how to manage preferences and how changes to the notice will be communicated."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms and conditions",
+      "description": "Draft terms of use for Marker’s website and quotation tool.",
+      "sections": [
+        {
+          "title": "Use of the site",
+          "body": "This site presents Marker’s services and lets you explore a project estimate. Published information provides a starting point for discussing the scope and needs of a project."
+        },
+        {
+          "title": "Estimates and taxes",
+          "body": "Prices are expressed in Mexican pesos (MXN) before VAT, except where a VAT-inclusive total is expressly shown. Estimates are preliminary and have a reference validity of 30 calendar days. Items pending assessment are confirmed separately."
+        },
+        {
+          "title": "Scope, timing and engagement",
+          "body": "Marker and the client confirm scope, features, investment and timing in the applicable commercial proposal or agreement. Quotation timelines are estimates and depend on scope. Using the tool or requesting an estimate does not create a contract or constitute a definitive contractual offer."
+        },
+        {
+          "title": "Intellectual property and links",
+          "body": "Text, images, marks and other content may be protected by rights held by Marker or their respective owners. Access to the site does not grant a reuse license. External links lead to sites governed by their own terms and notices."
+        },
+        {
+          "title": "Updates and contact",
+          "body": "The version available on this page identifies its last update. For questions about the site, services or an estimate, email info@marker.com.mx."
+        }
+      ]
     }
   }
 }

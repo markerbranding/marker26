@@ -4,6 +4,8 @@ import { test } from "node:test";
 import { readFileSync } from "node:fs";
 import { createTranslator } from "use-intl/core";
 import { catalogVersion } from "../marker-knowledge/catalog";
+import { getQuoteDeliveryConfig } from "./deliveryConfig";
+import { getQuotePrivacyPath, getQuotePrivacyUrl } from "./quotePrivacy";
 import { createProposalDelivery, type IssuedProposal } from "./proposalDelivery";
 import { buildProposalMail } from "./proposalMail";
 import { proposalRequestSchema, type ProposalRequest } from "./submission";
@@ -53,7 +55,7 @@ function setup(accept: (channel: string, attempt: number) => boolean = () => tru
   const mail = { subject: "Mock", text: "Mock", html: "<p>Mock</p>" };
   const deliver = createProposalDelivery({
     now: () => new Date("2026-12-17T02:00:00Z"),
-    noticeUrl: "https://example.test/privacy",
+    noticeUrl: () => "https://example.test/privacy",
     prepare: async () => ({ internal: mail, prospect: mail }),
     async send(channel, _, proposal, key) {
       calls.push({ channel, key, proposal });
@@ -70,7 +72,7 @@ test("recalculates, emits Merida calendar dates, and records consent without cha
   assert.equal(result.status, 200);
   assert.equal(calls.length, 2);
   const { proposal } = calls[0];
-  assert.equal(proposal.quote.amounts?.subtotalMinor, 4_900_000);
+  assert.equal(proposal.quote.amounts?.subtotalMinor, 4_800_000);
   assert.equal(proposal.issueDate, "2026-12-16");
   assert.equal(proposal.validThrough, "2027-01-15");
   assert.match(JSON.stringify(proposal), /marker-commercial-communications/);
@@ -173,7 +175,7 @@ for (const locale of ["es", "en"] as const) {
     });
     assert.equal((await deliver(data, "test")).status, 200);
     const { proposal } = calls[0];
-    assert.equal(proposal.quote.amounts?.subtotalMinor, 7_550_000);
+    assert.equal(proposal.quote.amounts?.subtotalMinor, 7_350_000);
     assert.equal(proposal.quote.status, "partial");
     assert.equal(proposal.quote.isMinimum, true);
     const messages = JSON.parse(readFileSync(`src/messages/${locale}.json`, "utf8"));
@@ -196,3 +198,19 @@ for (const locale of ["es", "en"] as const) {
     assert(mail.internal.text.includes(t("mail.consentAt")));
   });
 }
+
+test("delivery requires explicit approval and uses the contact recipient only when no quote override exists", () => {
+  const env = { RESEND_API_KEY: "test", RESEND_FROM_EMAIL: "sender@example.test", CONTACT_RECEIVER_EMAIL: "contact@example.test" };
+  assert.equal(getQuoteDeliveryConfig({ ...env, NODE_ENV: "production" }), undefined);
+  const approved = { ...env, QUOTE_PRIVACY_APPROVED: "true" };
+  assert.deepEqual(getQuoteDeliveryConfig(approved)?.recipients, ["contact@example.test"]);
+  assert.deepEqual(getQuoteDeliveryConfig({ ...approved, QUOTE_RECEIVER_EMAIL: "quote@example.test" })?.recipients, ["quote@example.test"]);
+  assert.equal(getQuoteDeliveryConfig({ ...approved, QUOTE_RECEIVER_EMAIL: "bad" }), undefined);
+  assert.equal(getQuoteDeliveryConfig({ ...approved, CONTACT_RECEIVER_EMAIL: "" }), undefined);
+});
+
+test("privacy uses internal localized paths and a canonical origin for the receipt", () => {
+  assert.equal(getQuotePrivacyPath("es"), "/es/legal/privacy");
+  assert.equal(getQuotePrivacyPath("en"), "/en/legal/privacy");
+  assert.equal(getQuotePrivacyUrl("en"), "https://marker.com.mx/en/legal/privacy");
+});

@@ -1,14 +1,16 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useState } from "react";
+import Link from "next/link";
+import { useLocale, useTranslations } from "next-intl";
 import { categories, complements, services } from "@/features/marker-knowledge/catalog";
 import { commerceFeatures, webModules } from "@/features/marker-knowledge/webModel";
 import { webPolicy } from "@/features/marker-knowledge/policies";
 import type { MessageKey } from "@/features/marker-knowledge/types";
 import type { Quote } from "@/features/marker-quotation/types";
 import type { Draft } from "./quotationState";
-import ProposalForm from "./ProposalForm";
-import QuoteSummary from "./QuoteSummary";
+import ProposalForm, { type ProposalDelivery } from "./ProposalForm";
+import { analyticsContext, quoteAnalytics } from "./quoteAnalytics";
 import RelatedProjects, { type ContextProject } from "./RelatedProjects";
 
 type Scope = {
@@ -19,15 +21,19 @@ type Scope = {
   notes?: readonly MessageKey[];
 };
 
-export default function QuoteResult({ quote, draft, projects, onEdit, onReset, privacyUrl }: {
+export default function QuoteResult({ quote, draft, projects, onEdit, onReset, privacyUrl, previewMode }: {
   quote: Quote;
   draft: Draft;
   projects: ContextProject[];
   onEdit: () => void;
   onReset: () => void;
   privacyUrl?: string;
+  previewMode?: "success" | "error";
 }) {
   const t = useTranslations("MarkerQuotation");
+  const locale = useLocale();
+  const [delivery, setDelivery] = useState<ProposalDelivery>();
+  const preview = process.env.NODE_ENV === "development" && Boolean(previewMode);
   const knowledge = useTranslations();
   const web = quote.configuration.web;
   const structure = web && "structure" in web ? web.structure : undefined;
@@ -44,24 +50,27 @@ export default function QuoteResult({ quote, draft, projects, onEdit, onReset, p
 
   return (
     <div className="quote__proposal">
-      <QuoteSummary quote={quote} final />
       <div className="quote__resultBlock">
         <h2>{t("result.scope")}</h2>
         {quote.selectedServices.map((id) => {
           const service = services[id];
           return <article className="quote__serviceScope" key={id}>
+            
             <h3>{knowledge(service.label)}</h3>
             <p>{knowledge(service.summary)}</p>
-            <details className="quote__details">
-              <summary>{t("result.scopeDetails")}</summary>
-              <div>{scopeDetails(service)}</div>
-            </details>
+
             {id === web?.service && structure && <ul className="quote__scopeSections" role="list">
               {structure.pages.map((key) => <li key={key}>{t(`webContent.pages.${key}`)}</li>)}
               {structure.catalogs.map((key) => <li key={key}>{t(`webContent.catalogs.${key}`)}</li>)}
               {structure.otherPages > 0 && <li>{t("webContent.otherPages")} · {structure.otherPages}</li>}
               {structure.otherCatalogs > 0 && <li>{t("webContent.otherCatalogs")} · {structure.otherCatalogs}</li>}
             </ul>}
+
+            <details className="quote__details">
+              <summary>{t("result.scopeDetails")}</summary>
+              <div>{scopeDetails(service)}</div>
+            </details>
+            
           </article>;
         })}
         {quote.lines.map(({ reference }) => {
@@ -110,14 +119,19 @@ export default function QuoteResult({ quote, draft, projects, onEdit, onReset, p
         <p>{t("summary.preliminary")}</p>
         {quote.configuration.web && <details className="quote__details">
           <summary>{t("result.webConditions")}</summary>
-          <div><ul>{webPolicy.conditions.map((key) => <li key={key}>{knowledge(key)}</li>)}</ul></div>
+          <div><ul role="list">{webPolicy.conditions.map((key) => <li key={key}>{knowledge(key)}</li>)}</ul></div>
         </details>}
       </div>
       <RelatedProjects projects={projects} />
+      <ProposalForm quote={quote} draft={draft} privacyUrl={privacyUrl} previewMode={previewMode} delivery={delivery} onDelivery={setDelivery} />
       <div className="quote__actions">
         <button className="quote__back" type="button" onClick={onEdit}>{t("actions.edit")}</button>
+        <button className="quote__back" type="button" onClick={onReset}>{t("actions.restart")}</button>
+        <Link className="quote__back" href={`/${locale}/contact`} onClick={() => {
+          if (!preview) quoteAnalytics.track("quote_contact_clicked", { ...analyticsContext(locale), contact_channel: "contact_page" });
+        }}>{t("actions.contact")}</Link>
+        {delivery?.prospect && <a className="quote__back" href={`/${locale}/projects`} target="_blank" rel="noopener noreferrer">{t("lead.explore")}</a>}
       </div>
-      <ProposalForm quote={quote} draft={draft} privacyUrl={privacyUrl} onReset={onReset} />
     </div>
   );
 }

@@ -21,7 +21,7 @@ export const webModules = {
   },
   "catalog-section": {
     label: "MarkerKnowledge.webModules.catalog-section.label",
-    price: { kind: "fixed", amountMinor: 650_000 },
+    price: { kind: "fixed", amountMinor: 550_000 },
     includes: ["MarkerKnowledge.webModules.catalog-section.scope", "MarkerKnowledge.webModules.catalog-section.limits"],
   },
   "commerce-module": {

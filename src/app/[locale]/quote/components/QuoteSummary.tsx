@@ -36,7 +36,9 @@ export default function QuoteSummary({ quote, final = false, incomplete = false 
             </div>
             {final && <>
               <div><dt>{t("summary.tax")}</dt><dd>{money(quote.amounts.taxMinor)}</dd></div>
-              <div><dt>{t("summary.total")}</dt><dd>{quote.isMinimum ? t("price.minimum", { amount: money(quote.amounts.totalMinor) }) : money(quote.amounts.totalMinor)}</dd></div>
+              <div><dt>{t("summary.total")}</dt>
+              <dd>
+              {quote.isMinimum ? t("price.minimum", { amount: money(quote.amounts.totalMinor) }) : money(quote.amounts.totalMinor)}</dd></div>
             </>}
           </dl>
         ) : <p>{t(quote ? "result.assessment" : "summary.empty")}</p>}

@@ -1,0 +1,33 @@
+#MarkerLegal {
+  background: var(--color-initial);
+  color: var(--color-primary);
+  padding-inline: var(--inline);
+
+  .column__1 {
+    max-inline-size: 70ch;
+    margin-inline: auto;
+    padding-block: calc(var(--pad) * .65);
+    gap: var(--gap);
+    font-size: var(--size-md);
+    line-height: 1.6;
+
+    header {
+      display: grid;
+      gap: .5rem;
+
+      h1 {
+        font-size: var(--size-4xl);
+        line-height: 1.1;
+      }
+    }
+
+    .legal__section {
+      display: grid;
+      gap: .5rem;
+
+      h2 {
+        font-size: var(--size-lg);
+      }
+    }
+  }
+}

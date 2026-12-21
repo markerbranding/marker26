@@ -4,8 +4,10 @@ import { brandingPolicy } from "@/features/marker-knowledge/policies";
 import { calculateQuote } from "@/features/marker-quotation/calculateQuote";
 import { businessStages, marketingGoalsSchema } from "@/features/marker-quotation/submission";
 import type { QuoteConfiguration } from "@/features/marker-quotation/types";
-import { commerceFeatureIds, requiredCommerceFeature, webStructurePolicy } from "@/features/marker-knowledge/webModel";
-import { quantity, unique, webStructureSchema, type WebStructure } from "@/features/marker-quotation/webStructure";
+import { commerceFeatureIds, requiredCommerceFeature, webCatalogIds, webStructurePolicy } from "@/features/marker-knowledge/webModel";
+import { quantity, unique, webStructureSchema } from "@/features/marker-quotation/webStructure";
+
+export const selectableWebCatalogs = webCatalogIds.filter((id) => id !== "properties");
 
 export const webOptions = ["landing-page", "corporate-website", "ecommerce", "custom-platform"] as const;
 const steps = ["intro", "context", "categories", "branding", "web", "structure", "commerce", "webExtras", "marketing", "result"] as const;
@@ -59,7 +61,7 @@ export const initialDraft: Draft = {
   extendedGuidelines: false,
   specialApplications: false,
   structures: {
-    corporate: { pages: ["home"], otherPages: 0, catalogs: ["blog"], otherCatalogs: 0 },
+    corporate: { pages: ["home"], otherPages: 0, catalogs: [], otherCatalogs: 0 },
     ecommerce: { pages: ["home"], otherPages: 0, catalogs: [webStructurePolicy.requiredCommerceCatalog], otherCatalogs: 0 },
   },
   features: [],
@@ -84,17 +86,29 @@ export function readDraft(raw: string) {
     };
     return {
       draft, updated: true, needsWebReview,
-      step: step === "intro" ? "intro" : step === "context" ? "context" : "categories",
+      step: step === "intro" ? "intro" : step === "context" || !draft.context ? "context" : "categories",
     } as const;
   }
-  const { draft, step, catalogVersion: previousVersion } = saved.data;
+  const { draft: previousDraft, step, catalogVersion: previousVersion } = saved.data;
+  const { corporate, ecommerce } = previousDraft.structures;
+  const draft = {
+    ...previousDraft,
+    structures: {
+      corporate: { ...corporate, catalogs: corporate.catalogs.filter((id) => id !== "properties") },
+      ecommerce: { ...ecommerce, catalogs: ecommerce.catalogs.filter((id) => id !== "properties") },
+    },
+  };
   const needsWebReview = saved.data.needsWebReview ?? false;
   const updated = needsWebReview || previousVersion !== catalogVersion;
   const active = getSteps(draft).includes(step);
   const configured = (!draft.categories.includes("branding") || draft.branding.length > 0)
     && (!draft.categories.includes("web-development") || Boolean(draft.web));
   const canRestoreResult = configured && calculateQuote(toConfiguration(draft)).ok;
-  return { draft, updated, needsWebReview, step: active && (step !== "result" || canRestoreResult) ? step : "categories" } as const;
+  const restoredStep = step !== "intro" && !draft.context ? "context"
+    : step === "result" && canRestoreResult && draft.categories.includes("digital-marketing") && !draft.marketingGoals?.length ? "marketing"
+    : active && (step !== "result" || canRestoreResult) ? step
+    : "categories";
+  return { draft, updated, needsWebReview, step: restoredStep } as const;
 }
 
 export function serializeDraft(draft: Draft, step: Step, needsWebReview: boolean) {
@@ -140,10 +154,8 @@ export function toConfiguration(draft: Draft): QuoteConfiguration {
   return configuration;
 }
 
-const minimumStructure: WebStructure = { pages: ["home"], otherPages: 0, catalogs: [], otherCatalogs: 0 };
-
 export function getWebEntryPrice(service: typeof webOptions[number]) {
-  const web: QuoteConfiguration["web"] = service === "corporate-website" ? { service, structure: minimumStructure }
+  const web: QuoteConfiguration["web"] = service === "corporate-website" ? { service, structure: initialDraft.structures.corporate }
     : service === "ecommerce" ? { service, structure: initialDraft.structures.ecommerce, features: [] }
     : { service };
   const result = calculateQuote({ catalogVersion, web });

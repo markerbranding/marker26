@@ -968,7 +968,7 @@
         }
       },
       "additional-language": {
-        "label": "Idioma adicional",
+        "label": "Añadir idioma adicional",
         "notes": {
           "translations": "El cliente proporciona las traducciones."
         }
@@ -1156,10 +1156,10 @@
     "metaTitle": "Cotiza tu proyecto | Marker",
     "progress": "Paso {step} de {total}",
     "intro": {
-      "label": "Planea tu proyecto",
+      "label": "Cotiza tu proyecto",
       "title": "Las grandes marcas comienzan con buenas decisiones.",
-      "description": "Descubre cómo podemos ayudarte a construir, fortalecer o transformar tu marca. Explora nuestros servicios y conoce la inversión estimada para tu próximo proyecto.",
-      "start": "Comenzar mi proyecto",
+      "description": "Conoce la inversión estimada para tu próximo proyecto y descubre cómo podemos ayudarte a construir, fortalecer y transformar tu marca",
+      "start": "Iniciar con mi cotización",
       "note": "Sin registro obligatorio. Sin compromiso.",
       "identify": "Identifica lo que necesitas.",
       "configure": "Configura tu proyecto.",
@@ -1177,7 +1177,7 @@
       "marketing": "¿Qué te gustaría conseguir con tu estrategia de marketing?"
     },
     "context": {
-      "optional": "Pregunta opcional",
+      "instructions": "Selecciona una opción.",
       "new": "Estoy por iniciar un nuevo negocio.",
       "growing": "Mi empresa ya opera y está creciendo.",
       "established": "Somos una empresa consolidada.",
@@ -1202,17 +1202,16 @@
       "minimumPlusTax": "Desde {amount} + IVA"
     },
     "webExtras": {
-      "included": "{count, plural, one {# idioma incluido en el alcance base.} other {# idiomas incluidos en el alcance base.}}",
+      "included": "Se incluye {count, plural, one {# idioma en el alcance base.} other {# idiomas incluidos en el alcance base.}}",
       "languageScope": "La tarifa cubre la implementación convencional. Necesidades especiales de internacionalización pueden requerir valoración."
     },
     "actions": {
       "back": "Anterior",
       "next": "Continuar",
-      "skip": "Omitir",
       "result": "Ver estimación",
       "contact": "Contactar a Marker",
       "edit": "Editar mi proyecto",
-      "restart": "Comenzar un nuevo proyecto"
+      "restart": "Reiniciar"
     },
     "status": {
       "complete": "Estimación completa",
@@ -1220,6 +1219,8 @@
       "custom-valuation": "Valoración personalizada"
     },
     "errors": {
+      "context": "* Selecciona en qué momento se encuentra tu empresa.",
+      "marketing": "Selecciona al menos un objetivo de Marketing Digital.",
       "categories": "Selecciona al menos un área para continuar.",
       "branding": "Selecciona al menos un servicio de Branding.",
       "web": "Selecciona una modalidad de desarrollo web.",
@@ -1258,7 +1259,7 @@
     },
     "portfolio": {
       "title": "Proyectos relacionados",
-      "newTab": "Ver proyecto en una pestaña nueva"
+      "newTab": "Ver proyecto"
     },
     "result": {
       "examples": "Ejemplos de alcance",
@@ -1274,8 +1275,11 @@
       "quantity": "{label} · {count, number}"
     },
     "lead": {
-      "title": "Conserva tu propuesta.",
-      "description": "Recibe por correo los detalles de tu proyecto. Compartiremos también tu solicitud con nuestro equipo para poder orientarte en los siguientes pasos.",
+      "previewNotice": "Vista previa de desarrollo. No se enviarán correos ni se registrará esta solicitud.",
+      "previewPrivacy": "Aviso de privacidad pendiente de configurar.",
+      "previewSuccess": "Simulación completada. No se envió ningún correo.",
+      "title": "Enviar propuesta a tu correo.",
+      "description": "Recibe por correo los detalles de tu cotización.",
       "submit": "Recibir mi propuesta",
       "email": "Correo electrónico",
       "name": "Nombre (opcional)",
@@ -1312,6 +1316,7 @@
       "explore": "Explorar proyectos (abre en una pestaña nueva)",
       "updatedCatalog": "Actualizamos tu estimación con el catálogo vigente. Revisa los importes antes de solicitar la propuesta.",
       "errors": {
+        "previewError": "Error simulado. Revisa este estado visual del formulario.",
         "catalogChanged": "El catálogo cambió. Revisa la estimación actualizada antes de solicitar el envío.",
         "network": "No pudimos confirmar la solicitud. Puedes reintentarla.",
         "invalid": "Revisa tu correo y los datos de la solicitud.",
@@ -1344,12 +1349,12 @@
     },
     "webContent": {
       "description": "Construye un sitio a la medida de tu empresa. Selecciona las páginas y contenidos que necesitas para conocer tu inversión estimada.",
-      "pageGroup": "Páginas informativas",
+      "pageGroup": "Secciones informativas",
       "catalogGroup": "Secciones tipo catálogo",
       "catalogDescription": "Las secciones tipo catálogo cuentan con un sistema de administración que te permite agregar, editar y publicar nuevos contenidos sin desarrollar una página desde cero cada vez.",
       "otherPages": "Otras páginas informativas",
       "otherCatalogs": "Otros catálogos",
-      "blogHint": "Recomendado para trabajar SEO y GEO.",
+      "blogHint": "Recomendado SEO y GEO.",
       "requiredProducts": "Necesario para el funcionamiento de la tienda.",
       "reviewDraft": "Conservamos tus respuestas compatibles. Vuelve a configurar el desarrollo web para revisar la inversión con el nuevo modelo.",
       "pages": {
@@ -1361,14 +1366,14 @@
       "catalogs": {
         "services": "Servicios · listado y página individual",
         "products": "Productos · listado y página individual",
-        "projects": "Proyectos o casos de éxito · listado y página individual",
+        "projects": "Proyectos / casos de éxito · listado y página individual",
         "properties": "Propiedades o desarrollos · listado y página individual",
         "blog": "Blog · listado y página de artículo"
       }
     },
     "marketing": {
       "description": "Cuéntanos qué objetivos te interesa alcanzar. Nuestro equipo podrá orientarte y definir una propuesta de acuerdo con las necesidades de tu empresa.",
-      "optional": "Selecciona los objetivos que te interesan. Esta pregunta es opcional.",
+      "instructions": "Selecciona al menos un objetivo.",
       "needs": "Tus objetivos de Marketing Digital",
       "goals": {
         "leads": "Generar prospectos y oportunidades comerciales.",
@@ -1379,6 +1384,66 @@
         "measurement": "Medir y optimizar mis resultados.",
         "advice": "Necesito asesoría para definir una estrategia."
       }
+    }
+  },
+  "Legal": {
+    "draft": "Borrador sujeto a revisión por Marker.",
+    "updated": "Última actualización del borrador",
+    "privacy": {
+      "title": "Aviso de privacidad",
+      "description": "Borrador sobre el tratamiento de datos personales en el sitio de Marker.",
+      "sections": [
+        {
+          "title": "Responsable y contacto",
+          "body": "Marker es el nombre comercial con el que se presenta este sitio. El domicilio de contacto publicado es Periférico Norte, Calle 11 #306 x 12-A, Santa Gertrudis Copó, C.P. 97305, Mérida, Yucatán, México. La identidad jurídica del responsable y su domicilio para efectos del aviso se confirmarán antes de publicar la versión definitiva."
+        },
+        {
+          "title": "Datos y finalidades primarias",
+          "body": "El formulario de contacto solicita datos de identificación y contacto, ciudad, empresa, servicio de interés, presupuesto y comentarios según corresponda. El cotizador permite configurar una estimación y, cuando el envío está habilitado, solicita correo y admite nombre, empresa y respuestas comerciales opcionales. Estos datos se usan para atender solicitudes, preparar y enviar propuestas y darles seguimiento. Los formularios no requieren datos personales sensibles. Evita incluirlos en campos abiertos."
+        },
+        {
+          "title": "Newsletter y comunicaciones comerciales",
+          "body": "El newsletter solicita el correo y un consentimiento para la suscripción. El cotizador ofrece por separado la opción de autorizar comunicaciones comerciales, inicialmente desmarcada. Solicitar una propuesta no equivale a suscribirse, y puedes recibirla sin aceptar esa finalidad secundaria."
+        },
+        {
+          "title": "Proveedores y conservación",
+          "body": "Resend interviene en el envío de formularios y propuestas cuando está configurado. HubSpot interviene en la suscripción al newsletter cuando está configurado. El sitio integra Google Maps para mostrar la ubicación en Contacto. Quedan pendientes de revisión los contratos y el papel de los proveedores, las transferencias aplicables y los criterios y plazos de conservación. El borrador del cotizador puede guardarse temporalmente en la pestaña sin guardar los datos personales del formulario."
+        },
+        {
+          "title": "Derechos ARCO y revocación",
+          "body": "Puedes solicitar acceso, rectificación, cancelación u oposición al tratamiento de tus datos, limitar usos secundarios o solicitar la revocación del consentimiento. Para orientación inicial, escribe a info@marker.com.mx e indica qué deseas solicitar. El canal formal, la acreditación de identidad y el procedimiento se confirmarán en el aviso definitivo."
+        },
+        {
+          "title": "Cookies, analítica y cambios",
+          "body": "El cotizador utiliza almacenamiento de sesión para conservar el borrador. La carga de Google Tag Manager requiere configuración y autorización de analítica, y permanece desactivada por defecto. El consentimiento comercial no activa la analítica. La versión definitiva indicará el mecanismo para gestionar preferencias y cómo se comunicarán los cambios al aviso."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Términos y condiciones",
+      "description": "Borrador de términos de uso para el sitio y el cotizador de Marker.",
+      "sections": [
+        {
+          "title": "Uso del sitio",
+          "body": "Este sitio presenta los servicios de Marker y permite explorar una estimación de proyecto. La información publicada sirve como referencia para conversar sobre el alcance y las necesidades del proyecto."
+        },
+        {
+          "title": "Estimaciones e impuestos",
+          "body": "Las tarifas se expresan en pesos mexicanos (MXN) antes de IVA, salvo cuando se indique expresamente el total con IVA. Las estimaciones son preliminares y tienen una vigencia de referencia de 30 días naturales. Las partidas pendientes de valoración se confirman por separado."
+        },
+        {
+          "title": "Alcances, plazos y contratación",
+          "body": "Marker y el cliente confirman el alcance, las funcionalidades, la inversión y los plazos en la propuesta comercial o convenio aplicable. Los plazos del cotizador son estimados y dependen del alcance. Usar el cotizador o solicitar el envío de una estimación no constituye una contratación ni una oferta contractual definitiva."
+        },
+        {
+          "title": "Propiedad intelectual y enlaces",
+          "body": "Los textos, imágenes, marcas y otros contenidos pueden estar protegidos por derechos de Marker o de sus respectivos titulares. El acceso al sitio no otorga una licencia de reutilización. Los enlaces externos llevan a sitios sujetos a sus propias condiciones y avisos."
+        },
+        {
+          "title": "Actualizaciones y contacto",
+          "body": "La versión disponible en esta página identifica su fecha de actualización. Para preguntas sobre el sitio, los servicios o una estimación, escribe a info@marker.com.mx."
+        }
+      ]
     }
   }
 }

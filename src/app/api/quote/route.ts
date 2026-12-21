@@ -2,6 +2,8 @@ import { getTranslations } from "next-intl/server";
 import { Resend } from "resend";
 import { createProposalDelivery } from "@/features/marker-quotation/proposalDelivery";
 import { buildProposalMail } from "@/features/marker-quotation/proposalMail";
+import { getQuoteDeliveryConfig } from "@/features/marker-quotation/deliveryConfig";
+
 import { getQuotePrivacyUrl } from "@/features/marker-quotation/quotePrivacy";
 
 export const runtime = "nodejs";
@@ -41,16 +43,14 @@ let delivery: ReturnType<typeof createProposalDelivery> | undefined;
 
 function configuredDelivery() {
   if (delivery) return delivery;
-  const noticeUrl = getQuotePrivacyUrl();
-  const apiKey = process.env.RESEND_API_KEY;
-  const from = process.env.RESEND_FROM_EMAIL;
-  const recipients = process.env.QUOTE_RECEIVER_EMAIL?.split(",").map((email) => email.trim()).filter(Boolean);
-  if (!noticeUrl || !apiKey || !from || !recipients?.length) return undefined;
+  const config = getQuoteDeliveryConfig();
+  if (!config) return undefined;
+  const { apiKey, from, recipients } = config;
 
   const resend = new Resend(apiKey);
   delivery = createProposalDelivery({
     now: () => new Date(),
-    noticeUrl,
+    noticeUrl: getQuotePrivacyUrl,
     async prepare(proposal) {
       const locale = proposal.request.locale;
       const [t, knowledge] = await Promise.all([
