@@ -4,6 +4,7 @@ import "./HorizontalScroll.scss";
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { blurPlaceholder } from "@/app/globals/components/img/blurPlaceholders";
 import { useLocale } from "next-intl";
 import { useGsapCore } from "@/app/globals/lib/gsapClient";
 import { useIsomorphicLayoutEffect } from "@/app/globals/hooks/useIsomorphicLayoutEffect";
@@ -246,6 +247,7 @@ function ProjectHCard({
         <div className="hcard__media">
           <Image
             src={item.thumbnail}
+            {...blurPlaceholder(item.thumbnail)}
             alt={item.client}
             width={900}
             height={700}

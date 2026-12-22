@@ -3,6 +3,7 @@
 
 import "./team-cards.scss";
 import Image from "next/image";
+import { blurPlaceholder } from "@/app/globals/components/img/blurPlaceholders";
 import {useLocale} from "next-intl";
 
 export type TeamCardProps = {
@@ -25,6 +26,7 @@ export default function TeamCard({
         <div className="thumb">
           <Image
             src={thumbnail}
+            {...blurPlaceholder(thumbnail)}
             alt={`${teamName} - ${teamPosition} - Marker Branding`}
             width={960}
             height={1066}

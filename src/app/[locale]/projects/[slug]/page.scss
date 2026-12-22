@@ -391,6 +391,8 @@
       height: auto;
       aspect-ratio: unset;
       object-fit: contain;
+      max-width: calc((1 - var(--stack)) * 60vw + var(--stack) * 100%);
+      margin-inline: auto;
     }
   }
 
@@ -428,7 +430,7 @@
     .project__gallery-row--tall-right {
       grid-template-columns: repeat(2, minmax(0, 1fr));
       grid-template-rows: repeat(2, minmax(0, 1fr));
-      aspect-ratio: 4 / 3;
+      aspect-ratio: 1.8 / 1;
 
       .project__gallery-item {
         position: relative;

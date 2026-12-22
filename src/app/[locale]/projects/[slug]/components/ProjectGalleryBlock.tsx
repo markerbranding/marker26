@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { blurPlaceholder } from "@/app/globals/components/img/blurPlaceholders";
 import type {GalleryBlock} from "@/app/globals/data/projects.data";
 
 type ProjectGalleryBlockProps = {
@@ -37,6 +38,7 @@ export default function ProjectGalleryBlock({
             {isGif ? (
               <Image
                 src={image}
+                {...blurPlaceholder(image)}
                 alt={alt}
                 width={1600}
                 height={900}
@@ -45,13 +47,14 @@ export default function ProjectGalleryBlock({
                 style={{backgroundColor: gifBackground}}
               />
             ) : isPath ? (
-              <Image src={image} alt={alt} fill sizes={sizes} />
+              <Image src={image} {...blurPlaceholder(image)} alt={alt} fill sizes={sizes} quality={82} />
             ) : (
               <Image
                 src={image}
+                {...blurPlaceholder(image)}
                 alt={alt}
-                placeholder={image.blurDataURL ? "blur" : "empty"}
                 sizes={sizes}
+                quality={82}
               />
             )}
           </div>

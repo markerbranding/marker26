@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { blurPlaceholder } from "@/app/globals/components/img/blurPlaceholders";
 import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
 import type { ProjectDiscipline } from "@/app/globals/data/projects.data";
@@ -83,7 +84,7 @@ export default function RelatedProjects({ projects, compact = false }: { project
           <li key={slug}>
             <Link href={`/${locale}/projects/${slug}`} target="_blank" rel="noopener noreferrer" prefetch={false}
               onClick={() => trackProject(slug)} onAuxClick={(event) => { if (event.button === 1) trackProject(slug); }}>
-              <Image src={thumbnail} alt="" width={640} height={400} sizes={compact ? "(max-width: 1024px) 120px, 260px" : "(max-width: 768px) 90vw, 30vw"} />
+              <Image src={thumbnail} {...blurPlaceholder(thumbnail)} alt="" width={640} height={400} sizes={compact ? "(max-width: 1024px) 120px, 260px" : "(max-width: 768px) 90vw, 30vw"} />
               <div>
                 <h3>{client}</h3>
                 <p>{description}</p>

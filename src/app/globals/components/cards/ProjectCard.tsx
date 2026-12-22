@@ -4,6 +4,7 @@
 import "./project-cards.scss";
 import Link from "next/link";
 import Image from "next/image";
+import { blurPlaceholder } from "@/app/globals/components/img/blurPlaceholders";
 import {useLocale} from "next-intl";
 
 export type ProjectCardProps = {
@@ -32,6 +33,7 @@ export default function ProjectCard({
         <div className="project-card__thumb-wrapper">
           <Image
             src={thumbnail}
+            {...blurPlaceholder(thumbnail)}
             alt={client}
             width={990}
             height={900}

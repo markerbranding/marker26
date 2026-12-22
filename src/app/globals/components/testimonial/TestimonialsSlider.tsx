@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import { Splide, SplideSlide } from "@splidejs/react-splide";
 import type { Splide as SplideInstance } from "@splidejs/splide";
 import Image from "next/image";
+import { blurPlaceholder } from "@/app/globals/components/img/blurPlaceholders";
 import { useTranslations } from "next-intl";
 import { testimonials } from "@/app/globals/data/testimonials.data";
 import QuoteImage from "./QuoteImage"
@@ -176,6 +177,7 @@ export default function TestimonialsSlider({
                   <div className="testimonial__card__left col__left">
                     <Image
                       src={item.logo}
+                      {...blurPlaceholder(item.logo)}
                       alt={item.company}
                       width={120}
                       height={40}

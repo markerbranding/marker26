@@ -6,6 +6,7 @@ import {useGsapCore} from "@/app/globals/lib/gsapClient";
 import {useIsomorphicLayoutEffect} from "@/app/globals/hooks/useIsomorphicLayoutEffect";
 import { clients } from "@/app/globals/data/clients.data";
 import Image from "next/image";
+import { blurPlaceholder } from "@/app/globals/components/img/blurPlaceholders";
 
 export default function ClientsHome() {
     const t = useTranslations("Clients");
@@ -55,6 +56,7 @@ export default function ClientsHome() {
                     <li className="card client__card" key={item.key}>
                         <Image
                             src={item.logo}
+                            {...blurPlaceholder(item.logo)}
                             alt={data.company}
                             width={100}
                             height={100}

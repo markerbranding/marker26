@@ -6,6 +6,7 @@ import {useGsapCore} from "@/app/globals/lib/gsapClient";
 import {useIsomorphicLayoutEffect} from "@/app/globals/hooks/useIsomorphicLayoutEffect";
 import AnimatedButton from "@/app/globals/components/buttons/AnimatedButton";
 import Image from "next/image";
+import { blurPlaceholder } from "@/app/globals/components/img/blurPlaceholders";
 import {getServiceBySlug} from "@/app/globals/data/services.data";
 
 export default function HeroServiceWeb() {
@@ -58,10 +59,11 @@ export default function HeroServiceWeb() {
                 {service.heroImage && (
                     <Image
                         src={service.heroImage}
+                        {...blurPlaceholder(service.heroImage)}
                         alt=""
                         width={1920}
                         height={1080}
-                        priority
+                        preload
                     />
                 )}
             </div>

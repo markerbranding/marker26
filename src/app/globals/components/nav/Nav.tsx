@@ -8,6 +8,7 @@ import {usePathname, useRouter} from "next/navigation";
 import Logo from "@/app/globals/components/nav/Logo";
 import Svg from "@/app/globals/components/img/Svg";
 import Image from "next/image";
+import { blurPlaceholder } from "@/app/globals/components/img/blurPlaceholders";
 import AnimatedButton from "@/app/globals/components/buttons/AnimatedButton";
 
 type Locale = "es" | "en";
@@ -208,6 +209,7 @@ export default function Nav() {
               <span className="nav__lang-flag">
                 <Image
                   src={currentLocale.flag}
+                  {...blurPlaceholder(currentLocale.flag)}
                   alt=""
                   width={20}
                   height={20}
@@ -245,6 +247,7 @@ export default function Nav() {
                     <span className="nav__lang-flag">
                       <Image
                         src={option.flag}
+                        {...blurPlaceholder(option.flag)}
                         alt={option.label}
                         width={20}
                         height={20}
@@ -334,6 +337,7 @@ export default function Nav() {
                 <span className="nav__lang-flag">
                   <Image
                     src={currentLocale.flag}
+                    {...blurPlaceholder(currentLocale.flag)}
                     alt={currentLocale.label}
                     width={20}
                     height={20}
@@ -369,6 +373,7 @@ export default function Nav() {
                       <span className="nav__lang-flag">
                         <Image
                           src={option.flag}
+                          {...blurPlaceholder(option.flag)}
                           alt={option.label}
                           width={20}
                           height={20}

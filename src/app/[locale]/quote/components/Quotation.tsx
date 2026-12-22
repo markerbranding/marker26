@@ -2,6 +2,7 @@
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import Image from "next/image";
+import { blurPlaceholder } from "@/app/globals/components/img/blurPlaceholders";
 import { useLocale, useTranslations } from "next-intl";
 import { useLenis } from "@/app/globals/components/lenis/LenisProvider";
 import { categories, complements, services } from "@/features/marker-knowledge/catalog";
@@ -22,6 +23,8 @@ import { quoteMetrics, serviceSelection } from "@/features/marker-quotation/anal
 import { analyticsContext, quoteAnalytics } from "./quoteAnalytics";
 
 import { useQuoteFooterMeasurements } from "./useQuoteFooterMeasurements";
+
+const introImage = "/quote/quote_intro_example_b.jpg";
 
 export default function Quotation({ portfolio, privacyUrl, previewMode }: {
   portfolio: ContextProject[];
@@ -175,7 +178,8 @@ export default function Quotation({ portfolio, privacyUrl, previewMode }: {
           <div className="col__right">
             <Image
               className="quote__intro-image"
-              src="/quote/quote_intro_example_b.jpg"
+              src={introImage}
+              {...blurPlaceholder(introImage)}
               alt=""
               width={800}
               height={800}

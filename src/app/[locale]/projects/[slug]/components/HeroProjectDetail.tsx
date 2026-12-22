@@ -3,6 +3,7 @@
 import {useRef, type CSSProperties, type ReactNode} from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { blurPlaceholder } from "@/app/globals/components/img/blurPlaceholders";
 import {prepareHeroIntro} from "@/app/globals/lib/heroIntro";
 import {useGsapCore} from "@/app/globals/lib/gsapClient";
 import {useIsomorphicLayoutEffect} from "@/app/globals/hooks/useIsomorphicLayoutEffect";
@@ -167,9 +168,11 @@ export default function HeroProjectDetail({
         <Image
           className="project-hero__image" data-hero-intro-item
           src={cover}
+          {...blurPlaceholder(cover)}
           alt={data.coverAlt}
           width={1920}
           height={1080}
+          quality={82}
           preload
           sizes="100vw"
         />

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { blurPlaceholder } from "@/app/globals/components/img/blurPlaceholders";
 import type {ProjectContentBlock} from "@/app/globals/data/projects.data";
 
 type Props = {
@@ -15,14 +16,15 @@ export default function ProjectLogoBlock({block, label}: Props) {
         <video src={media.src} poster={media.poster} aria-label={label} controls playsInline preload="metadata" />
       ) : typeof media.image === "string" ? (
         <div className="project__logo-image">
-          <Image src={media.image} alt={label} fill sizes="100vw" />
+          <Image src={media.image} {...blurPlaceholder(media.image)} alt={label} fill sizes="100vw" />
         </div>
       ) : (
         <Image
           src={media.image}
+          {...blurPlaceholder(media.image)}
           alt={label}
           sizes="100vw"
-          placeholder={media.image.blurDataURL ? "blur" : "empty"}
+          quality={82}
         />
       )}
     </div>
