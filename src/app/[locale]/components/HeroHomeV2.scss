@@ -51,7 +51,7 @@
                         margin-bottom: clamp(1.5rem, 3vh, 3rem);
                     }
                     .btn__wrapper{
-                        .btn{
+                        .btn:first-child{
                             .icon__wrapper{
                                 svg{
                                     transform: scale(0.2) rotate(-270deg);
@@ -87,6 +87,11 @@
                     line-height: 1.2;
                     color: var(--color-primary);
                     will-change: opacity, filter, transform;
+                }
+                .btn__wrapper{
+                    margin-top: 0;
+                    gap: calc((1 - var(--stack)) * 2rem + var(--stack) * 1rem);
+                    
                 }
             }
             .col__right {

@@ -1,8 +1,12 @@
 import "./page.scss";
+import Image from "next/image";
+import Link from "next/link";
+import {blurPlaceholder} from "@/app/globals/components/img/blurPlaceholders";
+import {localizedAlternates} from "@/app/globals/lib/localizedMetadata";
 import {notFound} from "next/navigation";
 import {getTranslations} from "next-intl/server";
 import PageBackgroundSetter from "@/app/globals/components/background/PageBackgroundSetter";
-import {getAllSlugs, getProjectBySlug} from "@/app/globals/data/projects.data";
+import {getAllSlugs, getNextProject, getProjectBySlug} from "@/app/globals/data/projects.data";
 import HeroProjectDetail from "./components/HeroProjectDetail";
 import ProjectAbout from "./components/ProjectAbout";
 import ProjectContentBlocks from "./components/ProjectContentBlocks";
@@ -20,6 +24,7 @@ type ProjectCopy = {
   title?: string;
   client: string;
   description?: string;
+  cardDescription?: string;
   sector: string;
   challenge?: string[];
   solution?: string[];
@@ -57,7 +62,8 @@ export async function generateMetadata({params}: PageProps) {
 
   return {
     title: data.metaTitle ?? data.title ?? data.client,
-    description: data.metaDescription ?? data.description,
+    description: data.metaDescription ?? data.cardDescription ?? data.description,
+    alternates: localizedAlternates(locale, `/projects/${slug}`),
   };
 }
 
@@ -75,6 +81,8 @@ export default async function ProjectDetailPage({params}: PageProps) {
   });
 
   const data = t.raw(slug) as ProjectCopy;
+  const next = getNextProject(slug);
+  const nextCopy = next ? t.raw(next.slug) as ProjectCopy : undefined;
   const year = new Date(project.createdAt).getUTCFullYear();
 
   const sectionLabel = t("section");
@@ -86,6 +94,7 @@ export default async function ProjectDetailPage({params}: PageProps) {
 
       <HeroProjectDetail
         locale={locale}
+        projectColor={project.color}
         projectColor2={project.color2}
         cover={project.cover}
         data={{
@@ -126,6 +135,33 @@ export default async function ProjectDetailPage({params}: PageProps) {
         projectTitle={data.client}
         gifBackground={project.bgColorGif}
       />
+      {next && nextCopy && (
+        <section className="project-next">
+          <Link className="project-next__link" href={`/${locale}/projects/${next.slug}`}>
+            <span className="project-next__label">{t("nextProject")}</span>
+            <h2>{nextCopy.client}</h2>
+            {(nextCopy.cardDescription || nextCopy.description) && (
+              <p>{nextCopy.cardDescription ?? nextCopy.description}</p>
+            )}
+            <ul className="project-next__disciplines" role="list">
+              <li>{nextCopy.category}</li>
+              {next.disciplineKeys?.map((key) => <li key={key}>{t(`disciplineLabels.${key}`)}</li>)}
+            </ul>
+            <div className="project-next__cover">
+              <Image
+                src={next.cover}
+                {...blurPlaceholder(next.cover)}
+                alt=""
+                width={1920}
+                height={1080}
+                quality={82}
+                sizes="100vw"
+              />
+            </div>
+            
+          </Link>
+        </section>
+      )}
     </main>
   );
 }

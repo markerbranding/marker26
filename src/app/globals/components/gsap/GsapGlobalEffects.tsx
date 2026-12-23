@@ -19,6 +19,7 @@ const BATCH_SELECTORS = [
 ];
 
 const CARD_SELECTOR = ".fadeCards .card";
+const OPACITY_CARD_SELECTOR = ".fadeCardsB .card";
 
 export default function GsapGlobalEffects() {
   const { gsap, ScrollTrigger } = useGsapCore();
@@ -27,17 +28,37 @@ export default function GsapGlobalEffects() {
   useEffect(() => {
     if (typeof window === "undefined") return;
 
-    let ctx: any = null;
+    let ctx: ReturnType<typeof gsap.context> | null = null;
+    let refreshFrame = 0;
+    const scheduleRefresh = () => {
+      if (refreshFrame) return;
+      refreshFrame = requestAnimationFrame(() => {
+        refreshFrame = 0;
+        ScrollTrigger.refresh();
+      });
+    };
+
+    const project = document.getElementById("ProjectDetail");
+    const observer = project ? new ResizeObserver(scheduleRefresh) : undefined;
+    if (project) {
+      observer?.observe(project);
+      project.addEventListener("load", scheduleRefresh, true);
+    }
 
     const init = () => {
 
       if (ctx) ctx.revert();
 
       ctx = gsap.context(() => {
-        const cards = gsap.utils.toArray<HTMLElement>(CARD_SELECTOR);
+        const opacityCards = gsap.utils.toArray<HTMLElement>(OPACITY_CARD_SELECTOR);
+        const animatedCards = new Set(opacityCards);
+        const movingCards = gsap.utils.toArray<HTMLElement>(CARD_SELECTOR).filter((card) => !animatedCards.has(card));
 
-        if (cards.length) {
-          gsap.set(cards, { opacity: 0, y: 50 });
+        for (const [cards, moves] of [[movingCards, true], [opacityCards, false]] as const) {
+          if (!cards.length) continue;
+          const show = moves ? { opacity: 1, y: 0 } : { opacity: 1 };
+          const hide = moves ? { opacity: 0, y: 50 } : { opacity: 0 };
+          gsap.set(cards, hide);
 
           ScrollTrigger.batch(cards, {
             start: "top 85%",
@@ -45,8 +66,7 @@ export default function GsapGlobalEffects() {
             once: false,
             onEnter: (batch) =>
               gsap.to(batch, {
-                opacity: 1,
-                y: 0,
+                ...show,
                 duration: 0.7,
                 ease: "power3.out",
                 stagger: 0.08,
@@ -54,8 +74,7 @@ export default function GsapGlobalEffects() {
               }),
             onEnterBack: (batch) =>
               gsap.to(batch, {
-                opacity: 1,
-                y: 0,
+                ...show,
                 duration: 0.7,
                 ease: "power3.out",
                 stagger: 0.06,
@@ -63,8 +82,7 @@ export default function GsapGlobalEffects() {
               }),
             onLeaveBack: (batch) =>
               gsap.to(batch, {
-                opacity: 0,
-                y: 50,
+                ...hide,
                 duration: 0.5,
                 ease: "power3.out",
                 overwrite: true,
@@ -74,7 +92,7 @@ export default function GsapGlobalEffects() {
 
         const elements = BATCH_SELECTORS
           .flatMap((sel) => gsap.utils.toArray<HTMLElement>(sel))
-          .filter((el) => el && !el.closest(CARD_SELECTOR)); // ✅ evita conflicto
+          .filter((el) => el && !el.closest(`${CARD_SELECTOR}, ${OPACITY_CARD_SELECTOR}`));
 
         if (elements.length) {
           gsap.set(elements, { opacity: 0, y: 50 });
@@ -113,7 +131,7 @@ export default function GsapGlobalEffects() {
         }
 
         // refresca después del render + triggers
-        requestAnimationFrame(() => ScrollTrigger.refresh());
+        scheduleRefresh();
       });
 
     };
@@ -127,6 +145,9 @@ export default function GsapGlobalEffects() {
     return () => {
       window.removeEventListener("gsap:component-ready", init);
       clearTimeout(timer);
+      observer?.disconnect();
+      project?.removeEventListener("load", scheduleRefresh, true);
+      if (refreshFrame) cancelAnimationFrame(refreshFrame);
       if (ctx) ctx.revert();
     };
   }, [gsap, ScrollTrigger, pathname]);

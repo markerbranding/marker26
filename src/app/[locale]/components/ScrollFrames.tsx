@@ -229,7 +229,7 @@ export default function ScrollFrames({
     <section className={`section__services ${className}`}>
       <div className="column__2" ref={containerRef}>
         <div className="col__left scroll-video__services" ref={leftRef}>
-          <div className="services__list fadeCards">
+          <div className="services__list fadeCardsB">
             <article className="service-card service-card-title card">
               <div className="card__data">
                 <span className="prefix">{tServices("sectionTitle")}</span>

@@ -1,7 +1,6 @@
 "use client";
 
 import {FormEvent, useState} from "react";
-import Link from "next/link";
 import {useLocale, useTranslations} from "next-intl";
 import Svg from "@/app/globals/components/img/Svg";
 
@@ -20,7 +19,6 @@ export default function NewsletterForm({
 }: Props) {
   const t = useTranslations("Newsletter");
   const locale = useLocale();
-  const legal = useTranslations("Legal");
 
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<Status>("idle");
@@ -218,9 +216,6 @@ export default function NewsletterForm({
           {t("consent")}
         </span>
       </label>
-      <Link href={`/${locale}/legal/privacy`} target="_blank" rel="noopener noreferrer">
-        {legal("privacy.title")}
-      </Link>
 
       <div
         className="newsletter-form__feedback"

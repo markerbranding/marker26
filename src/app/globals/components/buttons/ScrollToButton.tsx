@@ -6,14 +6,16 @@ import AnimatedButton from "./AnimatedButton";
 type Props = {
   label: string;
   targetId: string;
+  className?: string;
 };
 
-export default function ScrollToButton({label, targetId}: Props) {
+export default function ScrollToButton({label, targetId, className}: Props) {
   const lenis = useLenis();
 
   return (
     <AnimatedButton
       label={label}
+      className={className}
       href={`#${targetId}`}
       onClick={(event) => {
         if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;

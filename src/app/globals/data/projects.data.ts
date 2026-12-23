@@ -121,13 +121,24 @@ import fitpadel10b from "@public/projects/fitpadel/fitpadel_instagram_b.jpg";
 import fitpadel11 from "@public/projects/fitpadel/fitpadel_web.jpg";
 import fitpadel12 from "@public/projects/fitpadel/fitpadel_fachada.jpg";
 
+// EJE CENTRAL
+import eje1a from "@public/projects/eje-central/eje_concepto1.svg";
+import eje1b from "@public/projects/eje-central/eje_concepto2.svg";
+import eje1c from "@public/projects/eje-central/eje_concepto3.svg";
+import eje2 from "@public/projects/eje-central/eje_central_logo_bordado.jpg";
+import eje3 from "@public/projects/eje-central/eje_central_gorra.jpg";
+import eje4 from "@public/projects/eje-central/eje_central_piedra_logo.jpg";
+
 // FOTOIDEAS
-import fotoideas1 from "@public/projects/fotoideas/fotoideas_logo_proceso.svg";
+import fotoideas1a from "@public/projects/fotoideas/fotoideas_concepto1.svg";
+import fotoideas1b from "@public/projects/fotoideas/fotoideas_concepto2.svg";
+import fotoideas1c from "@public/projects/fotoideas/fotoideas_concepto3.svg";
 import fotoideas3 from "@public/projects/fotoideas/fotoideas_logo_impreso.jpg";
 import fotoideas4 from "@public/projects/fotoideas/fotoideas_redes.jpg";
 import fotoideas5 from "@public/projects/fotoideas/fotoideas_mapa.jpg";
 import fotoideas6 from "@public/projects/fotoideas/fotoideas_bolso.jpg";
 import fotoideas7 from "@public/projects/fotoideas/fotoideas_logo_muro.jpg";
+import fotoideas8 from "@public/projects/fotoideas/fotoideas_app.jpg";
 
 // GRANDMARINA
 import grandmarina2 from "@public/projects/grandmarina/grandmarina_logo.svg";
@@ -141,8 +152,22 @@ import grandmarina9a from "@public/projects/grandmarina/grandmarina_poster.jpg";
 import grandmarina9b from "@public/projects/grandmarina/grandmarina_poster_b.jpg";
 import grandmarina10 from "@public/projects/grandmarina/grandmarina_web.jpg";
 
+// BARREIRO
+import barreiro1a from "@public/projects/barreiro/barreiro_concepto1.svg";
+import barreiro1b from "@public/projects/barreiro/barreiro_concepto2.svg";
+import barreiro1c from "@public/projects/barreiro/barreiro_concepto3.svg";
+import barreiro2a from "@public/projects/barreiro/barreiro_bordado.jpg";
+import barreiro2b from "@public/projects/barreiro/barreiro_moto_repartidor.jpg";
+import barreiro3 from "@public/projects/barreiro/barreiro_membrete_sobres.jpg";
+import barreiro4 from "@public/projects/barreiro/barreiro_tarjetas_sobres.jpg";
+import barreiro5a from "@public/projects/barreiro/barreiro_camisa_l.jpg";
+import barreiro5b from "@public/projects/barreiro/barreiro_camisa_r.jpg";
+import barreiro6a from "@public/projects/barreiro/barreiro_gorra_l.jpg";
+import barreiro6b from "@public/projects/barreiro/barreiro_gorra_r.jpg";
+import barreiro7 from "@public/projects/barreiro/barreiro_logo_fachada.jpg";
 
-// Haustiere
+
+// HAUSTIERE
 import haustiere1a from "@public/projects/haustiere/haustiere_concepto1.svg";
 import haustiere1b from "@public/projects/haustiere/haustiere_concepto2.svg";
 import haustiere1c from "@public/projects/haustiere/haustiere_concepto3.svg";
@@ -155,9 +180,9 @@ import haustiere8 from "@public/projects/haustiere/hasutiere_almohadilla.jpg";
 import haustiere9 from "@public/projects/haustiere/hasutiere_pines.jpg";
 import haustiere10 from "@public/projects/haustiere/haustiere_taza.jpg";
 
-// iotam
+// IOTAM
 
-// linmex
+// LINMEX
 import linmex2a from "@public/projects/linmex/linmex_concepto1.svg";
 import linmex2b from "@public/projects/linmex/linmex_concepto2.svg";
 import linmex2c from "@public/projects/linmex/linmex_concepto3.svg";
@@ -178,12 +203,11 @@ import linmex15 from "@public/projects/linmex/linmex_instagram.jpg";
 import linmex16 from "@public/projects/linmex/linmex_web.jpg";
 
 
-// nervo
+// NERVO
 import nervo1a from "@public/projects/nervo/nervo_concepto1.svg";
 import nervo1b from "@public/projects/nervo/nervo_concepto2.svg";
 import nervo1c from "@public/projects/nervo/nervo_concepto3.svg";
 import nervo2 from "@public/projects/nervo/nervo_logo.svg";
-import nervo3 from "@public/projects/nervo/nervo_bordado.jpg";
 import nervo4 from "@public/projects/nervo/nervo_membrete_tarjeta_agenda.jpg";
 import nervo5 from "@public/projects/nervo/nervo_tarjetas.jpg";
 import nervo6 from "@public/projects/nervo/nervo_gorra.jpg";
@@ -193,6 +217,57 @@ import nervo8 from "@public/projects/nervo/nervo_taza.jpg";
 import nervo9 from "@public/projects/nervo/nervo_logo_fachada.jpg";
 import nervo10 from "@public/projects/nervo/nervo_vehiculo.jpg";
 
+// CAMALEONES
+import camaleones1a from "@public/projects/camaleones/camaleones_concepto1.svg";
+import camaleones1b from "@public/projects/camaleones/camaleones_concepto2.svg";
+import camaleones1c from "@public/projects/camaleones/camaleones_concepto3.svg";
+import camaleones2 from "@public/projects/camaleones/camaleones_logo_impreso.jpg";
+import camaleones3 from "@public/projects/camaleones/camaleones_membrete.jpg";
+import camaleones4 from "@public/projects/camaleones/camaleones_tarjeta.jpg";
+import camaleones5 from "@public/projects/camaleones/camaleones_botella.jpg";
+import camaleones6 from "@public/projects/camaleones/camaleones_sabores_maltas.jpg";
+import camaleones7a from "@public/projects/camaleones/camaleones_sello_impreso.jpg";
+import camaleones7b from "@public/projects/camaleones/camaleones_tarro_servido.jpg";
+import camaleones8 from "@public/projects/camaleones/camaleones_vaso_servido.jpg";
+import camaleones9 from "@public/projects/camaleones/camaleones_session_ipa.jpg";
+import camaleones10 from "@public/projects/camaleones/camaleones_corcholatas.jpg";
+import camaleones11 from "@public/projects/camaleones/camaleones_playera.jpg";
+
+// CONCEPTO
+import concepto1a from "@public/projects/concepto/concepto_concepto1.svg";
+import concepto1b from "@public/projects/concepto/concepto_concepto2.svg";
+import concepto1c from "@public/projects/concepto/concepto_concepto3.svg";
+import concepto2a from "@public/projects/concepto/concepto_logo_impreso.jpg";
+import concepto2b from "@public/projects/concepto/concepto_pin.jpg";
+import concepto3 from "@public/projects/concepto/concepto_tarjetas.jpg";
+import concepto4 from "@public/projects/concepto/concepto_membretes_tarjetas_sobres.jpg";
+import concepto5 from "@public/projects/concepto/concepto_unfiromes_polo.jpg";
+import concepto6 from "@public/projects/concepto/concepto_sombrilla.jpg";
+import concepto7a from "@public/projects/concepto/concepto_uniforme_oscuro_l.jpg";
+import concepto7b from "@public/projects/concepto/concepto_uniforme_oscuro_r.jpg";
+import concepto8a from "@public/projects/concepto/concepto_uniforme_claro_l.jpg";
+import concepto8b from "@public/projects/concepto/concepto_uniforme_claro_r.jpg";
+import concepto9a from "@public/projects/concepto/concepto_web_l.jpg";
+import concepto9b from "@public/projects/concepto/concepto_web_r.jpg";
+import concepto10 from "@public/projects/concepto/concepto_web.jpg";
+import concepto11 from "@public/projects/concepto/concepto_vehiculos.jpg";
+
+// BROSWELD
+import brosweld1a from "@public/projects/brosweld/brosweld_concepto1.svg";
+import brosweld1b from "@public/projects/brosweld/brosweld_concepto2.svg";
+import brosweld1c from "@public/projects/brosweld/brosweld_concepto3.svg";
+import brosweld4 from "@public/projects/brosweld/brosweld_tarjetas.jpg";
+import brosweld5 from "@public/projects/brosweld/brosweld_membretes_tarjetas.jpg";
+import brosweld6 from "@public/projects/brosweld/brosweld_carpeta_membretes_plumas.jpg";
+import brosweld7a from "@public/projects/brosweld/brosweld_oxford_l.jpg";
+import brosweld7b from "@public/projects/brosweld/brosweld_oxford_r.jpg";
+import brosweld8a from "@public/projects/brosweld/brosweld_polo_l.jpg";
+import brosweld8b from "@public/projects/brosweld/brosweld_polo_r.jpg";
+import brosweld9a from "@public/projects/brosweld/brosweld_operativo_l.jpg";
+import brosweld9b from "@public/projects/brosweld/brosweld_operativo_r.jpg";
+import brosweld10 from "@public/projects/brosweld/brosweld_app.jpg";
+import brosweld11 from "@public/projects/brosweld/brosweld_rotulos_vehiculo.jpg";
+import brosweld12 from "@public/projects/brosweld/brosweld_imagotipo_metal.jpg";
 
 
 
@@ -317,10 +392,10 @@ export const projects: ProjectBase[] = [
       },
       {
         type: "logo",
-        background: "#ffffff",
+        background: "#F2F2F2",
         media: {
           type: "image",
-          image: "/projects/ravelos/ravelos_logo.gif"
+          image: "/projects/ravelos/ravelos_logo.svg"
         }
       },
       {
@@ -625,7 +700,7 @@ export const projects: ProjectBase[] = [
   {
     slug: "fotoideas",
     color: "#111b33",
-    color2: "#ff2a6f",
+    color2: "#fc284f",
     bgColorGif: "#ffffff",
     navMode: "dark",
     thumbnail: "/projects/fotoideas/thumb.jpg",
@@ -635,25 +710,24 @@ export const projects: ProjectBase[] = [
       {
         type: "concepts",
         items: [
-          { key: "photography", image: fotoideas1 },
-          { key: "digital-platform", image: fotoideas1 },
-          { key: "location", image: fotoideas1 }
+          { key: "photography", image: fotoideas1a },
+          { key: "digital-platform", image: fotoideas1b },
+          { key: "location", image: fotoideas1c }
         ]
       },
       {
         type: "logo",
-        background: "#ffffff",
+        background: "#F2F2F2",
         media: {
           type: "image",
-          image: "/projects/fotoideas/fotoideas_logo.gif"
+          image: "/projects/fotoideas/fotoideas_logo.svg"
         }
       },
       { type: "editorial", key: "identity", layout: "text" },
-      { type: "gallery", layout: "full", images: [fotoideas3] },
+      { type: "gallery", layout: "two", images: [fotoideas3, fotoideas5] },
       { type: "gallery", layout: "full", images: [fotoideas4] },
-      { type: "gallery", layout: "full", images: [fotoideas5] },
+      { type: "gallery", layout: "two", images: [fotoideas7, fotoideas8] },
       { type: "gallery", layout: "full", images: [fotoideas6] },
-      { type: "gallery", layout: "full", images: [fotoideas7] }
     ],
     categoryKey: "branding",
     disciplineKeys: ["logo-design", "visual-identity"],
@@ -717,10 +791,10 @@ export const projects: ProjectBase[] = [
       },
       {
         type: "logo",
-        background: "#ffffff",
+        background: "#F2F2F2",
         media: {
           type: "image",
-          image: "/projects/haustiere/haustiere_logo.gif"
+          image: "/projects/haustiere/haustiere_logo.svg"
         }
       },
       { type: "editorial", key: "identity", layout: "text" },
@@ -739,6 +813,241 @@ export const projects: ProjectBase[] = [
     featuredInHome: false,
     homeOrder: 1
   },
+  {
+    slug: "brosweld",
+    color: "#273037",
+    color2: "#28b791",
+    bgColorGif: "#fff",
+    navMode: "dark",
+    thumbnail: "/projects/brosweld/thumb.jpg",
+    cover: "/projects/brosweld/brosweld_chaleco.jpg",
+    blocks: [
+      { type: "editorial", key: "concept", layout: "text" },
+      {
+        type: "concepts",
+        items: [
+          { key: "heart", image: brosweld1a },
+          { key: "pet", image: brosweld1b },
+          { key: "affection", image: brosweld1c }
+        ]
+      },
+      {
+        type: "logo",
+        background: "#F2F2F2",
+        media: {
+          type: "image",
+          image: "/projects/brosweld/brosweld_logo.svg"
+        }
+      },
+      { type: "editorial", key: "identity", layout: "text" },
+      { type: "gallery", layout: "full", images: [brosweld4] },
+      { type: "gallery", layout: "full", images: [brosweld5] },
+      
+      { type: "gallery", layout: "two", images: [brosweld7a, brosweld7b] },
+      { type: "gallery", layout: "full", images: [brosweld6] },
+      { type: "gallery", layout: "two", images: [brosweld8a, brosweld8b] },
+      { type: "gallery", layout: "full", images: [brosweld12] },
+      { type: "gallery", layout: "two", images: [brosweld9a, brosweld9b] },
+      { type: "gallery", layout: "full", images: [brosweld10] },
+      { type: "gallery", layout: "full", images: [brosweld11] },
+      
+    ],
+    categoryKey: "branding",
+    disciplineKeys: ["logo-design", "visual-identity"],
+    sectorKey: "industrial",
+    createdAt: "2019-11-01",
+    featuredInGrid: false,
+    featuredInHome: false,
+    homeOrder: 1
+  },
+
+  {
+    slug: "camaleones",
+    color: "#26221d",
+    color2: "#b26d09",
+    bgColorGif: "#fff",
+    navMode: "dark",
+    thumbnail: "/projects/camaleones/thumb.jpg",
+    cover: "/projects/camaleones/camaleones_fuente_servidor.jpg",
+    blocks: [
+      { type: "editorial", key: "concept", layout: "text" },
+      {
+        type: "concepts",
+        items: [
+          { key: "camaleon", image: camaleones1a },
+          { key: "retro", image: camaleones1b },
+          { key: "ornamento", image: camaleones1c }
+        ]
+      },
+      {
+        type: "logo",
+        background: "#1E1C1A",
+        media: {
+          type: "image",
+          image: "/projects/camaleones/camaleones_logo.svg"
+        }
+      },
+      { type: "editorial", key: "identity", layout: "text" },
+      { type: "gallery", layout: "full", images: [camaleones2] },
+      { type: "gallery", layout: "full", images: [camaleones4] },
+      { type: "gallery", layout: "full", images: [camaleones3] },
+      
+      { type: "gallery", layout: "full", images: [camaleones5] },
+      { type: "gallery", layout: "full", images: [camaleones6] },
+      { type: "gallery", layout: "two", images: [camaleones7a, camaleones7b] },
+      { type: "gallery", layout: "full", images: [camaleones8] },
+      { type: "gallery", layout: "full", images: [camaleones9] },
+      { type: "gallery", layout: "full", images: [camaleones10] },
+      { type: "gallery", layout: "full", images: [camaleones11] },
+      
+    ],
+    categoryKey: "branding",
+    disciplineKeys: ["logo-design", "visual-identity"],
+    sectorKey: "cervecero",
+    createdAt: "2021-02-26",
+    featuredInGrid: false,
+    featuredInHome: false,
+    homeOrder: 1
+  },
+
+  {
+    slug: "concepto",
+    color: "#161e24",
+    color2: "#A16A38",
+    bgColorGif: "#fff",
+    navMode: "dark",
+    thumbnail: "/projects/concepto/thumb.jpg",
+    cover: "/projects/concepto/concepto_oficinas.jpg",
+    blocks: [
+      { type: "editorial", key: "concept", layout: "text" },
+      {
+        type: "concepts",
+        items: [
+          { key: "idea", image: concepto1a },
+          { key: "realidad", image: concepto1b },
+          { key: "direccion", image: concepto1c }
+        ]
+      },
+      {
+        type: "logo",
+        background: "#F2F2F2",
+        media: {
+          type: "image",
+          image: "/projects/concepto/concepto_logo.svg"
+        }
+      },
+      { type: "editorial", key: "identity", layout: "text" },
+      { type: "gallery", layout: "two", images: [concepto2a, concepto2b] },
+      { type: "gallery", layout: "full", images: [concepto3] },
+      { type: "gallery", layout: "full", images: [concepto4] },
+      { type: "gallery", layout: "full", images: [concepto5] },
+      
+      { type: "gallery", layout: "two", images: [concepto7a, concepto7b] },
+      { type: "gallery", layout: "two", images: [concepto8a, concepto8b] },
+      { type: "gallery", layout: "full", images: [concepto6] },
+      { type: "gallery", layout: "two", images: [concepto9a, concepto9b] },
+      { type: "gallery", layout: "full", images: [concepto10] },
+      { type: "gallery", layout: "full", images: [concepto11] },
+      
+    ],
+    categoryKey: "branding",
+    disciplineKeys: ["logo-design", "visual-identity"],
+    sectorKey: "real-estate",
+    createdAt: "2021-02-26",
+    featuredInGrid: false,
+    featuredInHome: false,
+    homeOrder: 1
+  },
+
+  {
+    slug: "barreiro",
+    color: "#001c4c",
+    color2: "#FF8030",
+    bgColorGif: "#fff",
+    navMode: "dark",
+    thumbnail: "/projects/barreiro/thumb.jpg",
+    cover: "/projects/barreiro/barreiro_logo_fachada.jpg",
+    blocks: [
+      { type: "editorial", key: "concept", layout: "text" },
+      {
+        type: "concepts",
+        items: [
+          { key: "tuerca", image: barreiro1a },
+          { key: "direccion", image: barreiro1b },
+          { key: "domicilio", image: barreiro1c }
+        ]
+      },
+      {
+        type: "logo",
+        background: "#F2F2F2",
+        media: {
+          type: "image",
+          image: "/projects/barreiro/barreiro_logo.svg"
+        }
+      },
+      { type: "editorial", key: "identity", layout: "text" },
+      { type: "gallery", layout: "two", images: [barreiro2a, barreiro2b] },
+      { type: "gallery", layout: "full", images: [barreiro3] },
+      { type: "gallery", layout: "full", images: [barreiro4] },
+      { type: "gallery", layout: "two", images: [barreiro5a, barreiro5b] },
+      { type: "gallery", layout: "two", images: [barreiro6a, barreiro6b] },
+      
+    ],
+    categoryKey: "branding",
+    disciplineKeys: ["logo-design", "visual-identity"],
+    sectorKey: "ferreteria",
+    createdAt: "2021-11-29",
+    featuredInGrid: false,
+    featuredInHome: false,
+    homeOrder: 1
+  },
+
+  {
+    slug: "eje-central",
+    color: "#272727",
+    color2: "#DD3E26",
+    bgColorGif: "#fff",
+    navMode: "dark",
+    thumbnail: "/projects/eje-central/thumb.jpg",
+    cover: "/projects/eje-central/eje_central_tarjeta.jpg",
+    blocks: [
+      { type: "editorial", key: "concept", layout: "text" },
+      {
+        type: "concepts",
+        items: [
+          { key: "proyeccion", image: eje1a },
+          { key: "edificacion", image: eje1b },
+          { key: "iniciales", image: eje1c }
+        ]
+      },
+      {
+        type: "logo",
+        background: "#161616",
+        media: {
+          type: "image",
+          image: "/projects/eje-central/eje_central_logo.svg"
+        }
+      },
+      { type: "editorial", key: "identity", layout: "text" },
+      { type: "gallery", layout: "full", images: [eje2] },
+      { type: "gallery", layout: "full", images: [eje3] },
+      { type: "gallery", layout: "full", images: [eje4] }
+      
+    ],
+    categoryKey: "branding",
+    disciplineKeys: ["logo-design", "visual-identity"],
+    sectorKey: "arquitectura",
+    createdAt: "2024-01-26",
+    featuredInGrid: false,
+    featuredInHome: false,
+    homeOrder: 1
+  },
+
+  /*
+
+
+
+  */
 
 
 
@@ -792,6 +1101,15 @@ export const projects: ProjectBase[] = [
 
 export function getProjectBySlug(slug: string) {
   return projects.find((p) => p.slug === slug) ?? null;
+}
+
+const projectsByDate = [...projects].sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+
+export function getNextProject(slug: string) {
+  const index = projectsByDate.findIndex((project) => project.slug === slug);
+  return index < 0 || projectsByDate.length < 2
+    ? undefined
+    : projectsByDate[(index + 1) % projectsByDate.length];
 }
 
 export function getAllSlugs() {

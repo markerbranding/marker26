@@ -1,3 +1,4 @@
+import {pageMetadata} from "@/app/globals/lib/localizedMetadata";
 import "./page.scss";
 import HubspotForm from "@/app/globals/components/forms/HubspotForm";
 import PageBackgroundSetter from "@/app/globals/components/background/PageBackgroundSetter";
@@ -6,6 +7,8 @@ import {useTranslations} from "next-intl";
 import GoogleMap from "@/app/globals/components/map/GoogleMap";
 import Accordion, { type AccordionItem } from "@/app/globals/components/accordion/Accordion";
 import ContactForm from "@/app/globals/components/forms/ContactForm";
+
+export const generateMetadata = pageMetadata("contact", "/contact");
 
 export default function ContactPageSection() {
 
@@ -18,7 +21,7 @@ export default function ContactPageSection() {
       <PageBackgroundSetter color="var(--color-initial)" navMode="light" />
       <HeroContact />
 
-      <section className="section__form">
+      <section id="section__form" className="section__form">
         <div className="column__2">
           <div className="col__left">
             <div className="content__wrapper">

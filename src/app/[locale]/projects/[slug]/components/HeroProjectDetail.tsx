@@ -11,6 +11,7 @@ import {useIsomorphicLayoutEffect} from "@/app/globals/hooks/useIsomorphicLayout
 type ProjectHeroProps = {
   locale: string;
   projectColor2: string;
+  projectColor: string;
   cover: string;
   data: {
     category: string;
@@ -37,6 +38,7 @@ type ProjectHeroProps = {
 export default function HeroProjectDetail({
   locale,
   projectColor2,
+  projectColor,
   cover,
   data,
   labels,
@@ -105,7 +107,7 @@ export default function HeroProjectDetail({
   return (
     <section
       className={editorial ? "section__hero section__hero--editorial" : "section__hero"}
-      style={{"--project-underline-color": projectColor2} as CSSProperties}
+      style={{"--project-underline-color": projectColor2, "--project-overline-color": projectColor} as CSSProperties}
       ref={rootRef}
       data-hero-intro="all"
     >

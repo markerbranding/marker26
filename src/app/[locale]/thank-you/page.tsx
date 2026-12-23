@@ -1,9 +1,12 @@
+import {pageMetadata} from "@/app/globals/lib/localizedMetadata";
 import {getTranslations} from "next-intl/server";
 import Link from "next/link";
 
 type PageProps = {
   params: Promise<{ locale: string }>;
 };
+
+export const generateMetadata = pageMetadata("thankYou", "/thank-you");
 
 export default async function ThankYouPage({params}: PageProps) {
   const {locale} = await params;

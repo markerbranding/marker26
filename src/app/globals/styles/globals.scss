@@ -396,6 +396,22 @@ body.dark{
       }
     }
   }
+  .project-next__label{
+    color: var(--color-white);
+  }
+  .project-next__disciplines{
+    li{
+      color: var(--color-white) !important;
+      background-color: #00000048 !important;
+    }
+  }
+  .project-next {
+    .project-next__link {
+      &:hover{
+        background-color: #ffffff16 !important;
+      }
+    }
+  }
 }
 
 .splide{

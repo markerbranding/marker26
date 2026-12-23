@@ -1,4 +1,30 @@
 {
+  "Seo": {
+    "home": {
+      "title": "Marker | Branding, web development and digital marketing agency",
+      "description": "An agency in Mérida, Mexico. We bring together brand strategy, visual identity, web development and digital marketing."
+    },
+    "about": {
+      "title": "About us | Marker",
+      "description": "Meet Marker’s multidisciplinary team and learn how we build brands, websites and communication strategies."
+    },
+    "projects": {
+      "title": "Branding and web development projects | Marker",
+      "description": "Explore Marker’s portfolio of brand strategy, visual identity, web development and communication projects."
+    },
+    "contact": {
+      "title": "Contact | Marker",
+      "description": "Get in touch with Marker to discuss your branding, web development or digital marketing project."
+    },
+    "web": {
+      "title": "Custom web development | Marker",
+      "description": "We design and develop custom websites, from landing pages to corporate websites and online stores."
+    },
+    "thankYou": {
+      "title": "Thank you for contacting us | Marker",
+      "description": "Confirmation that Marker received your message."
+    }
+  },
   "Nav": {
     "home": "Home",
     "projects": "Projects",
@@ -294,6 +320,7 @@
     "titleChallenge": "Qué necesitaba resolverse",
     "titleSolution": "Proceso creativo",
     "aboutProjectLabel": "About the project",
+    "nextProject": "Next project",
     "projectSector": "Sector",
     "projectDisciplines": "Disciplines",
     "projectYear": "Year",
@@ -315,7 +342,7 @@
       "category": "Branding",
       "sector": "Industrial",
       "client": "Suhissa",
-      "cardDescription": "Rebranding para una empresa del sector tecnológico hidráulico",
+      "cardDescription": "Rebranding for a hydraulic technology company",
       "disciplines": [
         "Brand strategy",
         "Logo redesign",
@@ -347,7 +374,7 @@
       "category": "Branding",
       "sector": "Restaurante",
       "client": "Ravelos",
-      "cardDescription": "Rebranding para una empresa del sector restaurantero",
+      "cardDescription": "A new visual identity for a restaurant specializing in Michoacán-style carnitas",
       "title": "Rediseño de identidad de marca para restaurante Ravelos",
       "description": "Ravelo’s es un restaurante de carnitas michoacanas ubicado en Mérida, Yucatán. Fue fundada en el año 2005 y desde entonces deleita los paladares de todos sus comensales y asiduos clientes.",
       "weDo": ["Rediseño de logo", "Identidad corporativa"],
@@ -360,27 +387,27 @@
         "A su vez, la expresión del personaje es de felicidad por estar disfrutando unos tacos en Ravelo’s, mientras su pose tirado en el suelo emula al de una persona riendo pero con cierto esfuerzo, como cuando hemos comido demasiado y estamos tan llenos pero quisiéramos poder seguir experimentando el sabor de cada nuevo bocado.",
         "Por último, se remata con una tipografía alegre, legible, con personalidad y peso, que complementan muy bien el trazo grueso del imagotipo."
         ],
-      "metaTitle": "Rediseño de identidad para el restaurante Ravelos",
-      "metaDescription": "Descripción para Ravelos."
+      "metaTitle": "Ravelos — Logo design and visual identity | Marker",
+      "metaDescription": "A new visual identity for a restaurant specializing in Michoacán-style carnitas."
     },
     "emeka": {
       "category": "Web",
       "sector": "Inmobiliario",
       "client": "Emeká",
-      "cardDescription": "Desarrollo de sitio web para un desarrollador inmobiliario",
+      "cardDescription": "Website design and development for a real estate developer",
       "title": "Sitio web para Nonacsa",
       "description": "EMEKÁ es un desarrollador inmobiliario especializado en la construcción de edificios con un enfoque humano y funcional, preocupados por la calidad de vida de sus habitantes. Para sus proyectos, ubicados principalmente en Mérida y Tulum, usan materiales de la región, como parte de su respeto a la naturaleza y a la convivencia con ella, buscando una integración entre el interior y el exterior.",
       "weDo": ["Diseño web", "Desarrollo en Eleventy"],
       "challenge": ["Emeká ya contaba con un sitio web previo, sin embargo no lograba representar adecuadamente su estilo de diseño y construcción moderno, así como una visión formal y sobria. Pero el principal problema es que no lograban posicionamiento orgánico en Google, salvo que fueran buscados con el nombre de la empresa. El reto era hacerlos aparecer en las búsquedas con términos como desarrollador inmobiliario o similares."],
       "solution": ["Nuestra solución inició desde la estructura de los contenidos, buscando que fuera lo más sencillo y simple posible para el usuario al momento de navegar. No obstante, la interactividad tenía que sentirse moderna, fuera de lo común a lo que encuentras en otros sitios de la competencia. Para ello, usamos código que se centra en crear animaciones dependientes del movimiento del scroll, logrando con ello que el usuario tenga control de los elementos moviéndose en pantalla. Por último, desarrollamos una sección para sus proyectos, desde donde cada desarrollo es presentado con sus propios colores e identidad, a fin de brindar este concepto de que cada proyecto es único y diferente."],
-      "metaTitle": "Nonacsa - Proyecto web",
-      "metaDescription": "Proyecto de diseño y desarrollo web para Nonacsa."
+      "metaTitle": "Emeká — Corporate website development | Marker",
+      "metaDescription": "Website design and development for a real estate developer."
     },
     "armarius": {
       "category": "Branding",
       "sector": "Fábrica de Muebles",
       "client": "Armarius",
-      "cardDescription": "Identidad corporativa para una fábrica de muebles",
+      "cardDescription": "Rebranding for a furniture design and manufacturing company",
       "title": "Rediseño de identidad corporativa para Armarius",
       "description": "Armarius es una fábrica de cocinas integrales, closets y puertas establecida en Mérida, Yucatán desde el año 2013. Es una empresa 100% yucateca dedicada al diseño, fabricación e instalación de mobiliario y carpintería. Inicia operaciones enfocándose al mercado de clientes particulares residenciales, teniendo un crecimiento sostenido durante 2013 y 2014. A principios de 2015 se abre la oferta a clientes constructores y desarrolladores de vivienda. Actualmente Armarius es proveedor de varios de los principales desarrollos de la región.",
       "weDo": ["Rediseño de logo", "Identidad corporativa", "Diseño web"],
@@ -391,14 +418,14 @@
       "Primero se trazan las letras añadiendo mayor estilización al logotipo y después se genera el imagotipo con la letra A, la cual también se modifica para representar los tres principales productos de la marca, las cocinas integrales, los clósets y las puertas. El descriptivo también se ajusta para destacar estos tres productos.",
       "Tras la obtención de una nueva firma corporativa sencilla y elegante como su versión original, pero con añadidos distintivos que le permitieran resaltar, se procede a generar las aplicaciones gráficas de más uso para la empresa."
       ],
-      "metaTitle": "Nonacsa - Proyecto web",
-      "metaDescription": "Proyecto de diseño y desarrollo web para Nonacsa."
+      "metaTitle": "Armarius — Logo design and visual identity | Marker",
+      "metaDescription": "Rebranding for a furniture design and manufacturing company."
     },
     "anchor-apparel": {
       "category": "Branding",
       "sector": "Tienda de Ropa",
       "client": "Anchor Apparel",
-      "cardDescription": "Identidad corporativa para una tienda de ropa",
+      "cardDescription": "Rebranding for a clothing manufacturer and exporter",
       "title": "Diseño de logo e identidad corporativa para Anchor Apparel",
       "description": "Anchor Apparel es una empresa con más de 25 años, dedicada a la fabricación y exportación de camisetas, sombreros, suéteres, uniformes escolares y deportivos, entre otros. El valor de la empresa radica en un bajo costo de producción y distribución de México a Estados Unidos, debido en gran medida a una ubicación privilegiada con respecto a su competencia más cercana, China. Otra característica es el cuidado constante y los altos estándares de calidad que tienen a lo largo de sus procesos de fabricación, logrando un alto nivel de satisfacción entre sus clientes.",
       "weDo": ["Diseño de logo", "Identidad corporativa"],
@@ -408,14 +435,14 @@
       "Tras un trabajo de análisis y diseño, se concluye con un gráfico que mantiene el elemento del ancla, pero además agrega una característica sencilla y directamente observable en la nueva firma corporativa: la felicidad.",
       "Posteriormente se crean las aplicaciones gráficas que requirió el cliente para llevara cabo su proceso de venta, así como un manual de uso de la marca para cualquier aplicación adicional que necesitara desarrollar en el futuro."
       ],
-      "metaTitle": "Nonacsa - Proyecto web",
-      "metaDescription": "Proyecto de diseño y desarrollo web para Nonacsa."
+      "metaTitle": "Anchor Apparel — Logo design and visual identity | Marker",
+      "metaDescription": "Rebranding for a clothing manufacturer and exporter."
     },
     "avica": {
       "category": "Branding",
       "sector": "Inmobiliaria",
       "client": "Avica",
-      "cardDescription": "Identidad corporativa para un desarrollador inmobiliario",
+      "cardDescription": "Naming and visual identity for a real estate developer",
       "title": "Diseño de logo e identidad corporativa para Avica Inmobiliaria",
       "description": "AVICA es una desarrolladora con más de 9 años de experiencia en el sector inmobiliario. Se especializan en proyectos de vivienda al poniente de la ciudad de Mérida. En años recientes han iniciado proyectos al norte de la capital yucateca, así como en Tulum, Quintana Roo.",
       "weDo": ["Diseño de logo", "Identidad corporativa", "Diseño de sitio web"],
@@ -426,14 +453,14 @@
       "Posteriormente se crean alternativas de logo. La propuesta ganadora se basa en la lógica de la construcción las capas, los niveles. Cada área y cada proceso debe llevarse a cabo de manera sistémica y ordenada, pues el cierre de una resulta en el inicio de otra.",
       "Esto se representa gráficamente con líneas y etapas que se colocan una sobre de otra, hasta dar forma a una casa. El crecimiento se representa con su forma de flecha ascendente."
       ],
-      "metaTitle": "Nonacsa - Proyecto web",
-      "metaDescription": "Proyecto de diseño y desarrollo web para Nonacsa."
+      "metaTitle": "Avica — Naming and visual identity | Marker",
+      "metaDescription": "Naming and visual identity for a real estate developer."
     },
     "johnny-rockets": {
       "category": "Branding",
       "sector": "Restaurante",
       "client": "Johnny Rockets",
-      "cardDescription": "Diseño de rótulos para vehículos de una cadena de restaurantes",
+      "cardDescription": "Vehicle graphics for an international restaurant chain",
       "title": "Diseño de rótulos para vehículos de Johnny Rockets",
       "description": "Johnny Rockets es una cadena de restaurantes que inició en el año 1986 en los Ángeles California. Siete años después abrió su primer restaurante en México, teniendo un crecimiento continuo que le ha permitido posicionarse con más de 300 sucursales en todo el mundo.",
       "weDo": ["Diseño de rótulos"],
@@ -443,14 +470,14 @@
       "Con el trazo delimitado, se procede con el diseño de propuestas utilizando elementos gráficos que respetaran la personalidad de la marca, así como diverso material fotográfico.",
       "El resultado es un diseño vistoso, adecuado al estilo de Johnny Rockets y con la función añadida de informar y publicitar el restaurante a los transeúntes."
       ],
-      "metaTitle": "Nonacsa - Proyecto web",
-      "metaDescription": "Proyecto de diseño y desarrollo web para Nonacsa."
+      "metaTitle": "Johnny Rockets — Vehicle graphics | Marker",
+      "metaDescription": "Vehicle graphics for an international restaurant chain."
     },
     "fitpadel": {
       "category": "Branding",
       "sector": "Padel",
       "client": "Fitpadel",
-      "cardDescription": "Branding para una empresa de rentas de canchas de pádel",
+      "cardDescription": "Brand strategy, naming and visual identity for a padel club",
       "title": "Branding para Fitpádel",
       "description": "Fitpádel es una marca que surge de la necesidad de acercar el pádel a jóvenes en zonas de nivel socioeconómico bajo y medio, a través de canchas de la más alta calidad con la marca Adidas, a un precio accesible. Conformada por un equipo comprometido a extender el gusto por el pádel y acercarlo a más y nuevas generaciones que desean practicarlo al nivel más alto, o bien como un hobby saludable y social.",
       "weDo": ["Estrategia de posicionamiento", "Diseño de logo", "Identidad corporativa"],
@@ -460,27 +487,27 @@
       "Como elemento secundario, se opta por la simpleza de un trazo rectangular, en representación de las canchas de pádel, pero a fin de otorgarle mayor dinamismo al trazo, se decide presentar en ángulo, con movimiento.",
       "Por último, se crea una identidad dinámica, que juega con la profundidad de los elementos al entrelazarse con las líneas del rectángulo."
       ],
-      "metaTitle": "Marker - Proyecto de branding",
-      "metaDescription": "Proyecto de identidad y sistema visual para Marker."
+      "metaTitle": "Fitpadel — Brand strategy, naming and visual identity | Marker",
+      "metaDescription": "Brand strategy, naming and visual identity for a padel club."
     },
     "fotoideas": {
       "category": "Branding",
       "sector": "Imprenta",
       "client": "Fotoideas",
-      "cardDescription": "Diseño de identidad corporativa para una empresa de impresión",
+      "cardDescription": "Visual identity for a photo printing and product customization platform",
       "title": "Diseño de logo e identidad corporativa para Fotoideas",
       "description": "Fotoideas es un negocio que nace de la idea de facilitar el servicio de impresión de fotos, en una era donde la digitalización de las imágenes es lo que predomina en el mercado. Su valor como marca se halla en que dichas fotos pueden ser subidas a una plataforma web por parte del usuario, para solicitar su impresión en papel, o bien en un catálogo de sustratos y productos a elegir, desde lienzos y tazas, hasta almohadas y playeras. Además, con entrega a domicilio, a cualquier parte de la república mexicana.",
       "weDo": ["Diseño de logo", "Identidad corporativa"],
       "challenge": ["La empresa contaba con una marca en existencia para sus tiendas físicas, sin embargo al ser este un servicio en línea, la imagen no comunicaba adecuadamente sus valores. A partir de aquí surge la necesidad de crear una identidad pertinente a sus características y diferenciadores como negocio."],
       "solution": ["Se creó un logo adecuado a sus valores de marca, a los atributos que la hacen especial, una vía fácil para que el usuario suba sus fotos (representado por una cámara fotográfica) a una plataforma digital (forma rectangular, un monitor) y con unos cuantos clics, pueda personalizar múltiples artículos para posteriormente recibirlos en su hogar (pin de ubicación)."],
-      "metaTitle": "Marker - Proyecto de branding",
-      "metaDescription": "Proyecto de identidad y sistema visual para Marker."
+      "metaTitle": "Fotoideas — Logo design and visual identity | Marker",
+      "metaDescription": "Visual identity for a photo printing and product customization platform."
     },
     "grand-marina-kinuh": {
       "category": "Branding",
       "sector": "Club Náutico",
       "client": "Grand Marina Kinuh",
-      "cardDescription": "Rebranding para un complejo turístico náutico",
+      "cardDescription": "Positioning and visual identity for a maritime destination on the Yucatán coast",
       "title": "Rebranding para la Grand Marina Kinuh",
       "description": "La Grand Marina Kinuh es un destino náutico exclusivo, ubicado en Telchac Puerto en Yucatán y está conformada por una marina con muelles flotantes, villas para hospedarse, un restaurante gourmet, un snack bar y una infraestructura importante para llevar a cabo eventos deportivos y sociales de gran tamaño.",
       "weDo": ["Estrategia de posicionamiento", "Identidad corporativa"],
@@ -491,14 +518,14 @@
       "Se analiza su arquitectura de marca, el cómo debe proyectarse de adentro hacia afuera. Se construyen los buyer persona, a fin de conocer y empatizar con nuestra audiencia, saber dónde se encuentra y cómo podemos llamar su atención.",
       "En el aspecto gráfico, se hacen mejoras sutiles en el logo, pues este funciona pero mantenía algunos trazos erráticos o poco pulidos en su imagotipo."
       ],
-      "metaTitle": "Marker - Proyecto de branding",
-      "metaDescription": "Proyecto de identidad y sistema visual para Marker."
+      "metaTitle": "Grand Marina Kinuh — Brand strategy and visual identity | Marker",
+      "metaDescription": "Positioning and visual identity for a maritime destination on the Yucatán coast."
     },
     "haustiere": {
       "category": "Branding",
       "sector": "Veterinaria",
       "client": "Haustiere",
-      "cardDescription": "Rebranding para una empresa del sector médico veterinario",
+      "cardDescription": "Visual identity for a pet care and nutrition brand",
       "title": "Rediseño de identidad para Haustiere",
       "description": "Haustiere es un negocio enfocado en el cuidado y nutrición de las mascotas, especialmente perros y gatos. Se especializa en la venta de productos alimenticios de las marcas mas reconocidas para las mascotas, así como la promoción al cuidado y la salud de los animales.",
       "weDo": ["Rediseño de logo", "Identidad corporativa"],
@@ -508,8 +535,8 @@
       "Posteriormente se elige una tipografía legible, suave en sus trazos y adecuada al imagotipo, que proyectara el sentimiento amigable y de bienestar de la marca.",
       "Tras la obtención del logo, nos dispusimos a extender su identidad mediante aplicaciones gráficas y artículos promocionales para difundir los valores y el alcance de Haustiere."
       ],
-      "metaTitle": "Marker - Proyecto de branding",
-      "metaDescription": "Proyecto de identidad y sistema visual para Marker."
+      "metaTitle": "Haustiere — Logo design and visual identity | Marker",
+      "metaDescription": "Visual identity for a pet care and nutrition brand."
     },
     "iotam": {
       "category": "Web",
@@ -528,7 +555,7 @@
       "category": "Branding",
       "sector": "Inmobiliario",
       "client": "Linmex",
-      "cardDescription": "Rebranding para una empresa del sector inmobiliario",
+      "cardDescription": "Brand strategy and rebranding for a community of real estate leaders",
       "title": "Rebranding para Linmex",
       "description": "Linmex es una empresa que se define como una comunidad de líderes inmobiliarios en Mérida, Yucatán, en continua búsqueda de oportunidades de cambio para la industria de los Bienes Raíces, a través de propuestas innovadoras que propicien una mejor calidad de vida para sus inversionistas, colaboradores y la sociedad en general.",
       "weDo": ["Estrategia de posicionamiento", "Rediseño de logo", "Identidad corporativa", "Sitio web"],
@@ -537,14 +564,14 @@
       "También brindan dirección a sus asesores internos y externos, a fin de que cuenten con las herramientas y el conocimiento para ser más efectivos en la venta de las propiedades. Por último, logran el éxito en cada nuevo proyecto mediante una metodología probada, sistémica y funcional.",
       "Estos fueron los atributos que dieron lugar a su identidad empezando con la imagen del logo, una abstracción de esos tres conceptos base. A partir de ahí, la identidad refuerza los mismos tres componentes, impulsada por un color dinámico, moderno y joven, y equilibrada por una estructura de contenidos formal y sobria."
       ],
-      "metaTitle": "Marker - Proyecto de branding",
-      "metaDescription": "Proyecto de identidad y sistema visual para Marker."
+      "metaTitle": "Linmex — Brand strategy and real estate rebranding | Marker",
+      "metaDescription": "Brand strategy and rebranding for a community of real estate leaders."
     },
     "nervo": {
       "category": "Branding",
       "sector": "Inmobiliario",
       "client": "Nervo",
-      "cardDescription": "Branding para una empresa del sector inmobiliario",
+      "cardDescription": "Brand strategy, naming and visual identity for a real estate company",
       "title": "Identidad de marca para Marker",
       "description": "Nervo es una inmobiliaria conformada por un equipo de expertos en el sector, comprometido con cada cliente para encontrar la propiedad que mejor se ajuste a lo que necesita, a través del entendimiento de sus requerimientos y una investigación exhaustiva de la oferta.",
       "weDo": ["Estrategia de posicionamiento", "Diseño de logo", "Identidad corporativa"],
@@ -553,8 +580,8 @@
       "Este concepto se abstrae a través de una alegoría hacia el nervio humano, que se definen como estructuras conductoras que reciben y envían mensajes entre el cuerpo y el encéfalo. En este caso, la inmobiliaria es como un nervio, porque reciben la información de su cliente y funcionan como conductores de esa data para recibir como resultado la propiedad ideal. Nervio viene de un origen etimológico Nervorum, de ahí se reduce a Nervo.",
       "Posteriormente este mismo concepto de conexión, es utilizado para dar forma a su logo e identidad corporativa."
       ],
-      "metaTitle": "Branding estratégico para Nervo inmobiliaria",
-      "metaDescription": "Proyecto de identidad y sistema visual para Nervo."
+      "metaTitle": "Nervo — Brand strategy, naming and visual identity | Marker",
+      "metaDescription": "Brand strategy, naming and visual identity for a real estate company."
     }
   },
   "ProjectsList": {
@@ -1005,6 +1032,7 @@
   },
   "MarkerQuotation": {
     "metaTitle": "Estimate your project | Marker",
+    "metaDescription": "Configure branding, web development and digital marketing services and see a preliminary estimate for your project.",
     "progress": "Step {step} of {total}",
     "intro": {
       "label": "Plan your project",

@@ -1,4 +1,30 @@
 {
+  "Seo": {
+    "home": {
+      "title": "Marker | Agencia de branding, desarrollo web y marketing digital",
+      "description": "Agencia en Mérida, México. Integramos estrategia de marca, identidad visual, desarrollo web y marketing digital."
+    },
+    "about": {
+      "title": "Nosotros | Marker",
+      "description": "Conoce al equipo multidisciplinario de Marker y cómo trabajamos para construir marcas, sitios web y estrategias de comunicación."
+    },
+    "projects": {
+      "title": "Proyectos de branding y desarrollo web | Marker",
+      "description": "Explora el portafolio de Marker y encuentra proyectos de estrategia de marca, identidad visual, desarrollo web y comunicación."
+    },
+    "contact": {
+      "title": "Contacto | Marker",
+      "description": "Ponte en contacto con Marker para conversar sobre tu proyecto de branding, desarrollo web o marketing digital."
+    },
+    "web": {
+      "title": "Desarrollo web a la medida | Marker",
+      "description": "Diseñamos y desarrollamos sitios web a la medida, desde landing pages hasta sitios corporativos y tiendas en línea."
+    },
+    "thankYou": {
+      "title": "Gracias por contactarnos | Marker",
+      "description": "Confirmación de que Marker recibió tu mensaje."
+    }
+  },
   "Nav": {
     "home": "Inicio",
     "projects": "Proyectos",
@@ -62,18 +88,18 @@
     "team":{
       "miguel": {
         "name": "Miguel Espinosa",
-        "position": "Director creativo",
-        "description": "Diseñador gráfico con más de 20 años de trayectoria profesional, especializado en estrategia de marca, identidad visual y experiencias digitales. Integra su experiencia en branding y conocimientos de desarrollo web para construir soluciones a la medida de cada negocio."
+        "position": "Director Creativo - Cofundador",
+        "description": "Diseñador gráfico con maestría en animación 3D y más de 20 años de trayectoria profesional. Especializado en estrategia de marca e identidad visual, integra su experiencia en branding y desarrollo web para crear soluciones a la medida de cada negocio."
       },
       "oswaldo": {
         "name": "Oswaldo Ancona",
-        "position": "Director administrativo",
-        "description": "Especializado en el desarrollo de software y soluciones tecnológicas a la medida. Su trabajo se enfoca en transformar las necesidades de cada proyecto en plataformas funcionales, robustas y escalables."
+        "position": "Director Administrativo - Cofundador",
+        "description": "Ingeniero con maestría en finanzas y cerca de 20 años de trayectoria empresarial. Aporta una visión estratégica de negocio a Marker, orientada a la gestión administrativa y financiera, la planeación y el crecimiento sostenible de la agencia."
       },
       "adibe": {
         "name": "Adibe Mena",
-        "position": "Directora de marketing",
-        "description": "Con 15 años de experiencia en marketing, desarrolla estrategias digitales orientadas a fortalecer el posicionamiento de las marcas, alineando las acciones de marketing digital con su estrategia de marca, tono de comunicación y objetivos comerciales."
+        "position": "Directora de Marketing",
+        "description": "Con 15 años de experiencia en marketing, lidera el desarrollo de estrategias digitales orientadas a fortalecer el posicionamiento de las marcas, alineando las acciones de comunicación y publicidad con su estrategia de marca y objetivos comerciales."
       }
     }
   },
@@ -313,6 +339,7 @@
     "titleChallenge": "Qué necesitaba resolverse",
     "titleSolution": "Proceso creativo",
     "aboutProjectLabel": "Sobre el proyecto",
+    "nextProject": "Siguiente proyecto",
     "projectSector": "Sector",
     "projectDisciplines": "Disciplinas",
     "projectYear": "Año",
@@ -528,8 +555,8 @@
       ],
       "description": "En una época en la que gran parte de nuestros recuerdos permanece almacenada en dispositivos digitales, Fotoideas propone una manera sencilla de convertir fotografías en objetos tangibles. Desarrollamos una identidad visual para su plataforma de impresión y personalización de productos en línea, con entregas a domicilio en todo México.",
       "concepts": {
-        "photography": "Fotografía",
-        "digital-platform": "Plataforma digital",
+        "photography": "Visual",
+        "digital-platform": "Fotografía",
         "location": "Ubicación"
       },
       "editorial": {
@@ -586,6 +613,68 @@
         "heart": "Rostro",
         "pet": "Hocico",
         "affection": "Nariz"
+      },
+      "editorial": {
+        "concept": "En lugar de limitar la identidad a una especie animal o a una categoría de productos, decidimos partir de un sentimiento compartido por quienes tienen una mascota: el cariño. El corazón, como representación universal de este vínculo, se convirtió en el punto de partida para construir el nuevo símbolo de Haustiere.",
+        "identity": "Un juego de formas permite descubrir el rostro de una mascota dentro de la silueta de un corazón, sin definir si se trata de un perro o un gato. La suavidad de sus trazos encuentra continuidad en la tipografía y en el resto de las aplicaciones, dando lugar a una identidad de carácter afectivo y amigable."
+      },
+      "aboutProject": [
+        "Haustiere es una empresa enfocada en el cuidado y la nutrición de las mascotas, especialmente perros y gatos. Su oferta incluye productos alimenticios de distintas marcas, acompañados de una filosofía orientada a promover la salud y el bienestar de los animales.",
+        "En sus inicios, la empresa contaba con un nombre comercial, pero carecía de una identidad visual definida que le permitiera comunicar su propuesta y establecer una relación con su público.",
+        "El análisis de sus objetivos a corto y mediano plazo planteó la conveniencia de desarrollar una identidad con un significado amplio, evitando asociar la marca exclusivamente con la venta de alimentos o con un servicio específico.",
+        "Encontramos un punto de partida en aquello que motiva a las personas a procurar el bienestar de sus mascotas: el amor y el cariño que sienten por ellas. Esta perspectiva permitió orientar la conceptualización hacia un territorio emocional, más allá de las características funcionales de sus productos.",
+        "La propuesta gráfica utiliza el corazón como símbolo universal del afecto e incorpora, mediante un juego de formas, el rostro de una mascota. La ambigüedad intencional de sus rasgos permite que pueda interpretarse como un perro o un gato, sin restringir el significado de la marca.",
+        "El símbolo se complementa con una tipografía legible y de trazos suaves, en consonancia con su carácter amigable. A partir de estos elementos se desarrollaron aplicaciones gráficas y artículos promocionales que extienden la personalidad de Haustiere a sus distintos puntos de contacto."
+      ],
+      "metaTitle": "Haustiere — Diseño de logotipo e identidad visual | Marker",
+      "metaDescription": "Diseño de logotipo e identidad visual para Haustiere, marca especializada en nutrición, cuidado y bienestar de mascotas."
+    },
+
+    "barreiro": {
+      "category": "Branding",
+      "sector": "Ferretería",
+      "client": "Barreiro",
+      "cardDescription": "Diseño de identidad visual para una marca dedicada al desarrollo de productos para el hogar",
+      "disciplines": [
+        "Diseño de logotipo",
+        "Identidad visual"
+      ],
+      "description": "Haustiere es una marca dedicada al cuidado, la nutrición y el bienestar de las mascotas. Para el desarrollo de su identidad visual buscamos ir más allá de la representación de sus productos, construyendo un lenguaje gráfico alrededor del vínculo afectivo que existe entre las personas y los animales que forman parte de sus vidas.",
+      "concepts": {
+        "tuerca": "Tuerca",
+        "direccion": "Dirección",
+        "domicilio": "A domicilio"
+      },
+      "editorial": {
+        "concept": "En lugar de limitar la identidad a una especie animal o a una categoría de productos, decidimos partir de un sentimiento compartido por quienes tienen una mascota: el cariño. El corazón, como representación universal de este vínculo, se convirtió en el punto de partida para construir el nuevo símbolo de Haustiere.",
+        "identity": "Un juego de formas permite descubrir el rostro de una mascota dentro de la silueta de un corazón, sin definir si se trata de un perro o un gato. La suavidad de sus trazos encuentra continuidad en la tipografía y en el resto de las aplicaciones, dando lugar a una identidad de carácter afectivo y amigable."
+      },
+      "aboutProject": [
+        "Haustiere es una empresa enfocada en el cuidado y la nutrición de las mascotas, especialmente perros y gatos. Su oferta incluye productos alimenticios de distintas marcas, acompañados de una filosofía orientada a promover la salud y el bienestar de los animales.",
+        "En sus inicios, la empresa contaba con un nombre comercial, pero carecía de una identidad visual definida que le permitiera comunicar su propuesta y establecer una relación con su público.",
+        "El análisis de sus objetivos a corto y mediano plazo planteó la conveniencia de desarrollar una identidad con un significado amplio, evitando asociar la marca exclusivamente con la venta de alimentos o con un servicio específico.",
+        "Encontramos un punto de partida en aquello que motiva a las personas a procurar el bienestar de sus mascotas: el amor y el cariño que sienten por ellas. Esta perspectiva permitió orientar la conceptualización hacia un territorio emocional, más allá de las características funcionales de sus productos.",
+        "La propuesta gráfica utiliza el corazón como símbolo universal del afecto e incorpora, mediante un juego de formas, el rostro de una mascota. La ambigüedad intencional de sus rasgos permite que pueda interpretarse como un perro o un gato, sin restringir el significado de la marca.",
+        "El símbolo se complementa con una tipografía legible y de trazos suaves, en consonancia con su carácter amigable. A partir de estos elementos se desarrollaron aplicaciones gráficas y artículos promocionales que extienden la personalidad de Haustiere a sus distintos puntos de contacto."
+      ],
+      "metaTitle": "Haustiere — Diseño de logotipo e identidad visual | Marker",
+      "metaDescription": "Diseño de logotipo e identidad visual para Haustiere, marca especializada en nutrición, cuidado y bienestar de mascotas."
+    },
+
+    "eje-central": {
+      "category": "Branding",
+      "sector": "Arquitectura",
+      "client": "Eje Central",
+      "cardDescription": "Diseño de identidad visual para una marca dedicada al desarrollo de productos para el hogar",
+      "disciplines": [
+        "Diseño de logotipo",
+        "Identidad visual"
+      ],
+      "description": "Haustiere es una marca dedicada al cuidado, la nutrición y el bienestar de las mascotas. Para el desarrollo de su identidad visual buscamos ir más allá de la representación de sus productos, construyendo un lenguaje gráfico alrededor del vínculo afectivo que existe entre las personas y los animales que forman parte de sus vidas.",
+      "concepts": {
+        "proyeccion": "Proyección",
+        "edificacion": "Edificación",
+        "iniciales": "Iniciales"
       },
       "editorial": {
         "concept": "En lugar de limitar la identidad a una especie animal o a una categoría de productos, decidimos partir de un sentimiento compartido por quienes tienen una mascota: el cariño. El corazón, como representación universal de este vínculo, se convirtió en el punto de partida para construir el nuevo símbolo de Haustiere.",
@@ -668,7 +757,98 @@
       "metaDescription": "Proyecto de branding para Nervo inmobiliaria: estrategia de posicionamiento, creación de nombre, diseño de logotipo e identidad visual basados en el concepto de conexión."
     },
 
+    "brosweld": {
+      "category": "Branding",
+      "sector": "Industrial",
+      "client": "Brosweld",
+      "cardDescription": "Diseño de identidad visual para una marca dedicada al cuidado y nutrición de mascotas",
+      "disciplines": [
+        "Diseño de logotipo",
+        "Identidad visual"
+      ],
+      "description": "Haustiere es una marca dedicada al cuidado, la nutrición y el bienestar de las mascotas. Para el desarrollo de su identidad visual buscamos ir más allá de la representación de sus productos, construyendo un lenguaje gráfico alrededor del vínculo afectivo que existe entre las personas y los animales que forman parte de sus vidas.",
+      "concepts": {
+        "heart": "Rostro",
+        "pet": "Hocico",
+        "affection": "Nariz"
+      },
+      "editorial": {
+        "concept": "En lugar de limitar la identidad a una especie animal o a una categoría de productos, decidimos partir de un sentimiento compartido por quienes tienen una mascota: el cariño. El corazón, como representación universal de este vínculo, se convirtió en el punto de partida para construir el nuevo símbolo de Haustiere.",
+        "identity": "Un juego de formas permite descubrir el rostro de una mascota dentro de la silueta de un corazón, sin definir si se trata de un perro o un gato. La suavidad de sus trazos encuentra continuidad en la tipografía y en el resto de las aplicaciones, dando lugar a una identidad de carácter afectivo y amigable."
+      },
+      "aboutProject": [
+        "Haustiere es una empresa enfocada en el cuidado y la nutrición de las mascotas, especialmente perros y gatos. Su oferta incluye productos alimenticios de distintas marcas, acompañados de una filosofía orientada a promover la salud y el bienestar de los animales.",
+        "En sus inicios, la empresa contaba con un nombre comercial, pero carecía de una identidad visual definida que le permitiera comunicar su propuesta y establecer una relación con su público.",
+        "El análisis de sus objetivos a corto y mediano plazo planteó la conveniencia de desarrollar una identidad con un significado amplio, evitando asociar la marca exclusivamente con la venta de alimentos o con un servicio específico.",
+        "Encontramos un punto de partida en aquello que motiva a las personas a procurar el bienestar de sus mascotas: el amor y el cariño que sienten por ellas. Esta perspectiva permitió orientar la conceptualización hacia un territorio emocional, más allá de las características funcionales de sus productos.",
+        "La propuesta gráfica utiliza el corazón como símbolo universal del afecto e incorpora, mediante un juego de formas, el rostro de una mascota. La ambigüedad intencional de sus rasgos permite que pueda interpretarse como un perro o un gato, sin restringir el significado de la marca.",
+        "El símbolo se complementa con una tipografía legible y de trazos suaves, en consonancia con su carácter amigable. A partir de estos elementos se desarrollaron aplicaciones gráficas y artículos promocionales que extienden la personalidad de Haustiere a sus distintos puntos de contacto."
+      ],
+      "metaTitle": "Haustiere — Diseño de logotipo e identidad visual | Marker",
+      "metaDescription": "Diseño de logotipo e identidad visual para Haustiere, marca especializada en nutrición, cuidado y bienestar de mascotas."
+    },
 
+    "camaleones": {
+      "category": "Branding",
+      "sector": "Cervecero",
+      "client": "Camaleones",
+      "cardDescription": "Diseño de identidad visual para una marca dedicada al cuidado y nutrición de mascotas",
+      "disciplines": [
+        "Diseño de logotipo",
+        "Identidad visual"
+      ],
+      "description": "Haustiere es una marca dedicada al cuidado, la nutrición y el bienestar de las mascotas. Para el desarrollo de su identidad visual buscamos ir más allá de la representación de sus productos, construyendo un lenguaje gráfico alrededor del vínculo afectivo que existe entre las personas y los animales que forman parte de sus vidas.",
+      "concepts": {
+        "camaleon": "Camaleón",
+        "retro": "Achurado retro",
+        "ornamento": "Ornamental"
+      },
+      "editorial": {
+        "concept": "En lugar de limitar la identidad a una especie animal o a una categoría de productos, decidimos partir de un sentimiento compartido por quienes tienen una mascota: el cariño. El corazón, como representación universal de este vínculo, se convirtió en el punto de partida para construir el nuevo símbolo de Haustiere.",
+        "identity": "Un juego de formas permite descubrir el rostro de una mascota dentro de la silueta de un corazón, sin definir si se trata de un perro o un gato. La suavidad de sus trazos encuentra continuidad en la tipografía y en el resto de las aplicaciones, dando lugar a una identidad de carácter afectivo y amigable."
+      },
+      "aboutProject": [
+        "Haustiere es una empresa enfocada en el cuidado y la nutrición de las mascotas, especialmente perros y gatos. Su oferta incluye productos alimenticios de distintas marcas, acompañados de una filosofía orientada a promover la salud y el bienestar de los animales.",
+        "En sus inicios, la empresa contaba con un nombre comercial, pero carecía de una identidad visual definida que le permitiera comunicar su propuesta y establecer una relación con su público.",
+        "El análisis de sus objetivos a corto y mediano plazo planteó la conveniencia de desarrollar una identidad con un significado amplio, evitando asociar la marca exclusivamente con la venta de alimentos o con un servicio específico.",
+        "Encontramos un punto de partida en aquello que motiva a las personas a procurar el bienestar de sus mascotas: el amor y el cariño que sienten por ellas. Esta perspectiva permitió orientar la conceptualización hacia un territorio emocional, más allá de las características funcionales de sus productos.",
+        "La propuesta gráfica utiliza el corazón como símbolo universal del afecto e incorpora, mediante un juego de formas, el rostro de una mascota. La ambigüedad intencional de sus rasgos permite que pueda interpretarse como un perro o un gato, sin restringir el significado de la marca.",
+        "El símbolo se complementa con una tipografía legible y de trazos suaves, en consonancia con su carácter amigable. A partir de estos elementos se desarrollaron aplicaciones gráficas y artículos promocionales que extienden la personalidad de Haustiere a sus distintos puntos de contacto."
+      ],
+      "metaTitle": "Haustiere — Diseño de logotipo e identidad visual | Marker",
+      "metaDescription": "Diseño de logotipo e identidad visual para Haustiere, marca especializada en nutrición, cuidado y bienestar de mascotas."
+    },
+
+    "concepto": {
+      "category": "Branding",
+      "sector": "Inmobiliario",
+      "client": "Concepto Master Broker",
+      "cardDescription": "Diseño de identidad visual para una marca dedicada al cuidado y nutrición de mascotas",
+      "disciplines": [
+        "Diseño de logotipo",
+        "Identidad visual"
+      ],
+      "description": "Haustiere es una marca dedicada al cuidado, la nutrición y el bienestar de las mascotas. Para el desarrollo de su identidad visual buscamos ir más allá de la representación de sus productos, construyendo un lenguaje gráfico alrededor del vínculo afectivo que existe entre las personas y los animales que forman parte de sus vidas.",
+      "concepts": {
+        "idea": "Idea",
+        "realidad": "Realidad",
+        "direccion": "Dirección"
+      },
+      "editorial": {
+        "concept": "En lugar de limitar la identidad a una especie animal o a una categoría de productos, decidimos partir de un sentimiento compartido por quienes tienen una mascota: el cariño. El corazón, como representación universal de este vínculo, se convirtió en el punto de partida para construir el nuevo símbolo de Haustiere.",
+        "identity": "Un juego de formas permite descubrir el rostro de una mascota dentro de la silueta de un corazón, sin definir si se trata de un perro o un gato. La suavidad de sus trazos encuentra continuidad en la tipografía y en el resto de las aplicaciones, dando lugar a una identidad de carácter afectivo y amigable."
+      },
+      "aboutProject": [
+        "Haustiere es una empresa enfocada en el cuidado y la nutrición de las mascotas, especialmente perros y gatos. Su oferta incluye productos alimenticios de distintas marcas, acompañados de una filosofía orientada a promover la salud y el bienestar de los animales.",
+        "En sus inicios, la empresa contaba con un nombre comercial, pero carecía de una identidad visual definida que le permitiera comunicar su propuesta y establecer una relación con su público.",
+        "El análisis de sus objetivos a corto y mediano plazo planteó la conveniencia de desarrollar una identidad con un significado amplio, evitando asociar la marca exclusivamente con la venta de alimentos o con un servicio específico.",
+        "Encontramos un punto de partida en aquello que motiva a las personas a procurar el bienestar de sus mascotas: el amor y el cariño que sienten por ellas. Esta perspectiva permitió orientar la conceptualización hacia un territorio emocional, más allá de las características funcionales de sus productos.",
+        "La propuesta gráfica utiliza el corazón como símbolo universal del afecto e incorpora, mediante un juego de formas, el rostro de una mascota. La ambigüedad intencional de sus rasgos permite que pueda interpretarse como un perro o un gato, sin restringir el significado de la marca.",
+        "El símbolo se complementa con una tipografía legible y de trazos suaves, en consonancia con su carácter amigable. A partir de estos elementos se desarrollaron aplicaciones gráficas y artículos promocionales que extienden la personalidad de Haustiere a sus distintos puntos de contacto."
+      ],
+      "metaTitle": "Haustiere — Diseño de logotipo e identidad visual | Marker",
+      "metaDescription": "Diseño de logotipo e identidad visual para Haustiere, marca especializada en nutrición, cuidado y bienestar de mascotas."
+    },
 
 
 
@@ -715,8 +895,8 @@
       "weDo": ["Diseño web", "Desarrollo en Eleventy"],
       "challenge": ["Emeká ya contaba con un sitio web previo, sin embargo no lograba representar adecuadamente su estilo de diseño y construcción moderno, así como una visión formal y sobria. Pero el principal problema es que no lograban posicionamiento orgánico en Google, salvo que fueran buscados con el nombre de la empresa. El reto era hacerlos aparecer en las búsquedas con términos como desarrollador inmobiliario o similares."],
       "solution": ["Nuestra solución inició desde la estructura de los contenidos, buscando que fuera lo más sencillo y simple posible para el usuario al momento de navegar. No obstante, la interactividad tenía que sentirse moderna, fuera de lo común a lo que encuentras en otros sitios de la competencia. Para ello, usamos código que se centra en crear animaciones dependientes del movimiento del scroll, logrando con ello que el usuario tenga control de los elementos moviéndose en pantalla. Por último, desarrollamos una sección para sus proyectos, desde donde cada desarrollo es presentado con sus propios colores e identidad, a fin de brindar este concepto de que cada proyecto es único y diferente."],
-      "metaTitle": "Nonacsa - Proyecto web",
-      "metaDescription": "Proyecto de diseño y desarrollo web para Nonacsa."
+      "metaTitle": "Emeká — Desarrollo de sitio web corporativo | Marker",
+      "metaDescription": "Diseño y desarrollo de un sitio web corporativo para Emeká, un desarrollador inmobiliario."
     },
     "iotam": {
       "category": "Web",
@@ -1182,6 +1362,7 @@
   },
   "MarkerQuotation": {
     "metaTitle": "Cotiza tu proyecto | Marker",
+    "metaDescription": "Configura tus servicios de branding, desarrollo web y marketing digital y consulta la inversión estimada para tu proyecto.",
     "progress": "Paso {step} de {total}",
     "intro": {
       "label": "Cotiza tu proyecto",

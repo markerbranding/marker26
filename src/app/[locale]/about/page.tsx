@@ -1,3 +1,4 @@
+import {pageMetadata} from "@/app/globals/lib/localizedMetadata";
 import "./page.scss";
 
 import PageBackgroundSetter from "@/app/globals/components/background/PageBackgroundSetter";
@@ -10,6 +11,8 @@ import ColdNumbers from "./components/ColdNumbers";
 import { aboutData } from "@/app/globals/data/about.data";
 import TeamList from "./components/TeamList";
 import DivisorAbout from "./components/DivisorAbout";
+
+export const generateMetadata = pageMetadata("about", "/about");
 
 export default async function AboutPageSection() {
   // Cambia esta ruta cuando esté lista la secuencia vertical para tablet y móvil.

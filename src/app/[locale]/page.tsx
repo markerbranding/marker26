@@ -1,4 +1,5 @@
 // src/app/[locale]/page.tsx (o donde esté tu Home)
+import {pageMetadata} from "@/app/globals/lib/localizedMetadata";
 import "./page.scss";
 import PageBackgroundSetter from "@/app/globals/components/background/PageBackgroundSetter";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -17,6 +18,8 @@ import RecentProjectsHomeClient from "./components/RecentProjectsHome.client";
 import HorizontalScroll from "@/app/globals/components/layout/HorizontalScroll";
 //import { homeHorizontalScroll } from "@/app/globals/data/horizontalScroll.data";
 import ScrollFrames from "./components/ScrollFrames";
+
+export const generateMetadata = pageMetadata("home", "");
 
 export default async function HomePage({
   params

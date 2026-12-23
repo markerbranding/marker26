@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "MarkerQuotation" });
   return {
     title: t("metaTitle"),
-    description: t("intro.description"),
+    description: t("metaDescription"),
     alternates: {
       canonical: `/${locale}/quote`,
       languages: { es: "/es/quote", en: "/en/quote" },

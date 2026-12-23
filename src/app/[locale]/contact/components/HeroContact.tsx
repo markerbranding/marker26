@@ -7,6 +7,8 @@ import {useGsapCore} from "@/app/globals/lib/gsapClient";
 import {useIsomorphicLayoutEffect} from "@/app/globals/hooks/useIsomorphicLayoutEffect";
 import AnimatedButton from "@/app/globals/components/buttons/AnimatedButton";
 
+import ScrollToButton from "@/app/globals/components/buttons/ScrollToButton";
+
 export default function HeroContact() {
   const t = useTranslations("Contact");
   const rootRef = useRef<HTMLElement | null>(null);
@@ -61,9 +63,9 @@ export default function HeroContact() {
                     {t("heroSubtitle")}
                 </h2>
                 <div className="btn__wrapper" data-hero-intro-item>
-                    <AnimatedButton
+                    <ScrollToButton
                         label={t("heroCta1")}
-                        href={`/${locale}/quote/`}
+                        targetId="section__form"
                         className="btn__gray"
                     />
     

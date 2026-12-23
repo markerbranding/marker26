@@ -18,7 +18,7 @@ import WAButton from "../globals/components/nav/WhatsApp";
 
 export const metadata: Metadata = {
   title: "Marker",
-  description: "Marker branding, marketing y web",
+  metadataBase: new URL("https://marker.com.mx"),
   icons: {
     icon: [
       { url: "/favicon/favicon-96x96.png", type: "image/png", sizes: "96x96" },

@@ -101,6 +101,10 @@ function groupProjectsAlternating<
  * ==========================================
  */
 
+function largeCardIndex(rowIndex: number) {
+  return rowIndex % 4 === 2 ? 0 : 2;
+}
+
 function reorderGroupForFeatured<
   T extends {
     featuredInGrid?: boolean;
@@ -123,18 +127,7 @@ function reorderGroupForFeatured<
     return group;
   }
 
-  const domIndex =
-    rowIndex + 1;
-
-  const isOddRow =
-    rowIndex % 2 === 0;
-
-  const isPatternB =
-    isOddRow &&
-    (domIndex - 3) % 4 === 0;
-
-  const targetPos =
-    isPatternB ? 0 : 2;
+  const targetPos = largeCardIndex(rowIndex);
 
   if (
     featuredIndex === targetPos
@@ -1182,7 +1175,7 @@ export default function ProjectsFilterGrid({
                   >
                     {arrangedGroup.map(
                       (
-                        project
+                        project, cardIndex
                       ) => (
                         <ProjectCard
                           key={
@@ -1203,6 +1196,7 @@ export default function ProjectsFilterGrid({
                           thumbnail={
                             project.thumbnail
                           }
+                          isLarge={isOddRow && cardIndex === largeCardIndex(index)}
                           isNew={
                             project.globalIndex >=
                             lastAnimatedCount

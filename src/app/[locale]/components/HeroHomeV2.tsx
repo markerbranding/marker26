@@ -7,6 +7,7 @@ import {prepareHeroIntro} from "@/app/globals/lib/heroIntro";
 import {useGsapCore} from "@/app/globals/lib/gsapClient";
 import {useIsomorphicLayoutEffect} from "@/app/globals/hooks/useIsomorphicLayoutEffect";
 import Link from "next/link";
+import AnimatedButton from "@/app/globals/components/buttons/AnimatedButton";
 
 import "./HeroHomeV2.scss";
 
@@ -144,7 +145,11 @@ export default function HeroHomeV2() {
                   targetId="intro"
                 />
 
-                
+                <AnimatedButton
+                label={t("heroSecondaryCta")}
+                href="/projects"
+                className="btn__gray"
+              />
               </div>
             </div>
           </div>
@@ -161,7 +166,6 @@ export default function HeroHomeV2() {
             <p className="hero-v2__description" data-hero-intro-item>
               {t("heroDescription")}
             </p>
-            <Link href="/projects" className="underline">Ver proyectos</Link>
             {/*<AnimatedButton
               label={t("heroSecondaryCta")}
               href="/projects"

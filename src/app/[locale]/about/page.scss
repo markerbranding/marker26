@@ -189,9 +189,9 @@
                     display: flex;
                     flex-wrap: wrap;
                     align-items: center;
-                    --left: 30;
+                    --left: 35;
                     --right: 40;
-                    gap: calc((1 - var(--stack)) * 40% + var(--stack) * 2rem);
+                    gap: calc((1 - var(--stack)) * 35% + var(--stack) * 2rem);
                     &:last-child{
                         border-bottom: 0;
                     }
@@ -339,7 +339,7 @@
         .column__1{
             
             .prefix{
-                color: var(--color-secondary);
+                color: var(--color-secondary-s);
                 margin-bottom: calc((1 - var(--stack)) * 2rem + var(--stack) * 1rem);
             }
             ul{

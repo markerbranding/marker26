@@ -13,6 +13,7 @@ export type ProjectCardProps = {
   category: string;
   cardDescription: string;
   thumbnail: string;
+  isLarge?: boolean;
   isNew?: boolean; // 👈 opcional, para load more
 };
 
@@ -22,13 +23,14 @@ export default function ProjectCard({
   category,
   cardDescription,
   thumbnail,
-  isNew
+  isNew,
+  isLarge
 }: ProjectCardProps) {
   const locale = useLocale();
   const href = `/${locale}/projects/${slug}`;
 
   return (
-    <article className={`card project-card card${isNew ? " card--new" : ""}`}>
+    <article className={`card project-card card${isLarge ? " project-card--large" : ""}${isNew ? " card--new" : ""}`}>
       <Link href={href} className="project-card__link cardHover">
         <div className="project-card__thumb-wrapper">
           <Image

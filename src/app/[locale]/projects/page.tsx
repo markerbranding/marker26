@@ -1,4 +1,5 @@
 // src/app/[locale]/projects/page.tsx
+import {pageMetadata} from "@/app/globals/lib/localizedMetadata";
 import "./page.scss";
 import { getTranslations } from "next-intl/server";
 import { projects } from "@/app/globals/data/projects.data";
@@ -14,6 +15,8 @@ type PageProps = {
     locale: string;
   }>;
 };
+
+export const generateMetadata = pageMetadata("projects", "/projects");
 
 export default async function ProjectsPage({ params }: PageProps) {
   const { locale } = await params;
