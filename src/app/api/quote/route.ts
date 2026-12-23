@@ -1,7 +1,6 @@
-import { getTranslations } from "next-intl/server";
 import { Resend } from "resend";
 import { createProposalDelivery } from "@/features/marker-quotation/proposalDelivery";
-import { buildProposalMail } from "@/features/marker-quotation/proposalMail";
+import { localizedProposalMail } from "@/features/marker-quotation/localizedProposalMail";
 import { getQuoteDeliveryConfig } from "@/features/marker-quotation/deliveryConfig";
 
 import { getQuotePrivacyUrl } from "@/features/marker-quotation/quotePrivacy";
@@ -52,12 +51,11 @@ function configuredDelivery() {
     now: () => new Date(),
     noticeUrl: getQuotePrivacyUrl,
     async prepare(proposal) {
-      const locale = proposal.request.locale;
-      const [t, knowledge] = await Promise.all([
-        getTranslations({ locale, namespace: "MarkerQuotation" }),
-        getTranslations({ locale }),
+      const [prospect, internal] = await Promise.all([
+        localizedProposalMail(proposal, "prospect"),
+        localizedProposalMail(proposal, "internal"),
       ]);
-      return buildProposalMail(proposal, t, knowledge);
+      return { prospect, internal };
     },
     async send(channel, message, { request }, idempotencyKey) {
       const isProspect = channel === "prospect";

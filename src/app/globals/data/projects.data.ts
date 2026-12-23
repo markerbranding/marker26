@@ -310,6 +310,7 @@ export type ProjectDiscipline =
 
 export type ProjectBase = {
   slug: string;
+  indexable?: boolean;
   color: string;
   color2: string;
   bgColorGif: string;
@@ -362,7 +363,7 @@ export const projects: ProjectBase[] = [
     categoryKey: "branding",
     disciplineKeys: ["brand-strategy", "logo-design", "visual-identity"],
     sectorKey: "industrial",
-    createdAt: "2024-11-01",
+    createdAt: "2023-02-17",
     featuredInGrid: false,
     featuredInHome: true,
     homeOrder: 1
@@ -449,7 +450,7 @@ export const projects: ProjectBase[] = [
     categoryKey: "branding",
     disciplineKeys: ["logo-design", "visual-identity"],
     sectorKey: "restaurantero",
-    createdAt: "2024-11-01",
+    createdAt: "2020-11-04",
     featuredInGrid: false,
     featuredInHome: false,
     homeOrder: 1
@@ -492,7 +493,7 @@ export const projects: ProjectBase[] = [
     categoryKey: "branding",
     disciplineKeys: ["brand-strategy", "logo-design", "visual-identity", "web-design"],
     sectorKey: "real-estate",
-    createdAt: "2024-11-01",
+    createdAt: "2023-11-21",
     featuredInGrid: false,
     featuredInHome: true,
     homeOrder: 1
@@ -531,7 +532,7 @@ export const projects: ProjectBase[] = [
     categoryKey: "branding",
     disciplineKeys: ["brand-strategy", "naming", "logo-design", "visual-identity"],
     sectorKey: "real-estate",
-    createdAt: "2024-11-01",
+    createdAt: "2023-07-21",
     featuredInGrid: false,
     featuredInHome: true,
     homeOrder: 1
@@ -611,7 +612,7 @@ export const projects: ProjectBase[] = [
     categoryKey: "branding",
     disciplineKeys: ["logo-design", "visual-identity"],
     sectorKey: "imprenta",
-    createdAt: "2018-11-01",
+    createdAt: "2019-08-15",
     featuredInGrid: false,
     featuredInHome: false,
     homeOrder: 1
@@ -692,7 +693,7 @@ export const projects: ProjectBase[] = [
     categoryKey: "branding",
     disciplineKeys: ["brand-strategy", "naming", "logo-design", "visual-identity"],
     sectorKey: "sports",
-    createdAt: "2023-11-01",
+    createdAt: "2022-11-24",
     featuredInGrid: false,
     featuredInHome: true,
     homeOrder: 1
@@ -732,7 +733,7 @@ export const projects: ProjectBase[] = [
     categoryKey: "branding",
     disciplineKeys: ["logo-design", "visual-identity"],
     sectorKey: "imprenta",
-    createdAt: "2024-11-01",
+    createdAt: "2021-03-29",
     featuredInGrid: false,
     featuredInHome: false,
     homeOrder: 1
@@ -766,7 +767,7 @@ export const projects: ProjectBase[] = [
     categoryKey: "branding",
     disciplineKeys: ["brand-strategy", "visual-identity"],
     sectorKey: "nautico",
-    createdAt: "2022-11-01",
+    createdAt: "2022-07-24",
     featuredInGrid: false,
     featuredInHome: false,
     homeOrder: 1
@@ -808,13 +809,14 @@ export const projects: ProjectBase[] = [
     categoryKey: "branding",
     disciplineKeys: ["logo-design", "visual-identity"],
     sectorKey: "veterinario",
-    createdAt: "2022-11-01",
+    createdAt: "2020-10-20",
     featuredInGrid: false,
     featuredInHome: false,
     homeOrder: 1
   },
   {
     slug: "brosweld",
+    indexable: false,
     color: "#273037",
     color2: "#28b791",
     bgColorGif: "#fff",
@@ -826,9 +828,9 @@ export const projects: ProjectBase[] = [
       {
         type: "concepts",
         items: [
-          { key: "heart", image: brosweld1a },
-          { key: "pet", image: brosweld1b },
-          { key: "affection", image: brosweld1c }
+          { key: "union", image: brosweld1a },
+          { key: "integral", image: brosweld1b },
+          { key: "estructuras", image: brosweld1c }
         ]
       },
       {
@@ -855,7 +857,7 @@ export const projects: ProjectBase[] = [
     categoryKey: "branding",
     disciplineKeys: ["logo-design", "visual-identity"],
     sectorKey: "industrial",
-    createdAt: "2019-11-01",
+    createdAt: "2020-04-28",
     featuredInGrid: false,
     featuredInHome: false,
     homeOrder: 1
@@ -863,6 +865,7 @@ export const projects: ProjectBase[] = [
 
   {
     slug: "camaleones",
+    indexable: false,
     color: "#26221d",
     color2: "#b26d09",
     bgColorGif: "#fff",
@@ -912,6 +915,7 @@ export const projects: ProjectBase[] = [
 
   {
     slug: "concepto",
+    indexable: false,
     color: "#161e24",
     color2: "#A16A38",
     bgColorGif: "#fff",
@@ -953,7 +957,7 @@ export const projects: ProjectBase[] = [
     categoryKey: "branding",
     disciplineKeys: ["logo-design", "visual-identity"],
     sectorKey: "real-estate",
-    createdAt: "2021-02-26",
+    createdAt: "2021-04-21",
     featuredInGrid: false,
     featuredInHome: false,
     homeOrder: 1
@@ -961,6 +965,7 @@ export const projects: ProjectBase[] = [
 
   {
     slug: "barreiro",
+    indexable: false,
     color: "#001c4c",
     color2: "#FF8030",
     bgColorGif: "#fff",
@@ -1004,6 +1009,7 @@ export const projects: ProjectBase[] = [
 
   {
     slug: "eje-central",
+    indexable: false,
     color: "#272727",
     color2: "#DD3E26",
     bgColorGif: "#fff",
@@ -1037,7 +1043,7 @@ export const projects: ProjectBase[] = [
     categoryKey: "branding",
     disciplineKeys: ["logo-design", "visual-identity"],
     sectorKey: "arquitectura",
-    createdAt: "2024-01-26",
+    createdAt: "2024-03-24",
     featuredInGrid: false,
     featuredInHome: false,
     homeOrder: 1

@@ -5,6 +5,7 @@ export default createMiddleware({
   locales,
   defaultLocale,
   localePrefix: "always",
+  alternateLinks: false,
 });
 
 export const config = {

@@ -1,10 +1,11 @@
 import type {Metadata} from "next";
 import {getTranslations} from "next-intl/server";
+import {languageAlternates, localizedUrl, noIndex} from "./siteSeo";
 
 export function localizedAlternates(locale: string, path: string): Metadata["alternates"] {
   return {
-    canonical: `/${locale}${path}`,
-    languages: {es: `/es${path}`, en: `/en${path}`},
+    canonical: localizedUrl(locale, path),
+    languages: languageAlternates(path),
   };
 }
 
@@ -19,7 +20,7 @@ export function pageMetadata(
       title: t(`${page}.title`),
       description: t(`${page}.description`),
       alternates: localizedAlternates(locale, path),
-      ...(page === "thankYou" ? {robots: {index: false, follow: true}} : {}),
+      ...(page === "thankYou" ? {robots: noIndex} : {}),
     };
   };
 }

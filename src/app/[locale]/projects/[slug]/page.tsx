@@ -2,6 +2,7 @@ import "./page.scss";
 import Image from "next/image";
 import Link from "next/link";
 import {blurPlaceholder} from "@/app/globals/components/img/blurPlaceholders";
+import {noIndex} from "@/app/globals/lib/siteSeo";
 import {localizedAlternates} from "@/app/globals/lib/localizedMetadata";
 import {notFound} from "next/navigation";
 import {getTranslations} from "next-intl/server";
@@ -64,6 +65,7 @@ export async function generateMetadata({params}: PageProps) {
     title: data.metaTitle ?? data.title ?? data.client,
     description: data.metaDescription ?? data.cardDescription ?? data.description,
     alternates: localizedAlternates(locale, `/projects/${slug}`),
+    ...(project.indexable === false ? {robots: noIndex} : {}),
   };
 }
 

@@ -65,6 +65,27 @@ function setup(accept: (channel: string, attempt: number) => boolean = () => tru
   return { calls, deliver };
 }
 
+function renderMail(proposal: IssuedProposal) {
+  return {
+    prospect: render(proposal, "prospect"),
+    internal: render(proposal, "internal"),
+  };
+}
+
+function translations(locale: ProposalRequest["locale"]) {
+  const messages = JSON.parse(readFileSync(`src/messages/${locale}.json`, "utf8"));
+  const config = { locale, messages, onError: (error: unknown) => { throw error; } };
+  return {
+    t: createTranslator({ ...config, namespace: "MarkerQuotation" }),
+    knowledge: createTranslator(config),
+  };
+}
+
+function render(proposal: IssuedProposal, audience: "prospect" | "internal") {
+  const { t, knowledge } = translations(audience === "internal" ? "es" : proposal.request.locale);
+  return buildProposalMail(proposal, audience, t, knowledge);
+}
+
 test("recalculates, emits Merida calendar dates, and records consent without changing investment", async () => {
   const { calls, deliver } = setup();
   const data = request({ contact: { email: "prospect@example.test", marketingConsent: true, budget: "phased", notes: "<script>alert(1)</script>" } });
@@ -76,7 +97,7 @@ test("recalculates, emits Merida calendar dates, and records consent without cha
   assert.equal(proposal.issueDate, "2026-12-16");
   assert.equal(proposal.validThrough, "2027-01-15");
   assert.match(JSON.stringify(proposal), /marker-commercial-communications/);
-  const mail = buildProposalMail(proposal, (key) => key, (key) => key);
+  const mail = renderMail(proposal);
   assert(mail.internal.html.includes("&lt;script&gt;"));
   assert(!mail.internal.html.includes("<script>"));
   assert(!mail.prospect.text.includes(data.contact.email));
@@ -134,7 +155,11 @@ test("partial and custom quote emails omit unpriced amounts", async () => {
   const onlyMarketing = request({ locale: "en", configuration: { catalogVersion, digitalMarketing: true } });
   assert.equal((await deliver(onlyMarketing, "test")).status, 200);
   assert.equal(calls[0].proposal.quote.amounts, null);
-  assert(!buildProposalMail(calls[0].proposal, (key) => key, (key) => key).prospect.text.includes("summary.subtotal"));
+  const { prospect, internal } = renderMail(calls[0].proposal);
+  assert(!prospect.text.includes(translations("en").t("summary.subtotal")));
+  assert(!internal.text.includes(translations("es").t("summary.subtotal")));
+  assert.match(internal.subject, /Valoración personalizada/);
+  assert.match(internal.text, /Sin proporcionar/);
   const partial = request({ configuration: { catalogVersion, digitalMarketing: true, web: { service: "landing-page" } } });
   assert.equal((await deliver(partial, "test")).status, 200);
   assert.equal(calls[2].proposal.quote.status, "partial");
@@ -178,12 +203,11 @@ for (const locale of ["es", "en"] as const) {
     assert.equal(proposal.quote.amounts?.subtotalMinor, 7_350_000);
     assert.equal(proposal.quote.status, "partial");
     assert.equal(proposal.quote.isMinimum, true);
-    const messages = JSON.parse(readFileSync(`src/messages/${locale}.json`, "utf8"));
-    const config = { locale, messages, onError: (error: unknown) => { throw error; } };
-    const t = createTranslator({ ...config, namespace: "MarkerQuotation" });
-    const knowledge = createTranslator(config);
-    const mail = buildProposalMail(proposal, t, knowledge);
-    for (const part of Object.values(mail)) {
+    const mail = renderMail(proposal);
+    for (const channel of ["prospect", "internal"] as const) {
+      const part = mail[channel];
+      const language = channel === "internal" ? "es" : locale;
+      const { t, knowledge } = translations(language);
       assert(part.text.includes(proposal.id));
       for (const key of ["webContent.pages.about", "webContent.catalogs.blog", "marketing.goals.ads", "marketing.goals.organic", "summary.partialNote"]) {
         assert(part.text.includes(t(key)), key);
@@ -191,13 +215,40 @@ for (const locale of ["es", "en"] as const) {
       assert(part.text.includes(knowledge("MarkerKnowledge.commerceFeatures.user-accounts")));
       assert(part.text.includes(knowledge("MarkerKnowledge.commerceFeatures.recurring-payments")));
       assert(part.text.includes(knowledge("MarkerKnowledge.complements.additional-language.label")));
-      assert(part.html.includes(`lang="${locale}"`));
+      assert(part.html.includes(`lang="${language}"`));
+      for (const [field, value] of [["subtotal", 73_500], ["tax", 11_760], ["total", 85_260]] as const) {
+        const line = part.text.split("\n").find((text) => text.startsWith(t(`summary.${field}`) + ":"));
+        assert(line?.includes(new Intl.NumberFormat(language === "es" ? "es-MX" : "en").format(value)), field);
+      }
+      assert.match(part.html, /src="https:\/\/marker\.com\.mx\/email\/marker-logo\.png"/);
+      assert.match(part.html, new RegExp(`https://marker\\.com\\.mx/${language}/legal/privacy`));
     }
     assert(mail.internal.html.includes("&lt;img src=x&gt;"));
     assert(!mail.prospect.text.includes("Internal only"));
-    assert(mail.internal.text.includes(t("mail.consentAt")));
+    assert(mail.internal.text.includes(translations("es").t("mail.consentAt")));
+    assert(mail.internal.text.includes(translations("es").t(`mail.languageName.${locale}`)));
+    assert.match(mail.internal.subject, /Nueva solicitud de cotización.*Marketing Digital.*73,500.*IVA/i);
+    assert.equal(mail.prospect.subject, translations(locale).t("mail.subject"));
+    assert(mail.prospect.html.includes(translations(locale).t("mail.preheader")));
+    assert(mail.prospect.text.includes(`https://marker.com.mx/${locale}/contact`));
   });
 }
+
+test("mail escapes optional contact fields and preserves the prospect’s original comments", async () => {
+  const { calls, deliver } = setup();
+  const notes = '“Diseño & desarrollo” <img src="x">\n' + "x".repeat(1800);
+  await deliver(request({
+    locale: "en",
+    contact: { email: "prospect@example.test", name: "Ana & <Equipo>", company: "O’Connor", notes, marketingConsent: true },
+  }), "test");
+  const { prospect, internal } = renderMail(calls[0].proposal);
+  assert.match(prospect.html, /Hello, Ana &amp; &lt;Equipo&gt;/);
+  assert(internal.text.includes(notes));
+  assert(internal.html.includes("&lt;img src=&quot;x&quot;&gt;<br>"));
+  assert(!prospect.text.includes(notes));
+  assert(internal.text.includes("Autorizado"));
+  assert(!internal.html.includes('<img src="x">'));
+});
 
 test("delivery requires explicit approval and uses the contact recipient only when no quote override exists", () => {
   const env = { RESEND_API_KEY: "test", RESEND_FROM_EMAIL: "sender@example.test", CONTACT_RECEIVER_EMAIL: "contact@example.test" };

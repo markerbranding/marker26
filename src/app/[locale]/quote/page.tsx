@@ -1,3 +1,5 @@
+import {localizedAlternates} from "@/app/globals/lib/localizedMetadata";
+import {publicPaths} from "@/app/globals/lib/siteSeo";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import PageBackgroundSetter from "@/app/globals/components/background/PageBackgroundSetter";
@@ -15,10 +17,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: t("metaTitle"),
     description: t("metaDescription"),
-    alternates: {
-      canonical: `/${locale}/quote`,
-      languages: { es: "/es/quote", en: "/en/quote" },
-    },
+    alternates: localizedAlternates(locale, publicPaths.quote),
   };
 }
 

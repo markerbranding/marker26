@@ -1,4 +1,5 @@
 import {pageMetadata} from "@/app/globals/lib/localizedMetadata";
+import {publicPaths} from "@/app/globals/lib/siteSeo";
 import "./page.scss";
 import HubspotForm from "@/app/globals/components/forms/HubspotForm";
 import PageBackgroundSetter from "@/app/globals/components/background/PageBackgroundSetter";
@@ -8,7 +9,7 @@ import GoogleMap from "@/app/globals/components/map/GoogleMap";
 import Accordion, { type AccordionItem } from "@/app/globals/components/accordion/Accordion";
 import ContactForm from "@/app/globals/components/forms/ContactForm";
 
-export const generateMetadata = pageMetadata("contact", "/contact");
+export const generateMetadata = pageMetadata("contact", publicPaths.contact);
 
 export default function ContactPageSection() {
 

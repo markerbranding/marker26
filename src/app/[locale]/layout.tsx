@@ -16,9 +16,11 @@ import Footer from "../globals/components/footer/Footer";
 import { Toaster } from "sonner";
 import WAButton from "../globals/components/nav/WhatsApp";
 
+import {siteOrigin} from "@/app/globals/lib/siteSeo";
+
 export const metadata: Metadata = {
   title: "Marker",
-  metadataBase: new URL("https://marker.com.mx"),
+  metadataBase: new URL(siteOrigin),
   icons: {
     icon: [
       { url: "/favicon/favicon-96x96.png", type: "image/png", sizes: "96x96" },

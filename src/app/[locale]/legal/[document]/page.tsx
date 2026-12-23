@@ -1,3 +1,5 @@
+import {localizedAlternates} from "@/app/globals/lib/localizedMetadata";
+import {noIndex} from "@/app/globals/lib/siteSeo";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -23,12 +25,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${t(`${key}.title`)} | Marker`,
     description: t(`${key}.description`),
-    metadataBase: new URL("https://marker.com.mx"),
-    alternates: {
-      canonical: `/${locale}/legal/${key}`,
-      languages: { es: `/es/legal/${key}`, en: `/en/legal/${key}` },
-    },
-    robots: { index: false, follow: true },
+    alternates: localizedAlternates(locale, `/legal/${key}`),
+    robots: noIndex,
   };
 }
 

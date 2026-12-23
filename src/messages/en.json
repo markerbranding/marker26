@@ -1,27 +1,27 @@
 {
   "Seo": {
     "home": {
-      "title": "Marker | Branding, web development and digital marketing agency",
-      "description": "An agency in Mérida, Mexico. We bring together brand strategy, visual identity, web development and digital marketing."
+      "title": "Branding, Web Development & Digital Marketing Agency | Marker",
+      "description": "Branding, custom web development and digital marketing agency in Mérida, Mexico. Strategy, creativity and technology to grow your business."
     },
     "about": {
-      "title": "About us | Marker",
-      "description": "Meet Marker’s multidisciplinary team and learn how we build brands, websites and communication strategies."
+      "title": "Branding & Brand Strategy Agency in Mérida, Mexico | Marker",
+      "description": "Meet Marker, a multidisciplinary agency in Mérida, Mexico, specializing in brand strategy, visual identity, web development and digital marketing."
     },
     "projects": {
-      "title": "Branding and web development projects | Marker",
-      "description": "Explore Marker’s portfolio of brand strategy, visual identity, web development and communication projects."
+      "title": "Branding, Web Design & Digital Marketing Portfolio | Marker",
+      "description": "Explore brand strategy, naming, visual identity, web development and digital marketing projects by Marker across different industries."
     },
     "contact": {
-      "title": "Contact | Marker",
-      "description": "Get in touch with Marker to discuss your branding, web development or digital marketing project."
+      "title": "Contact & Quotes for Branding, Web and Marketing | Marker",
+      "description": "Contact Marker, an agency in Mérida, Yucatán, Mexico. Let's discuss your branding, visual identity, web development or digital marketing project."
     },
     "web": {
-      "title": "Custom web development | Marker",
-      "description": "We design and develop custom websites, from landing pages to corporate websites and online stores."
+      "title": "Custom Web Development with SEO & GEO | Marker",
+      "description": "Custom web design and development with Next.js and Sanity in Mexico: corporate websites, landing pages and online stores, with SEO and GEO foundations."
     },
     "thankYou": {
-      "title": "Thank you for contacting us | Marker",
+      "title": "Thank You for Contacting Us | Marker",
       "description": "Confirmation that Marker received your message."
     }
   },
@@ -29,299 +29,321 @@
     "home": "Home",
     "projects": "Projects",
     "services": "Services",
-    "about": "About",
+    "about": "About Us",
     "blog": "Blog",
     "contact": "Contact",
-    "quote": "Quote"
+    "quote": "Get a Quote"
   },
   "Home": {
-    "heroTitle": "Branding, publicidad y desarrollo web",
-    "heroSubtitle": "Creamos estrategias de marca para crecer tu negocio.",
-    "heroDescription": "Nos especializamos en crear marcas a través del diseño de estrategias de posicionamiento para las empresas, con base en la identificación de sus valores y la estructura de diferenciadores.",
-    "heroPrimaryCta": "Más información",
-    "heroSecondaryCta": "Ver proyectos",
-    "servicesTitle": "Nuestros servicios",
-    "introTitle": "Enfoque",
-    "introH2": "Nos especializamos en crear marcas a través del diseño de estrategias de posicionamiento para las empresas, con base en la identificación de sus valores y la estructura de diferenciadores.",
-    "introP": "Nos especializamos en crear marcas a través del diseño de estrategias de posicionamiento para las empresas.",
-    "recentProjectsPrefix": "Portafolio",
-    "recentProjectsTitle": "Proyectos destacados",
-    "recentProjectsCta": "Ver portafolio",
-    "openProject": "Abrir proyecto"
+    "heroTitle": "Branding, web development and digital marketing agency",
+    "heroSubtitle": "We make the value of your brand visible.",
+    "heroDescription": "We combine strategy, creativity and technology to build brands that stand out, create digital experiences that connect and generate opportunities for growth.",
+    "heroPrimaryCta": "Learn more",
+    "heroSecondaryCta": "View projects",
+    "servicesTitle": "Our services",
+    "introTitle": "Our approach",
+    "introH2": "We believe the best solutions begin with understanding each business's challenges. We challenge conventions and explore new possibilities through strategy, creativity and technology.",
+    "introP": "Beyond delivering projects, we create solutions that add value to business operations and competitiveness.",
+    "recentProjectsPrefix": "Portfolio",
+    "recentProjectsTitle": "Featured projects",
+    "recentProjectsCta": "View portfolio",
+    "openProject": "Open project"
   },
-  "ServiceWeb":{
-    "heroTitle": "Desarrollo web",
-    "heroSubtitle": "¿Listo para escalar tu negocio?",
-    "introValueTitle": "Te garantizamos que obtendrás el mejor sitio web del mercado actual",
-    "introValueDescription": "Y lo sabemos con certeza porque te ofrecemos"
+  "ServiceWeb": {
+    "heroTitle": "Web development",
+    "heroSubtitle": "Ready to grow your business?",
+    "introValueTitle": "A custom website designed to grow your business",
+    "introValueDescription": "Here are the benefits we offer"
   },
   "About": {
-    "heroTitle": "Agencia especializada en branding y comunicación",
-    "heroSubtitle": "En Marker encontrarás a un equipo multidisciplinario.",
-    "heroDescription": "En Marker encontrarás a un equipo multidisciplinario apasionado por lo que hace y motivado por lo que puede lograr para tu marca. Motivado por lo que puede lograr para tu marca.",
-    "heroPrimaryCta": "Más de nosotros",
-    "whatWeDoTitle": "Quiénes somos & qué hacemos",
-    "whatWeDoDescription": "Somos una agencia creativa que inicia en 2019 con la visión de ayudar a otras empresas a lograr un posicionamiento en el mercado, a través de una comunicación efectiva y relevante para su audiencia. Lo hacemos mediante estrategias que logren identificar y conocer al consumidor meta, los valores que persigue y desea obtener a cambio, y con ello podamos ayudar a las empresas a moldear su personalidad y oferta, logrando un mayor grado de atracción durante la etapa de compra.",
+    "heroTitle": "An agency specializing in branding and digital marketing",
+    "heroSubtitle": "At Marker, you'll find a multidisciplinary team.",
+    "heroDescription": "We work alongside entrepreneurs and businesses in Mexico to bring new business ideas to life, strengthen established brands and explore new opportunities for growth.",
+    "heroPrimaryCta": "Get to know us",
+    "whatWeDoTitle": "Who we are and what we do",
+    "whatWeDoDescription": "Marker was founded in 2019 with a vision of helping businesses discover their potential and build brands that stand out. Our experience across industries has broadened our perspective and expanded our capabilities, bringing together disciplines and technologies to offer increasingly comprehensive solutions aligned with our clients' challenges.",
     "coldNumbers": {
       "years": {
-        "title": "Años",
-        "description": "Creando marcas, experiencias digitales y estrategias que generan valor."
+        "title": "Years of experience",
+        "description": "Building brands and developing creative solutions."
       },
       "projects": {
-        "title": "Proyectos realizados",
-        "description": "Proyectos desarrollados para empresas de diferentes industrias y mercados."
+        "title": "Projects completed",
+        "description": "Turning ideas and challenges into solutions with strategic value."
       },
       "clients": {
-        "title": "Nichos satisfechos",
-        "description": "Marcas que han confiado en nosotros para construir y fortalecer su presencia."
+        "title": "Business sectors",
+        "description": "Diverse industries that broaden our perspective and problem-solving capabilities."
       }
     },
-    "motivationTitle": "Motivación",
-    "motivationSubtitle": "Qué nos motiva",
+    "motivationTitle": "Motivation",
+    "motivationSubtitle": "What drives us",
     "motivationDescription": [
-      "Los retos… y el branding lo es. Nos motiva encarar cada proyecto de forma independiente e integral porque ninguna marca es igual, desde su visión, valores, productos, servicios, hasta su operación y forma de hacer las cosas, todo forma parte de la ecuación para alcanzar un resultado exitoso.",
-      "Nos apasiona crear estrategias junto contigo, que te permitirán llamar la atención de aquellos en busca de lo que ofreces. Nuestro objetivo es ayudarte a que tus clientes obtengan la mejor versión de ti."
+      "Challenges… and branding is one of them. We approach each project individually and holistically because no two brands are alike. Its vision, values, products, services, operations and way of doing things are all part of the equation for a successful outcome."
     ],
-    "motivationImageAlt": "Nuestra motivación como agencia de branding"
+    "motivationParagraph1": "Every business has its own story, vision, aspirations and way of doing things. We want to understand what lies behind each brand, ask the right questions and work with our clients to discover possibilities they may not yet have explored.",
+    "motivationParagraph2": "We help new brands find their place in the market and chart a clear path for their development and evolution. We also support established brands as they grow, launch new products and undertake rebranding projects.",
+    "motivationImageAlt": "What drives us as a branding agency",
+    "teamTitle": "Marker is led by",
+    "team": {
+      "miguel": {
+        "name": "Miguel Espinosa",
+        "position": "Creative Director – Co-founder",
+        "description": "Graphic designer with a master's degree in 3D animation and over 20 years of professional experience. Specializing in brand strategy and visual identity, he combines his expertise in branding and web development to create custom business solutions."
+      },
+      "oswaldo": {
+        "name": "Oswaldo Ancona",
+        "position": "Administrative Director – Co-founder",
+        "description": "Engineer with a master's degree in finance and nearly 20 years of business experience. He brings a strategic business perspective to Marker, focused on administrative and financial management, planning and the agency's sustainable growth."
+      },
+      "adibe": {
+        "name": "Adibe Mena",
+        "position": "Marketing Director",
+        "description": "With 15 years of marketing experience, she leads the development of digital strategies to strengthen brand positioning, aligning communication and advertising initiatives with each brand's strategy and business objectives."
+      }
+    }
   },
-  "Contact":{
-    "heroTitle": "Contáctanos, estamos para ayudarte",
-    "heroSubtitle": "Estrategias de posicionamiento de marca.",
-    "heroCta1": "Contáctanos",
-    "heroCta2": "Cotizar proyecto",
-    "titleContactData": "Datos de contacto",
-    "faqSubtitle": "Preguntas frecuentes",
-    "faqTitle": "Si tu pregunta no se responde aquí, no dudes en contactarnos a través de los medios indicados más arriba.",
+  "Contact": {
+    "heroTitle": "Get in touch. We're here to help.",
+    "heroSubtitle": "Let's talk about your next project.",
+    "heroCta1": "Contact us",
+    "heroCta2": "Get a quote",
+    "titleContactData": "Contact information",
+    "faqSubtitle": "Frequently asked questions",
+    "faqTitle": "If you don't find the answer you're looking for, reach out using any of the contact options above.",
     "faq": [
       {
         "id": "01",
-        "header": "¿Qué tipo de sitios web desarrollan?",
-        "content":
-        [
-          "Desarrollamos sitios web a medida enfocados en rendimiento, experiencia de usuario y posicionamiento.",
-          "Cada proyecto se diseña y desarrolla de acuerdo con las necesidades específicas de la marca."
+        "header": "What types of websites do you develop?",
+        "content": [
+          "We build custom websites focused on performance, user experience and search visibility.",
+          "Each project is designed and developed around the specific needs of the brand."
         ]
       },
       {
         "id": "02",
-        "header": "¿Trabajan con WordPress?",
-        "content": "Nuestro enfoque principal es desarrollo a medida con tecnologías modernas."
+        "header": "Do you work with WordPress?",
+        "content": "We focus on custom development using technologies like Next.js and Sanity, without relying on pre-built templates."
       },
       {
         "id": "03",
-        "header": "¿Trabajan con WordPress?",
-        "content": "Nuestro enfoque principal es desarrollo a medida con tecnologías modernas."
+        "header": "Can I hire branding services separately?",
+        "content": "Yes. You can commission brand strategy, naming and visual identity separately or combine them in a comprehensive project."
       },
       {
         "id": "04",
-        "header": "¿Trabajan con WordPress?",
-        "content": "Nuestro enfoque principal es desarrollo a medida con tecnologías modernas."
+        "header": "Can you work with businesses outside Mérida?",
+        "content": "Yes. We can work remotely with businesses in other cities across Mexico and internationally."
       },
       {
         "id": "05",
-        "header": "¿Trabajan con WordPress?",
-        "content": "Nuestro enfoque principal es desarrollo a medida con tecnologías modernas."
+        "header": "How can I find out how much a project costs?",
+        "content": "Use our quote builder to configure the services you need in a few simple steps and get an estimated investment."
       },
       {
         "id": "06",
-        "header": "¿Trabajan con WordPress?",
-        "content": "Nuestro enfoque principal es desarrollo a medida con tecnologías modernas."
+        "header": "How do we start a project?",
+        "content": "Let's discuss your business needs so we can define the scope and prepare a proposal aligned with your objectives."
       }
     ]
   },
-
   "ContactForm": {
     "fields": {
-      "name": "Nombre",
-      "lastName": "Apellido",
-      "phone": "Teléfono",
-      "email": "Correo electrónico",
-      "city": "Ciudad",
-      "company": "Empresa",
-      "service": "Servicio de interés",
-      "budget": "Presupuesto",
-      "comments": "Comentarios"
+      "name": "First name",
+      "lastName": "Last name",
+      "phone": "Phone",
+      "email": "Email",
+      "city": "City",
+      "company": "Company",
+      "service": "Service of interest",
+      "budget": "Budget",
+      "comments": "Comments"
     },
-
     "services": {
-      "branding": "Branding (Estrategia + Logo + Identidad)",
-      "identity": "Logo + Identidad",
-      "web": "Desarrollo Web",
-      "ecommerce": "Ecommerce",
-      "marketing": "Marketing + Publicidad"
+      "branding": "Branding (Strategy + Logo + Identity)",
+      "identity": "Logo + Visual Identity",
+      "web": "Web Development",
+      "ecommerce": "E-commerce",
+      "marketing": "Marketing + Advertising"
     },
-
-    "select": "Selecciona una opción",
-    "selectBudget": "Selecciona un presupuesto",
-    "selectServiceFirst": "Selecciona primero un servicio",
-
+    "select": "Select an option",
+    "selectBudget": "Select a budget",
+    "selectServiceFirst": "Select a service first",
     "budgets": {
       "15k-25k": "$15,000 – $25,000 MXN",
       "25k-40k": "$25,000 – $40,000 MXN",
       "40k-60k": "$40,000 – $60,000 MXN",
       "50k-75k": "$50,000 – $75,000 MXN",
       "60k-80k": "$60,000 – $80,000 MXN",
-      "60k+": "Más de $60,000 MXN",
+      "60k+": "Over $60,000 MXN",
       "75k-100k": "$75,000 – $100,000 MXN",
-      "80k+": "Más de $80,000 MXN",
+      "80k+": "Over $80,000 MXN",
       "80k-120k": "$80,000 – $120,000 MXN",
       "100k-150k": "$100,000 – $150,000 MXN",
-      "120k+": "Más de $120,000 MXN",
+      "120k+": "Over $120,000 MXN",
       "120k-180k": "$120,000 – $180,000 MXN",
-      "150k+": "Más de $150,000 MXN",
+      "150k+": "Over $150,000 MXN",
       "180k-250k": "$180,000 – $250,000 MXN",
-      "250k+": "Más de $250,000 MXN"
+      "250k+": "Over $250,000 MXN"
     },
-
     "privacy": {
-      "before": "He leído y acepto la",
-      "link": "Política de Privacidad"
+      "before": "I have read and accept the",
+      "link": "Privacy Notice"
     },
-
-    "submit": "Enviar",
-    "sending": "Enviando...",
-    "success": "Gracias. Hemos recibido tu información y nos pondremos en contacto contigo.",
+    "submit": "Send",
+    "sending": "Sending...",
+    "success": "Thank you. We've received your information and will be in touch.",
     "errors": {
-      "privacy": "Debes aceptar la Política de Privacidad.",
-      "generic": "No pudimos enviar tu información. Inténtalo nuevamente."
+      "privacy": "You must accept the Privacy Notice.",
+      "generic": "We couldn't send your information. Please try again."
     }
   },
-  
   "HorizontalScroll": {
     "title": {
-      "h2": "Exploramos y construimos marcas",
-      "p": "Una breve descripción del bloque…"
+      "h2": "We explore and build brands",
+      "p": "We combine strategy, design and technology to move your brand forward."
     },
     "items": {
-      "item1": { "title": "Branding", "description": "Texto 1" },
-      "item2": { "title": "Web", "description": "Texto 2" },
-      "item3": { "title": "Marketing", "description": "Texto 3" }
+      "item1": {
+        "title": "Branding",
+        "description": "We build distinctive brands on strategic foundations."
+      },
+      "item2": {
+        "title": "Web",
+        "description": "We create digital experiences tailored to your business."
+      },
+      "item3": {
+        "title": "Marketing",
+        "description": "We connect your brand with its audiences and business objectives."
+      }
     }
   },
-  
   "Services": {
-    "sectionTitle": "Servicios",
-    "sectionSubtitle": "Ofrecemos valor real",
+    "sectionTitle": "Services",
+    "sectionSubtitle": "We deliver real value",
     "items": {
       "branding": {
-        "title": "Branding + Estrategia de marca",
-        "excerpt": "Para lograrlo partimos de la esencia de la marca: quién es, qué hace, cómo lo hace, para quién lo hace, qué lo motiva, a quién debe interesarle, por qué debe interesarle, son algunos de los cuestionamiento que debemos formularnos para dar inicio a la estrategia.",
-        "cta": "Ver servicio"
+        "title": "Branding + Brand Strategy",
+        "excerpt": "We research each business, its competitive landscape and audience needs to uncover opportunities for differentiation and define positioning strategies that guide brand and communication decisions.",
+        "cta": "View service"
       },
       "identity": {
-        "title": "Logo + Identidad visual",
-        "excerpt": "Para lograrlo partimos de la esencia de la marca: quién es, qué hace, cómo lo hace, para quién lo hace, qué lo motiva, a quién debe interesarle, por qué debe interesarle, son algunos de los cuestionamiento que debemos formularnos para dar inicio a la estrategia.",
-        "cta": "Ver servicio"
+        "title": "Logo + Visual Identity",
+        "excerpt": "We translate brand strategy into names, logos and visual identity systems with a personality of their own, designed to build recognition, maintain consistency across touchpoints and support business growth.",
+        "cta": "View service"
       },
       "web": {
-        "title": "Desarrollo web + SEO",
-        "excerpt": "Para lograrlo partimos de la esencia de la marca: quién es, qué hace, cómo lo hace, para quién lo hace, qué lo motiva, a quién debe interesarle, por qué debe interesarle, son algunos de los cuestionamiento que debemos formularnos para dar inicio a la estrategia.",
-        "cta": "Ver servicio"
+        "title": "Web Development + SEO/GEO",
+        "excerpt": "We design and build custom web platforms integrating brand identity, content management, functionality and automation, with technologies focused on performance, security and visibility in search engines and AI-powered search.",
+        "cta": "View service"
       },
       "marketing": {
-        "title": "Publicidad",
-        "excerpt": "Para lograrlo partimos de la esencia de la marca: quién es, qué hace, cómo lo hace, para quién lo hace, qué lo motiva, a quién debe interesarle, por qué debe interesarle, son algunos de los cuestionamiento que debemos formularnos para dar inicio a la estrategia.",
-        "cta": "Ver servicio"
+        "title": "B2B and B2C Marketing",
+        "excerpt": "We combine strategy, creativity, advertising and technology to build digital ecosystems focused on customer acquisition, connecting content, channels and measurement tools with each business's commercial objectives.",
+        "cta": "View service"
       }
     }
   },
   "Clients": {
-    "clientsTitle": "Nuestros clientes",
-    "clientsSubtitle": "Marcas con las que hemos trabajado",
-    "items":{
-      "nonacsa":{
-        "company": "Nonacsa, una empresa especializada en sistemas de acero para la industria"
+    "clientsTitle": "Our clients",
+    "clientsSubtitle": "Brands we've worked with",
+    "items": {
+      "nonacsa": {
+        "company": "Nonacsa, a company specializing in steel systems for industrial applications"
       },
-      "altozano":{
-        "company": "Altozano, una marca de desarrollos inmobiliarios en varias ubicaciones en México"
+      "altozano": {
+        "company": "Altozano, a real estate development brand with locations across Mexico"
       },
-      "nestea":{
-        "company": "Nestea, una marca de concentrados de té de limón"
+      "nestea": {
+        "company": "Nestea, a brand of lemon tea beverages and concentrates"
       },
-      "chapur":{
-        "company": "Gran Chapur, un corporativo yucateco de retail con más de 75 años"
+      "chapur": {
+        "company": "Gran Chapur, a Yucatán-based retail group with over 75 years of experience"
       },
-      "deliciosa":{
-        "company": "Concentrados Deliciosa, una marca de concentrados de horchata, horchata de coco, jamaica y tamarindo con más de 50 años en México"
+      "deliciosa": {
+        "company": "Concentrados Deliciosa, a Mexican brand of horchata, coconut horchata, hibiscus and tamarind concentrates with over 50 years in the market"
       },
-      "rivero":{
-        "company": "Avena Rivero, una marca de avena en hojuela y avena en polvo para licuados."
+      "rivero": {
+        "company": "Avena Rivero, a brand of rolled oats and powdered oats for smoothies"
       },
-      "proalmex":{
-        "company": "Proalmex, un corporativo de la industria alimenticia en México desde 1972 "
+      "proalmex": {
+        "company": "Proalmex, a Mexican food industry group operating since 1972"
       },
-      "iotam":{
-        "company": "Iotam, una empresa líder especializada en la fabricación y diseño de soluciones de hardware IoT de última generación"
+      "iotam": {
+        "company": "IOTAM, a company specializing in the design and manufacture of hardware and technology solutions for the Internet of Things (IoT)"
       },
-      "suhissa":{
-        "company": "Suhissa, una empresa que brinda tecnologías para una medición precisa de los procesos de agua de uso industrial, comercial y municipal"
+      "suhissa": {
+        "company": "Suhissa, a company providing technology for precise water measurement in industrial, commercial and municipal processes"
       },
-      "emeka":{
-        "company": "Emeká, un desarrollador inmobiliario en el sureste mexicano"
+      "concepto": {
+        "company": "Concepto Master Broker, a company specializing in real estate consulting and project sales"
       },
-      "linmex":{
-        "company": "Linmex, un desarrollador inmobiliario enfocaso en inversión inmobiliaria"
+      "emeka": {
+        "company": "Emeká, a real estate developer creating homes with a human-centered and functional vision"
       },
-      "grandmarina":{
-        "company": "Grand Marina Kinuh, un complejo turístico en Telchac Puerto conformado por una marina, villas y un restaurante"
+      "linmex": {
+        "company": "Linmex, a real estate developer focused on investment opportunities"
       },
-      "sany":{
-        "company": "Sany, una marca de ingeniería y venta de maquinaria vial y pesada en México, de origen Chino"
+      "grandmarina": {
+        "company": "Grand Marina Kinuh, a tourist destination in Telchac Puerto featuring a marina, villas and a restaurant"
       },
-      "fotoideas":{
-        "company": "Fotoideas, una empresa dedicada a la impresión de productos personalizados en México"
+      "sany": {
+        "company": "Sany, a Chinese brand specializing in heavy and road construction machinery in Mexico"
       },
-      "mg":{
-        "company": "MG Promotora de Vivienda es una empresa de desarrollo inmobiliario en Yucatán, con más de 2000 viviendas entregadas y 18 años de experiencia."
+      "fotoideas": {
+        "company": "Fotoideas, a company dedicated to printing personalized products in Mexico"
       },
-      "valiplas":{
-        "company": "Valiplas, una marca comercial mexicana de artículos de plástico para el hogar, limpieza y cocina."
+      "mg": {
+        "company": "MG Promotora de Vivienda, a real estate developer in Yucatán with over 2,000 homes delivered and 18 years of experience"
       },
-      "futfastcoins":{
-        "company": "Valiplas, una marca comercial mexicana de artículos de plástico para el hogar, limpieza y cocina."
+      "valiplas": {
+        "company": "Valiplas, a Mexican brand of plastic household, cleaning and kitchen products"
       },
-      "luxperpetua":{
-        "company": "Lux Perpetua, un centro de arte contemporáneo en Mérida, Yucatán, dedicado a exposiciones, artistas nacionales e internacionales y proyectos culturales"
+      "futfastcoins": {
+        "company": "Fut Fast Coins, a digital services platform for EA Sports FC players"
+      },
+      "luxperpetua": {
+        "company": "Lux Perpetua, a contemporary art center in Mérida, Yucatán, dedicated to exhibitions, national and international artists, and cultural projects"
       }
     }
   },
   "Testimonials": {
-    "title": "Testimonios",
-    "subtitle": "Lo que dicen nuestros clientes",
-    "ariaLabel": "Carrusel de testimonios",
-    "prev": "Anterior",
-    "next": "Siguiente",
+    "title": "Testimonials",
+    "subtitle": "What our clients say",
+    "ariaLabel": "Testimonials carousel",
+    "prev": "Previous",
+    "next": "Next",
     "items": {
       "linmex": {
-        "role": "Co-fundador",
-        "quote": "La colaboración con Marker a través de Miguel fue extraordinaria. Sin lugar a duda son un equipo altamente experimentado y con una gran calidad humana."
+        "role": "Co-founder",
+        "quote": "Working with Marker through Miguel was extraordinary. Without a doubt, they are a highly experienced team with great human warmth."
       },
       "emeka": {
-        "role": "Director General",
-        "quote": "Excelente servicio, atención y calidad de las páginas web que nos han hecho. Muy satisfecho con su trabajo."
+        "role": "CEO",
+        "quote": "Excellent service, attention and quality in the websites they've built for us. Very satisfied with their work."
       },
       "setgo": {
-        "role": "Director General",
-        "quote": "Recomendamos MARKER una empresa que da una solución única a tus necesidades además que ofrecen un distintivo en ellas y con profesionalismo."
+        "role": "CEO",
+        "quote": "We recommend MARKER, a company that provides unique solutions to your needs, bringing distinction and professionalism to their work."
       },
       "haustiere": {
-        "role": "Fundador",
-        "quote": "Los recomiendo ampliamente, estoy encantado con todo lo que me han ayudado. Hacen un trabajo excepcional desde el primer contacto."
+        "role": "Founder",
+        "quote": "I highly recommend them. I'm delighted with everything they've helped me with. They do exceptional work from the very first contact."
       }
     }
   },
   "Projects": {
-    "heroTitle": "Proyectos de Branding, Marketing y Desarrollo Web",
-    "heroSubtitle": "Diseñamos con estrategia, para lograr un impacto real.",
-    "section": "Proyectos",
-    "titleDescription": "Antecedentes de la marca",
-    "titleWeDo": "Qué hicimos",
-    "titleYear": "Inicio del proyecto",
-    "titleChallenge": "Qué necesitaba resolverse",
-    "titleSolution": "Proceso creativo",
+    "heroTitle": "Branding, Marketing and Web Development Projects",
+    "heroSubtitle": "We design with strategy to make a real impact.",
+    "section": "Projects",
+    "titleDescription": "Brand background",
+    "titleWeDo": "What we did",
+    "titleYear": "Project start",
+    "titleChallenge": "The challenge",
+    "titleSolution": "Creative process",
     "aboutProjectLabel": "About the project",
     "nextProject": "Next project",
-    "projectSector": "Sector",
+    "projectSector": "Industry",
     "projectDisciplines": "Disciplines",
     "projectYear": "Year",
     "projectLogo": "{client} logo",
@@ -345,10 +367,10 @@
       "cardDescription": "Rebranding for a hydraulic technology company",
       "disciplines": [
         "Brand strategy",
-        "Logo redesign",
+        "Logo design",
         "Visual identity"
       ],
-      "description": "We developed a brand strategy and a new visual identity for Suhissa, a hydraulic engineering company, to communicate its technological expertise and strengthen its position in the industrial sector.",
+      "description": "We developed a brand strategy and new visual identity for Suhissa, a hydraulic engineering company, to communicate its technological expertise and strengthen its positioning within the industrial sector.",
       "concepts": {
         "systems": "Systems",
         "world": "World",
@@ -356,325 +378,644 @@
         "water": "Water"
       },
       "editorial": {
-        "concept": "Our research showed that what sets Suhissa apart is the technology it uses to measure water. This insight led us to rethink its visual identity.",
-        "identity": "The new symbol brings together four ideas: measurement systems, the world in which they are used, a commitment to service, and water. Together, they form a visual language with a technological and industrial character."
+        "concept": "During our research, we identified that what truly set Suhissa apart was not water itself, but the technology used to measure it. This insight became the starting point for rethinking its visual identity.",
+        "identity": "The new symbol brings together four concepts: measurement systems, the world as the field of application, a commitment to service, and water. Together, they create a technological and industrial visual language."
       },
       "aboutProject": [
-        "Suhissa is a Mexican company specializing in flow measurement technologies and hydraulic engineering solutions for industry.",
-        "Despite its track record and nationwide reach, there was a disconnect between what the company specialized in and how people perceived its brand. Its communications drew inquiries from homeowners looking for domestic plumbing products, which fell outside its services.",
-        "During our research, we found that the water droplet at the heart of its visual identity reinforced that perception. A redesign was initially outside the scope, but the research prompted us to reconsider what the symbol stood for.",
-        "Suhissa’s value lies in the technology that makes it possible to measure, monitor and manage water with precision.",
-        "That insight led to a symbol that brings together references to measurement and telemetry, the world in which those systems are used, a commitment to service, and water as a link to the previous identity.",
-        "The result is a visual identity with a technological, industrial character that communicates Suhissa’s expertise and reflects the work it does."
+        "Suhissa is a Mexican company specializing in flow measurement technologies and hydraulic engineering solutions for the industrial sector.",
+        "Despite its experience and nationwide reach, there was a disconnect between the company's expertise and the perception of its brand. Its communication created confusion, attracting inquiries from individuals seeking household plumbing products outside its service offering.",
+        "Our research revealed that its visual identity, represented by a drop of water, reinforced this perception. Although a redesign was not originally planned, the analysis showed that the symbol's meaning needed to be reconsidered.",
+        "The real value of Suhissa lies not in water itself, but in the technology that enables it to be measured, monitored and managed with precision.",
+        "Based on this insight, we developed a symbol that incorporates measurement systems and telemetry, the world as its field of application, a commitment to service, and water as a connection to the previous identity.",
+        "The result is a technological and industrial identity designed to communicate Suhissa's expertise more clearly and reflect the nature of its solutions."
       ],
-      "metaTitle": "Suhissa — Brand strategy and rebranding | Marker",
-      "metaDescription": "Brand strategy and visual identity redesign for Suhissa, a specialist in measurement technologies and industrial hydraulic engineering."
+      "metaTitle": "Suhissa — Brand Strategy and Rebranding | Marker",
+      "metaDescription": "Brand strategy and visual identity redesign for Suhissa, a company specializing in industrial measurement technologies and hydraulic engineering."
     },
     "ravelos": {
       "category": "Branding",
-      "sector": "Restaurante",
+      "sector": "Restaurant",
       "client": "Ravelos",
-      "cardDescription": "A new visual identity for a restaurant specializing in Michoacán-style carnitas",
-      "title": "Rediseño de identidad de marca para restaurante Ravelos",
-      "description": "Ravelo’s es un restaurante de carnitas michoacanas ubicado en Mérida, Yucatán. Fue fundada en el año 2005 y desde entonces deleita los paladares de todos sus comensales y asiduos clientes.",
-      "weDo": ["Rediseño de logo", "Identidad corporativa"],
-      "challenge": [
-        "El logo usado anteriormente se conformaba por la ilustración de un pequeño cerdo con gorro de chef, una personalidad alegre y divertida. Si bien estas características son adecuadas a la personalidad del restaurante, presentaba varias complicaciones para ser reproducida en diversos sustratos y formatos.",
-        "Debido a la saturación de sus elementos no era fácil de aplicar de manera consistente entre los uniformes del personal, en señalizaciones para las sucursales, o en las cajas para las motos de reparto a domicilio. La cantidad de textos en el logo, forzaban al restaurante a utilizar la imagen en un tamaño poco flexible o funcional. Por último, algunos elementos del logo anterior fueron tomados de distintas fuentes y gráficos de libre uso."
-        ],
-      "solution": [
-        "Por su posicionamiento e historia con la marca, decidimos continuar con el personaje del cerdito, pero con un trazo y acabado propios de la marca, con identidad y un estilo bien definido.",
-        "A su vez, la expresión del personaje es de felicidad por estar disfrutando unos tacos en Ravelo’s, mientras su pose tirado en el suelo emula al de una persona riendo pero con cierto esfuerzo, como cuando hemos comido demasiado y estamos tan llenos pero quisiéramos poder seguir experimentando el sabor de cada nuevo bocado.",
-        "Por último, se remata con una tipografía alegre, legible, con personalidad y peso, que complementan muy bien el trazo grueso del imagotipo."
-        ],
-      "metaTitle": "Ravelos — Logo design and visual identity | Marker",
-      "metaDescription": "A new visual identity for a restaurant specializing in Michoacán-style carnitas."
-    },
-    "emeka": {
-      "category": "Web",
-      "sector": "Inmobiliario",
-      "client": "Emeká",
-      "cardDescription": "Website design and development for a real estate developer",
-      "title": "Sitio web para Nonacsa",
-      "description": "EMEKÁ es un desarrollador inmobiliario especializado en la construcción de edificios con un enfoque humano y funcional, preocupados por la calidad de vida de sus habitantes. Para sus proyectos, ubicados principalmente en Mérida y Tulum, usan materiales de la región, como parte de su respeto a la naturaleza y a la convivencia con ella, buscando una integración entre el interior y el exterior.",
-      "weDo": ["Diseño web", "Desarrollo en Eleventy"],
-      "challenge": ["Emeká ya contaba con un sitio web previo, sin embargo no lograba representar adecuadamente su estilo de diseño y construcción moderno, así como una visión formal y sobria. Pero el principal problema es que no lograban posicionamiento orgánico en Google, salvo que fueran buscados con el nombre de la empresa. El reto era hacerlos aparecer en las búsquedas con términos como desarrollador inmobiliario o similares."],
-      "solution": ["Nuestra solución inició desde la estructura de los contenidos, buscando que fuera lo más sencillo y simple posible para el usuario al momento de navegar. No obstante, la interactividad tenía que sentirse moderna, fuera de lo común a lo que encuentras en otros sitios de la competencia. Para ello, usamos código que se centra en crear animaciones dependientes del movimiento del scroll, logrando con ello que el usuario tenga control de los elementos moviéndose en pantalla. Por último, desarrollamos una sección para sus proyectos, desde donde cada desarrollo es presentado con sus propios colores e identidad, a fin de brindar este concepto de que cada proyecto es único y diferente."],
-      "metaTitle": "Emeká — Corporate website development | Marker",
-      "metaDescription": "Website design and development for a real estate developer."
+      "cardDescription": "Visual identity redesign for a Michoacán-style carnitas restaurant",
+      "disciplines": [
+        "Logo design",
+        "Visual identity"
+      ],
+      "description": "Founded in 2005 in Mérida, Yucatán, Ravelo’s is a restaurant specializing in Michoacán-style carnitas. The rebranding project sought to renew its visual identity while preserving its cheerful, approachable personality through a more distinctive, versatile and functional graphic system.",
+      "concepts": {
+        "pig": "Piglet",
+        "fun": "Fun",
+        "satisfaction": "Happy / Full"
+      },
+      "editorial": {
+        "concept": "The little pig from Ravelo’s original identity was an important part of its personality. We chose to preserve and reinterpret it through a familiar dining experience: the joy of a good meal and the satisfaction of that final bite.",
+        "identity": "The expressive character is balanced by bold, friendly and highly legible typography. Together, they form a distinctive identity that adapts to the restaurant's various spaces and touchpoints, from packaging and uniforms to signage."
+      },
+      "aboutProject": [
+        "Ravelo’s is a Michoacán-style carnitas restaurant founded in 2005 in Mérida, Yucatán. Its visual identity featured a little pig in a chef's hat, a cheerful, playful character that embodied the brand's personality.",
+        "Although the character suited the restaurant, the complexity of the illustration and the number of elements in the logo made it difficult to reproduce across formats and materials. Uniforms, signage and delivery vehicles required a simpler, more flexible graphic solution.",
+        "The challenge was to evolve the identity without losing the connection the character had built with the brand over the years. Rather than replacing it, we created a new illustration with its own style, moving away from the generic graphic elements of the original identity.",
+        "The character was inspired by an everyday experience: enjoying a meal so much that, even when full, we want to keep eating. Its happy expression and relaxed pose humorously capture that familiar feeling.",
+        "The illustration is paired with cheerful, bold typography whose shapes complement the character's lines. The relationship between these elements preserves the brand's expressiveness without sacrificing legibility.",
+        "The result is a more defined, versatile visual identity that preserves the original spirit of Ravelo’s through a distinctive graphic language designed to accompany the restaurant experience both inside and beyond its locations."
+      ],
+      "metaTitle": "Ravelo’s — Restaurant Rebranding | Marker",
+      "metaDescription": "Rebranding for Ravelo’s, a Michoacán-style carnitas restaurant in Mérida, Mexico. Logo redesign, brand character and visual identity."
     },
     "armarius": {
       "category": "Branding",
-      "sector": "Fábrica de Muebles",
+      "sector": "Furniture manufacturing",
       "client": "Armarius",
       "cardDescription": "Rebranding for a furniture design and manufacturing company",
-      "title": "Rediseño de identidad corporativa para Armarius",
-      "description": "Armarius es una fábrica de cocinas integrales, closets y puertas establecida en Mérida, Yucatán desde el año 2013. Es una empresa 100% yucateca dedicada al diseño, fabricación e instalación de mobiliario y carpintería. Inicia operaciones enfocándose al mercado de clientes particulares residenciales, teniendo un crecimiento sostenido durante 2013 y 2014. A principios de 2015 se abre la oferta a clientes constructores y desarrolladores de vivienda. Actualmente Armarius es proveedor de varios de los principales desarrollos de la región.",
-      "weDo": ["Rediseño de logo", "Identidad corporativa", "Diseño web"],
-      "challenge": ["Armarius tuvo un crecimiento importante gracias al trabajo hecho con constructoras y desarrollos inmobiliarios, sin embargo comenzó a dejar de lado la venta a clientes particulares.",
-      "Para reforzar la atención pausada hacia este sector, la empresa requería un rediseño de su logotipo a fin de proyectar eficazmente su nuevo enfoque comercial, así como una actualización de todas sus aplicaciones gráficas e impresas, la gestión y manejo de sus redes sociales, y un rediseño completo de su sitio web."
+      "disciplines": [
+        "Logo design",
+        "Visual identity",
+        "Web design"
       ],
-      "solution": ["Se inicia el proyecto tras conocer las necesidades puntuales del cliente. Se comienza con el rediseño del logotipo, el cual resultaba muy sencillo y adecuado para el giro, no obstante carecía de un elemento que potenciara su identidad, algo que la hiciera memorable en la percepción del público.",
-      "Primero se trazan las letras añadiendo mayor estilización al logotipo y después se genera el imagotipo con la letra A, la cual también se modifica para representar los tres principales productos de la marca, las cocinas integrales, los clósets y las puertas. El descriptivo también se ajusta para destacar estos tres productos.",
-      "Tras la obtención de una nueva firma corporativa sencilla y elegante como su versión original, pero con añadidos distintivos que le permitieran resaltar, se procede a generar las aplicaciones gráficas de más uso para la empresa."
+      "description": "Armarius is a Yucatán-based company specializing in the design, manufacture and installation of kitchens, closets and doors. After establishing a strong presence in the real estate sector, the rebranding project sought to reconnect with the residential market through a more distinctive, elegant and approachable identity.",
+      "concepts": {
+        "three-products": "Three products",
+        "integral": "Integrated design",
+        "elegance": "Sophisticated / Elegant"
+      },
+      "editorial": {
+        "concept": "Armarius's previous identity had a simplicity suited to its business, but lacked a distinctive graphic element. The initial of its name offered an opportunity to encapsulate its three main product lines and build a unique symbol without losing the brand's essence.",
+        "identity": "The new symbol and refined wordmark create a visual signature defined by the simplicity of its forms. This quality carries through the identity, establishing a graphic language consistent with the design and aesthetics of the furniture Armarius manufactures."
+      },
+      "aboutProject": [
+        "Armarius is a manufacturer of kitchens, closets and doors established in Mérida, Yucatán, in 2013. The company offers furniture and carpentry design, manufacturing and installation for homeowners, construction companies and real estate developers.",
+        "In its early years, Armarius focused on the residential market. Starting in 2015, the addition of real estate clients drove its growth and made it a supplier for major developments in the region. Over time, however, this commercial evolution shifted its focus away from individual customers.",
+        "The project arose from the need to regain a presence in the residential market, supporting that objective with a renewal of its visual identity, communication materials and website.",
+        "The previous logo was simple and appropriate for the business but lacked a distinctive element that could strengthen recognition. The aim was not to radically change its image, but to enrich it by building on its existing qualities.",
+        "We refined the lettering of the logo and created a symbol based on the letter A. Its composition references Armarius's three main product lines: kitchens, closets and doors. The brand descriptor was also updated to communicate these specialties more clearly.",
+        "We developed the company's main graphic applications from the new visual signature, retaining the simplicity of the original identity while introducing distinctive elements for greater personality and consistency."
       ],
-      "metaTitle": "Armarius — Logo design and visual identity | Marker",
-      "metaDescription": "Rebranding for a furniture design and manufacturing company."
+      "metaTitle": "Armarius — Rebranding and Web Design | Marker",
+      "metaDescription": "Rebranding, logo design, visual identity and web design for Armarius, a kitchen, closet and door manufacturer in Mérida, Yucatán."
     },
     "anchor-apparel": {
       "category": "Branding",
-      "sector": "Tienda de Ropa",
+      "sector": "Printing",
       "client": "Anchor Apparel",
-      "cardDescription": "Rebranding for a clothing manufacturer and exporter",
-      "title": "Diseño de logo e identidad corporativa para Anchor Apparel",
-      "description": "Anchor Apparel es una empresa con más de 25 años, dedicada a la fabricación y exportación de camisetas, sombreros, suéteres, uniformes escolares y deportivos, entre otros. El valor de la empresa radica en un bajo costo de producción y distribución de México a Estados Unidos, debido en gran medida a una ubicación privilegiada con respecto a su competencia más cercana, China. Otra característica es el cuidado constante y los altos estándares de calidad que tienen a lo largo de sus procesos de fabricación, logrando un alto nivel de satisfacción entre sus clientes.",
-      "weDo": ["Diseño de logo", "Identidad corporativa"],
-      "challenge": ["Anchor Apparel, antes conocida como Anchor Export, deseaba relanzar su marca con una imagen moderna y casual, que se presentara fresca y renovada a fin de lograr competir con otras marcas en el mercado de Estados Unidos. La firma corporativa inicial nunca había sido actualizada desde la concepción de la empresa."
+      "cardDescription": "Rebranding for an apparel manufacturing and export company",
+      "disciplines": [
+        "Logo design",
+        "Visual identity"
       ],
-      "solution": ["Como punto de partida se cambió el nombre a Anchor Apparel, para reforzar el concepto de vestir a las personas. Como requisito, el imagotipo debía hacer referencia a un ancla (anchor en inglés), sin embargo este elemento no lograba encajar en los conceptos iniciales planteados para la marca. Debido a ello, destacamos el valor agregado de la empresa: cuidar que sus clientes queden satisfechos con la calidad de sus productos, siempre ofreciendo un servicio amigable y cordial.",
-      "Tras un trabajo de análisis y diseño, se concluye con un gráfico que mantiene el elemento del ancla, pero además agrega una característica sencilla y directamente observable en la nueva firma corporativa: la felicidad.",
-      "Posteriormente se crean las aplicaciones gráficas que requirió el cliente para llevara cabo su proceso de venta, así como un manual de uso de la marca para cualquier aplicación adicional que necesitara desarrollar en el futuro."
+      "description": "With over 25 years of experience at the time of the project, Anchor Apparel specializes in manufacturing and exporting clothing to the United States. The relaunch sought to accompany its name change with a more contemporary, casual identity reflecting both product quality and its service philosophy.",
+      "concepts": {
+        "anchor": "Anchor",
+        "service": "Service",
+        "human": "Human"
+      },
+      "editorial": {
+        "concept": "The anchor needed to remain part of the new identity, although its traditional meaning had little connection to the company's business. The creative challenge was to reinterpret it through one of Anchor Apparel's most important qualities: its commitment to people's satisfaction.",
+        "identity": "A smile integrated into the anchor turns a traditional symbol into a human expression. Its graphic simplicity creates a casual, recognizable identity that communicates the company's approachable, service-oriented attitude."
+      },
+      "aboutProject": [
+        "Anchor Apparel is a Mexican clothing manufacturer and exporter offering T-shirts, hats, sweaters, school uniforms and sports uniforms. Its proximity to the United States provides competitive production and distribution cost advantages over manufacturers in other markets.",
+        "Beyond these advantages, the company is distinguished by its attention to manufacturing processes, quality standards and customer service. These qualities became an important starting point for its new identity.",
+        "Previously known as Anchor Export, the company wanted to relaunch with a fresher, more modern and casual image. Its visual identity had not been updated since its founding and needed to evolve in line with its US market ambitions.",
+        "The name change to Anchor Apparel positioned the brand around its core activity: clothing people. Retaining the anchor was a challenge, however, because its usual maritime association did not directly convey the ideas the company wanted to express.",
+        "The solution came from one of the company's strengths: providing quality products with friendly service. By reinterpreting the anchor, we integrated a smile that adds a human dimension and expresses satisfaction as part of the brand's personality.",
+        "The new identity was extended to the graphic materials needed for its business activities and a brand guidelines manual, establishing a foundation for consistent visual communication across future applications."
       ],
-      "metaTitle": "Anchor Apparel — Logo design and visual identity | Marker",
-      "metaDescription": "Rebranding for a clothing manufacturer and exporter."
+      "metaTitle": "Anchor Apparel — Apparel Rebranding | Marker",
+      "metaDescription": "Rebranding and visual identity for Anchor Apparel, a Mexican company manufacturing and exporting clothing to the United States."
     },
     "avica": {
       "category": "Branding",
-      "sector": "Inmobiliaria",
+      "sector": "Real estate",
       "client": "Avica",
       "cardDescription": "Naming and visual identity for a real estate developer",
-      "title": "Diseño de logo e identidad corporativa para Avica Inmobiliaria",
-      "description": "AVICA es una desarrolladora con más de 9 años de experiencia en el sector inmobiliario. Se especializan en proyectos de vivienda al poniente de la ciudad de Mérida. En años recientes han iniciado proyectos al norte de la capital yucateca, así como en Tulum, Quintana Roo.",
-      "weDo": ["Diseño de logo", "Identidad corporativa", "Diseño de sitio web"],
-      "challenge": ["La inmobiliaria surge como una alternativa de gran valor para la generación de viviendas para un sector medio, medio bajo. Casas que estuvieran al alcance de un número importante de yucatecos.",
-      "En el 2013, año de su nacimiento como desarrolladora, inician con nosotros una relación laboral que continua hasta la fecha. En aquel entonces, su principal problema fue la falta de un nombre, un logo y una identidad sólida."
+      "disciplines": [
+        "Naming",
+        "Logo design",
+        "Visual identity",
+        "Web design"
       ],
-      "solution": ["Se crean alternativas de nombre, de la cual Avica resulta elegida por ser una palabra corta, sencilla y memorable. El nombre se compone de una serie de palabras relativas a su oferta Arquitectura de Viviendas, Ingeniería y Construcción de Ambientes.",
-      "Posteriormente se crean alternativas de logo. La propuesta ganadora se basa en la lógica de la construcción las capas, los niveles. Cada área y cada proceso debe llevarse a cabo de manera sistémica y ordenada, pues el cierre de una resulta en el inicio de otra.",
-      "Esto se representa gráficamente con líneas y etapas que se colocan una sobre de otra, hasta dar forma a una casa. El crecimiento se representa con su forma de flecha ascendente."
+      "description": "Avica was founded in 2013 to offer housing options accessible to a broad segment of the Yucatán population. We participated in shaping its brand from the start, developing a name and visual identity inspired by the nature of its business.",
+      "concepts": {
+        "housing": "Housing",
+        "building": "Construction",
+        "processes": "Processes"
+      },
+      "editorial": {
+        "concept": "Building a home is the result of an orderly sequence of stages, where completing one process allows the next to begin. This construction logic inspired a symbol representing not only the final product but also the process that gives it shape.",
+        "identity": "Overlapping lines gradually build the silhouette of a home, while their upward composition suggests growth. The symbol conveys Avica's activity through a simple geometric structure that connects its identity with its way of building."
+      },
+      "aboutProject": [
+        "Avica began operations in Mérida, Yucatán, in 2013 with the aim of offering housing alternatives accessible to a broad segment of the population. Its first projects were concentrated in western Mérida, later expanding into other areas of the city and Quintana Roo.",
+        "Our collaboration began at the company's inception, when it had neither a name nor a visual identity to introduce it to the real estate market.",
+        "The naming process resulted in Avica, a short, simple and memorable name built around concepts related to its activity: residential architecture, engineering and the construction of living environments.",
+        "For the visual identity, we found inspiration in construction itself. A home is not an isolated element, but the result of a sequence of processes executed in order, with each stage building on the previous one.",
+        "This idea became a graphic composition of overlapping lines that combine to form the outline of a house. The ascending arrangement also suggests growth, adding a second layer of meaning to the symbol.",
+        "The simplicity of the composition established a distinctive visual identity connected to both real estate and the processes that make each project possible. Our collaboration with Avica later extended to its website design."
       ],
-      "metaTitle": "Avica — Naming and visual identity | Marker",
-      "metaDescription": "Naming and visual identity for a real estate developer."
-    },
-    "johnny-rockets": {
-      "category": "Branding",
-      "sector": "Restaurante",
-      "client": "Johnny Rockets",
-      "cardDescription": "Vehicle graphics for an international restaurant chain",
-      "title": "Diseño de rótulos para vehículos de Johnny Rockets",
-      "description": "Johnny Rockets es una cadena de restaurantes que inició en el año 1986 en los Ángeles California. Siete años después abrió su primer restaurante en México, teniendo un crecimiento continuo que le ha permitido posicionarse con más de 300 sucursales en todo el mundo.",
-      "weDo": ["Diseño de rótulos"],
-      "challenge": ["La sucursal ubicada en la plaza Galerías de Mérida requirió el diseño para la rotulación de sus vehículos, respetando el estilo gráfico relativo a la época de los 50’s y 60’s por el cual es conocida la franquicia."
-      ],
-      "solution": ["Se inicia el proyecto tomando fotografías de los vehículos y midiendo las áreas de trabajo. Después se elabora un mapa digital con base en las medidas, a fin de obtener un desplegado que cubra todas las caras externas de las vagonetas.",
-      "Con el trazo delimitado, se procede con el diseño de propuestas utilizando elementos gráficos que respetaran la personalidad de la marca, así como diverso material fotográfico.",
-      "El resultado es un diseño vistoso, adecuado al estilo de Johnny Rockets y con la función añadida de informar y publicitar el restaurante a los transeúntes."
-      ],
-      "metaTitle": "Johnny Rockets — Vehicle graphics | Marker",
-      "metaDescription": "Vehicle graphics for an international restaurant chain."
+      "metaTitle": "Avica — Real Estate Naming and Visual Identity | Marker",
+      "metaDescription": "Brand naming, logo design, visual identity and web design for Avica, a real estate developer in Mérida, Yucatán."
     },
     "fitpadel": {
       "category": "Branding",
-      "sector": "Padel",
-      "client": "Fitpadel",
+      "sector": "Sports",
+      "client": "Fitpádel",
       "cardDescription": "Brand strategy, naming and visual identity for a padel club",
-      "title": "Branding para Fitpádel",
-      "description": "Fitpádel es una marca que surge de la necesidad de acercar el pádel a jóvenes en zonas de nivel socioeconómico bajo y medio, a través de canchas de la más alta calidad con la marca Adidas, a un precio accesible. Conformada por un equipo comprometido a extender el gusto por el pádel y acercarlo a más y nuevas generaciones que desean practicarlo al nivel más alto, o bien como un hobby saludable y social.",
-      "weDo": ["Estrategia de posicionamiento", "Diseño de logo", "Identidad corporativa"],
-      "challenge": ["Como empresa de reciente creación, Fitpádel carecía de nombre en sus inicios, así como de una estrategia de comunicación, logo e identidad. Además, debía apelar a los jóvenes a través de una imagen que resultara atractiva, moderna y dinámica. Se debía lograr una sinergia con Adidas, pues las canchas instaladas están certificadas por la marca alemana."],
-      "solution": ["Nuestra solución fue crear una estrategia de comunicación partiendo de los diferenciadores de la empresa, entre las que destacaban que eran el único negocio de renta de canchas marca Adidas, así como coaches certificados en ese sector de la población.",
-      "Otro aspecto era su enfoque hacia un sector joven, a quien se le pueda brindar la oportunidad de una vida sana, saludable, una vida fit. Por tal motivo, se opta por Fitpádel, un nombre claro y que no requería mayor explicación. El logo presenta los colores oficiales - verde y azul - de las canchas de pádel Adidas como un reforzador de su vínculo con dicha marca.",
-      "Como elemento secundario, se opta por la simpleza de un trazo rectangular, en representación de las canchas de pádel, pero a fin de otorgarle mayor dinamismo al trazo, se decide presentar en ángulo, con movimiento.",
-      "Por último, se crea una identidad dinámica, que juega con la profundidad de los elementos al entrelazarse con las líneas del rectángulo."
+      "disciplines": [
+        "Brand strategy",
+        "Naming",
+        "Logo design",
+        "Visual identity"
       ],
-      "metaTitle": "Fitpadel — Brand strategy, naming and visual identity | Marker",
-      "metaDescription": "Brand strategy, naming and visual identity for a padel club."
+      "description": "Fitpádel was created to introduce padel to younger generations through quality facilities at accessible prices. We developed a brand strategy, name and visual identity that present the sport as an appealing way to lead an active, healthy and social life.",
+      "concepts": {
+        "court": "Court",
+        "perspective": "Perspective",
+        "movement": "Movement"
+      },
+      "editorial": {
+        "concept": "The name Fitpádel brings together two ideas at the heart of the brand: playing padel and embracing a healthy lifestyle. The geometry of the court offered a simple, recognizable visual element with potential to convey movement.",
+        "identity": "The rectangular outline becomes dynamic when shown in perspective, interacting with imagery, text and other compositional elements. Blue and green reinforce the visual connection with Adidas courts, while the interplay of planes adds depth and energy."
+      },
+      "aboutProject": [
+        "Fitpádel was created to make padel accessible to a younger audience, especially in communities where access to quality sports facilities can be limited. Its offering combines Adidas-certified courts, trained coaches and accessible prices.",
+        "As a newly established business, the project needed to lay the foundations of the brand, from defining its differentiators and communication strategy to creating a name and visual identity.",
+        "A key objective was to present padel not only as a sport but as a recreational and social activity that can contribute to a healthy lifestyle. This perspective helped define a brand personality for a young and active audience.",
+        "That idea led to Fitpádel, a name that directly connects the sport with physical well-being. Its simplicity makes the proposition easy to understand and provides a clear foundation for communication.",
+        "The visual identity draws on the blue and green of Adidas courts and incorporates a graphic element inspired by their rectangular geometry. By shifting its perspective, the shape suggests movement, reflecting the brand's dynamic character.",
+        "This device becomes a recurring element of the visual system. Its interplay with photography, text and different compositional planes builds a flexible, energetic identity designed to connect with new generations of players."
+      ],
+      "metaTitle": "Fitpádel — Sports Brand Strategy and Naming | Marker",
+      "metaDescription": "Positioning strategy, naming and visual identity for Fitpádel, a padel club focused on introducing the sport to new generations."
     },
     "fotoideas": {
       "category": "Branding",
-      "sector": "Imprenta",
+      "sector": "Printing",
       "client": "Fotoideas",
       "cardDescription": "Visual identity for a photo printing and product customization platform",
-      "title": "Diseño de logo e identidad corporativa para Fotoideas",
-      "description": "Fotoideas es un negocio que nace de la idea de facilitar el servicio de impresión de fotos, en una era donde la digitalización de las imágenes es lo que predomina en el mercado. Su valor como marca se halla en que dichas fotos pueden ser subidas a una plataforma web por parte del usuario, para solicitar su impresión en papel, o bien en un catálogo de sustratos y productos a elegir, desde lienzos y tazas, hasta almohadas y playeras. Además, con entrega a domicilio, a cualquier parte de la república mexicana.",
-      "weDo": ["Diseño de logo", "Identidad corporativa"],
-      "challenge": ["La empresa contaba con una marca en existencia para sus tiendas físicas, sin embargo al ser este un servicio en línea, la imagen no comunicaba adecuadamente sus valores. A partir de aquí surge la necesidad de crear una identidad pertinente a sus características y diferenciadores como negocio."],
-      "solution": ["Se creó un logo adecuado a sus valores de marca, a los atributos que la hacen especial, una vía fácil para que el usuario suba sus fotos (representado por una cámara fotográfica) a una plataforma digital (forma rectangular, un monitor) y con unos cuantos clics, pueda personalizar múltiples artículos para posteriormente recibirlos en su hogar (pin de ubicación)."],
-      "metaTitle": "Fotoideas — Logo design and visual identity | Marker",
-      "metaDescription": "Visual identity for a photo printing and product customization platform."
+      "disciplines": [
+        "Logo design",
+        "Visual identity"
+      ],
+      "description": "At a time when many of our memories remain stored on digital devices, Fotoideas offers a simple way to turn photographs into tangible objects. We developed a visual identity for its online printing and product customization platform, with delivery throughout Mexico.",
+      "concepts": {
+        "photography": "Visual",
+        "digital-platform": "Photography",
+        "location": "Location"
+      },
+      "editorial": {
+        "concept": "The Fotoideas experience can be summed up in three steps: selecting a photo, customizing a product on a digital platform and receiving it at home. This sequence offered the opportunity to create a symbol that integrates the service's main attributes through familiar visual elements.",
+        "identity": "A camera, the silhouette of a screen and a location pin come together in one composition. Their combination creates a symbol that communicates the digital nature of the service while retaining its purpose: turning images into objects that become part of everyday life."
+      },
+      "aboutProject": [
+        "Fotoideas was created as an alternative to traditional photo printing services as digital imagery changed the way we preserve and share our memories.",
+        "Through an online platform, users can upload photographs and order prints on paper or use them to personalize products, from canvases and mugs to cushions and T-shirts, with delivery anywhere in Mexico.",
+        "The company previously had a brand for its physical stores. However, that identity did not adequately communicate the features of a service designed for a digital environment.",
+        "The project sought to create an identity that encapsulated the benefits of the new experience: easy image selection, the ability to personalize products from anywhere, and the convenience of home delivery.",
+        "To create the symbol, we used three references directly related to the service: a camera, a screen representing the digital platform and a location pin associated with product delivery.",
+        "Combining these concepts into a single graphic composition established an identity connected to the user experience, with a meaning grounded both in the nature of the business and the way people interact with it."
+      ],
+      "metaTitle": "Fotoideas — Visual Identity for Digital Printing | Marker",
+      "metaDescription": "Logo design and visual identity for Fotoideas, a Mexican photo printing and product customization platform with home delivery."
     },
     "grand-marina-kinuh": {
       "category": "Branding",
-      "sector": "Club Náutico",
+      "sector": "Marine",
       "client": "Grand Marina Kinuh",
-      "cardDescription": "Positioning and visual identity for a maritime destination on the Yucatán coast",
-      "title": "Rebranding para la Grand Marina Kinuh",
-      "description": "La Grand Marina Kinuh es un destino náutico exclusivo, ubicado en Telchac Puerto en Yucatán y está conformada por una marina con muelles flotantes, villas para hospedarse, un restaurante gourmet, un snack bar y una infraestructura importante para llevar a cabo eventos deportivos y sociales de gran tamaño.",
-      "weDo": ["Estrategia de posicionamiento", "Identidad corporativa"],
-      "challenge": ["La Grand Marina posee una infraestructura como ninguna otra marina de la costa yucateca, sin embargo su enfoque carecía de fuerza y no lograba transmitir de forma clara sus valores como marca. El personal no tenía del todo claro la razón de ser de la marina, así como qué debían cuidar mas allá del servicio puntual que les toca cubrir en su día a día.",
-      "Se necesitaba una estrategia que pudiera brindar ideas claras sobre el camino a recorrer. Por otro lado, esta serie de faltantes daban como resultado una estructura poco eficiente en sus canales de comunicación. El mensaje no era claro, porque no se tenía certeza sobre cómo abordar a su audiencia. No se contaba con una personalidad bien definida para la marca, lo cual complicaba una conexión con su público."
+      "cardDescription": "Positioning strategy and visual identity for a nautical destination on the Yucatán coast",
+      "disciplines": [
+        "Brand strategy",
+        "Visual identity"
       ],
-      "solution": ["Como parte del proceso, se genera una estrategia que busca establecer un sentido y una razón de ser a la marina. Se define su esencia, los motivos para ser y existir como negocio. Se analizan las tendencias del mercado sobre las cuales la Grand Marina puede actuar y comunicar.",
-      "Se analiza su arquitectura de marca, el cómo debe proyectarse de adentro hacia afuera. Se construyen los buyer persona, a fin de conocer y empatizar con nuestra audiencia, saber dónde se encuentra y cómo podemos llamar su atención.",
-      "En el aspecto gráfico, se hacen mejoras sutiles en el logo, pues este funciona pero mantenía algunos trazos erráticos o poco pulidos en su imagotipo."
+      "description": "Located in Telchac Puerto, Yucatán, Grand Marina Kinuh brings boating, dining and accommodation experiences together in one destination. The branding project sought to unite these diverse services under a shared brand vision, establishing a foundation for clearer communication and stronger connections with its audiences.",
+      "editorial": {
+        "concept": "The value of Grand Marina Kinuh goes beyond its infrastructure. The challenge was to discover what gives meaning to its range of experiences and make that the focus of communication, guiding both its relationship with visitors and how its own team understands and represents the brand.",
+        "identity": "The visual evolution of Grand Marina Kinuh recognized the valuable elements of its existing identity. Rather than radically changing it, we refined specific lines and details of its symbol, supporting the strategic renewal without losing visual continuity."
+      },
+      "aboutProject": [
+        "Grand Marina Kinuh is a nautical destination in Telchac Puerto on the Yucatán coast. Its infrastructure includes a marina with floating docks, accommodation villas, dining areas and facilities for sporting and social events.",
+        "Despite a distinctive service offering, the brand lacked strategic direction to communicate what made it special. This was reflected both in its communication channels and in its own team's perception of the business's purpose.",
+        "The project began with an analysis of Grand Marina Kinuh's essence, differentiators and relevant market trends. The goal was to establish a purpose that went beyond the description of its facilities and services.",
+        "We analyzed its brand architecture and how its different experiences could be presented under a shared vision. The strategy sought to guide communication from within the organization toward its different audiences.",
+        "Audience profiles helped us explore the motivations, interests and expectations of potential visitors and establish criteria for more relevant messaging and appropriate communication channels.",
+        "The existing visual identity retained elements suited to the brand. Our intervention therefore focused on refining specific lines in the symbol while preserving its graphic essence. The project's priority was establishing a strategic foundation that gave coherence and meaning to its communications."
       ],
-      "metaTitle": "Grand Marina Kinuh — Brand strategy and visual identity | Marker",
-      "metaDescription": "Positioning and visual identity for a maritime destination on the Yucatán coast."
+      "metaTitle": "Grand Marina Kinuh — Marine Brand Strategy | Marker",
+      "metaDescription": "Positioning strategy, brand architecture and visual identity for Grand Marina Kinuh, a nautical destination in Telchac Puerto, Yucatán."
     },
     "haustiere": {
       "category": "Branding",
-      "sector": "Veterinaria",
+      "sector": "Veterinary",
       "client": "Haustiere",
-      "cardDescription": "Visual identity for a pet care and nutrition brand",
-      "title": "Rediseño de identidad para Haustiere",
-      "description": "Haustiere es un negocio enfocado en el cuidado y nutrición de las mascotas, especialmente perros y gatos. Se especializa en la venta de productos alimenticios de las marcas mas reconocidas para las mascotas, así como la promoción al cuidado y la salud de los animales.",
-      "weDo": ["Rediseño de logo", "Identidad corporativa"],
-      "challenge": ["Como empresa de reciente creación contaba con su nombre comercial Haustiere, pero carecía de un logo e identidad definidos. Tampoco contaban con una estrategia de marketing para definir las herramientas y los canales para la difusión del negocio y sus productos."],
-      "solution": ["Tras un análisis de sus objetivos a corto y mediano plazo, se opta por una imagen con un enfoque amplio y general sin delimitarlo a un servicio en específico, sino mas bien a un sentimiento. Utilizamos la característica que siempre está presente en todo lo que promueve Haustiere, amor y cariño por los animales.",
-      "Tomando como referencia lo anterior, se utiliza el corazón como símbolo universal del amor y se crea un juego gráfico que facilita la percepción del rostro de una mascota, sin definir si es un perro o gato.",
-      "Posteriormente se elige una tipografía legible, suave en sus trazos y adecuada al imagotipo, que proyectara el sentimiento amigable y de bienestar de la marca.",
-      "Tras la obtención del logo, nos dispusimos a extender su identidad mediante aplicaciones gráficas y artículos promocionales para difundir los valores y el alcance de Haustiere."
+      "cardDescription": "Visual identity design for a pet care and nutrition brand",
+      "disciplines": [
+        "Logo design",
+        "Visual identity"
       ],
-      "metaTitle": "Haustiere — Logo design and visual identity | Marker",
-      "metaDescription": "Visual identity for a pet care and nutrition brand."
+      "description": "Haustiere is a brand dedicated to pet care, nutrition and well-being. In developing its visual identity, we sought to go beyond depicting its products, creating a graphic language around the emotional bond between people and the animals that share their lives.",
+      "concepts": {
+        "heart": "Face",
+        "pet": "Snout",
+        "affection": "Nose"
+      },
+      "editorial": {
+        "concept": "Rather than limiting the identity to one species or product category, we began with a feeling shared by pet owners: affection. The heart, a universal representation of this bond, became the starting point for Haustiere's new symbol.",
+        "identity": "A play of forms reveals a pet's face within the outline of a heart without defining whether it is a dog or a cat. The softness of its lines continues through the typography and other applications, resulting in a warm and friendly identity."
+      },
+      "aboutProject": [
+        "Haustiere focuses on caring for and feeding pets, particularly dogs and cats. It offers food products from different brands alongside a philosophy centered on animal health and well-being.",
+        "In its early days, the company had a commercial name but no defined visual identity to communicate its offering and establish a relationship with its audience.",
+        "An analysis of its short- and medium-term objectives showed the value of creating an identity with wider meaning, rather than associating the brand exclusively with food sales or a specific service.",
+        "We began with what motivates people to care for their pets' well-being: the love and affection they feel for them. This perspective moved the concept into an emotional territory, beyond the functional qualities of the products.",
+        "The graphic proposal uses the heart as a universal symbol of affection, incorporating a pet's face through a play of shapes. Its deliberately ambiguous features can be interpreted as either a dog or a cat, without limiting the brand's meaning.",
+        "The symbol is complemented by legible, softly drawn typography consistent with its friendly character. These elements informed graphic applications and promotional items that extend Haustiere's personality across its touchpoints."
+      ],
+      "metaTitle": "Haustiere — Visual Identity for a Pet Brand | Marker",
+      "metaDescription": "Logo design and visual identity for Haustiere, a brand specializing in nutrition, care and well-being for dogs and cats."
     },
-    "iotam": {
-      "category": "Web",
-      "sector": "Tecnología",
-      "client": "Iotam",
-      "cardDescription": "Rebranding para una empresa del sector tecnológico hidráulico",
-      "title": "Identidad de marca para Marker",
-      "description": "Suhissa es una empresa líder a nivel nacional en la implementación de tecnologías para la medición de flujos, con 15 años de servicio continuo, encargada de la asesoría y elaboración de proyectos de ingeniería hidráulica, integrando productos y servicios para brindar soluciones innovadoras en el manejo de las aguas nacionales y procesos industriales.",
-      "weDo": ["Rediseño de logo", "Identidad corporativa"],
-      "challenge": "A pesar de ser una empresa enfocada a brindar soluciones tecnológicas para el sector industrial a nivel nacional, con un alcance importante y clientes que son referencia en sus respectivos mercados, Suhissa seguía recibiendo llamadas de particulares por error, buscando piezas a granel para sus instalaciones en casa, servicio que no era parte de su oferta. La razón de que se diera esta confusión, radicaba principalmente en que su mensaje no era del todo claro, era general y ambiguo. Era necesario una reestructuración en su comunicación, tanto en el fondo como en la forma.",
-      "solution": "Al comienzo del proceso de investigación, el logo original - una representación figurativa de una gota - nunca formó parte de aquello que sufriría alguna modificación o actualización, sin embargo, conforme se avanzaba en la estrategia, resultaba cada vez mas evidente que este no representaba aquello que hacían de Suhissa especial. Su aporte no era el agua, sino la medición de esta a través de tecnología en software y hardware, así como válvulas y precisión telemétrica. El problema fue más evidente cuando decidimos usar su logo original sobre un garrafón de agua o una lavandería, a modo de ejemplo de como no estaba enfocado en lo que ellos realmente hacían, pues ese logo podría funcionar bien en los dos ejemplos anteriores. Lo importante era representar en primer lugar a la tecnología detrás para la medición del agua, por tal motivo se abstraen conceptos como los sistemas de medición (código) y telemetría, el mundo como medio donde se mide, la sonrisa de un buen servicio ofrecido, fortaleza detectada durante el proceso de investigación, y como elemento secundario pero aún relevante, la gota de agua. Con estos 4 elementos se crea un nuevo logo, desde donde se extiende para dar lugar a una identidad moderna, tecnológica y sobre todo, industrial.",
-      "metaTitle": "Marker - Proyecto de branding",
-      "metaDescription": "Proyecto de identidad y sistema visual para Marker."
+    "barreiro": {
+      "category": "Branding",
+      "sector": "Hardware retail",
+      "client": "Barreiro",
+      "cardDescription": "Visual identity design for a hardware store with home delivery",
+      "disciplines": [
+        "Logo design",
+        "Visual identity"
+      ],
+      "description": "We developed the visual identity for Barreiro, a family-owned hardware store seeking to stand out through professional, approachable and convenient service. The graphic proposal combines recognizable hardware retail elements with home delivery, a key attribute of its business model.",
+      "concepts": {
+        "tuerca": "Nut",
+        "direccion": "Direction",
+        "domicilio": "Home delivery"
+      },
+      "editorial": {
+        "concept": "We aimed to create an identity that communicated both the nature of the business and its main differentiator. The nut, a recognizable hardware element, became the starting point for integrating direction and home delivery.",
+        "identity": "The geometry of a nut combines with the visual concept of an arrow, creating a symbol that brings together Barreiro's business activity and the added value of delivering products wherever customers need them."
+      },
+      "aboutProject": [
+        "Barreiro is a family-owned hardware store selling construction, DIY and home maintenance products, complemented by a home delivery service.",
+        "As a new business, it needed to establish the foundations of a distinctive brand and develop a visual identity that could differentiate it from other local hardware stores.",
+        "The process began with an analysis of the target audience, their buying motivations and the attributes that might lead them to choose Barreiro. Service quality and the convenience of home delivery were important considerations.",
+        "During concept exploration, we revisited the historical association between hardware stores and iron and metal goods, identifying the nut as a recognizable element closely linked to this activity.",
+        "We introduced the concept of direction through an arrow referencing movement and home delivery. Combining the two ideas communicates the essence of the business in a single symbol.",
+        "From the logo, we developed a visual identity system designed to strengthen recognition of Barreiro and convey a professional, accessible personality that is close to its customers' needs."
+      ],
+      "metaTitle": "Barreiro — Hardware Store Visual Identity | Marker",
+      "metaDescription": "Logo design and visual identity for Barreiro, a hardware store specializing in construction and household products with home delivery."
+    },
+    "eje-central": {
+      "category": "Branding",
+      "sector": "Architecture",
+      "client": "Eje Central",
+      "cardDescription": "Naming and visual identity for a residential architecture firm",
+      "disciplines": [
+        "Naming",
+        "Logo design",
+        "Visual identity"
+      ],
+      "description": "We developed the name and visual identity of Eje Central, an architecture firm specializing in multifamily and single-family housing developments. The proposal brings together three professional perspectives that define its philosophy: architectural quality, construction efficiency and financial viability.",
+      "concepts": {
+        "proyeccion": "Planning",
+        "edificacion": "Building",
+        "iniciales": "Initials"
+      },
+      "editorial": {
+        "concept": "Three disciplines, one shared vision. The name Eje Central arose from the convergence of its founding partners' specialties, bringing architecture, construction and finance together as the foundation of every project.",
+        "identity": "Through a composition of simple geometric forms, the symbol references architectural planning and construction while forming the initials E and C. The result is a restrained, contemporary visual expression consistent with the firm's architectural style."
+      },
+      "aboutProject": [
+        "Eje Central is a multidisciplinary architecture firm specializing in the design of multifamily and single-family housing developments. Its philosophy balances architectural quality with construction efficiency and financial viability.",
+        "As a newly established firm, the branding project began from scratch, encompassing a brand name and visual identity system aligned with the founding partners' vision.",
+        "Through our initial working sessions, we identified a defining attribute of the firm: the complementary specialties of its three partners. Each contributes a different perspective that, together, enables an integrated approach to architectural projects.",
+        "This premise led to Eje Central, a name encapsulating the firm's core principles and representing the point of convergence from which each new project is conceived.",
+        "For the logo, we used geometric abstraction, integrating references to architectural planning and construction into a composition that reveals the initials E and C.",
+        "The graphic language extends into a restrained, minimalist and contemporary visual identity system reflecting the firm's architectural design philosophy."
+      ],
+      "metaTitle": "Eje Central — Architecture Naming and Branding | Marker",
+      "metaDescription": "Naming, logo design and visual identity for Eje Central, an architecture firm specializing in residential developments."
     },
     "linmex": {
       "category": "Branding",
-      "sector": "Inmobiliario",
+      "sector": "Real estate",
       "client": "Linmex",
       "cardDescription": "Brand strategy and rebranding for a community of real estate leaders",
-      "title": "Rebranding para Linmex",
-      "description": "Linmex es una empresa que se define como una comunidad de líderes inmobiliarios en Mérida, Yucatán, en continua búsqueda de oportunidades de cambio para la industria de los Bienes Raíces, a través de propuestas innovadoras que propicien una mejor calidad de vida para sus inversionistas, colaboradores y la sociedad en general.",
-      "weDo": ["Estrategia de posicionamiento", "Rediseño de logo", "Identidad corporativa", "Sitio web"],
-      "challenge": ["Linmex ya contaba con una imagen, sin embargo ya no se sentían representados por ella. Adicionalmente su logo se parecía visualmente a otro, lo cual ocasionaba problemas para lograr establecer una identidad propia. Por tal motivo, resultó importante llevar a cabo un rebranding completo, desde donde se pudiera construir una nueva identidad con base a sus valores, esencia y diferenciadores."],
-      "solution": ["Como parte del proceso de investigación, se detectaron diferenciadores que eran clave durante el proceso de trabajo que desempeña Linmex con sus socios, asesores y desarrollos. En primer lugar, ofrecen crecimiento para sus inversionistas, tanto a socios capitalistas como aportadores.",
-      "También brindan dirección a sus asesores internos y externos, a fin de que cuenten con las herramientas y el conocimiento para ser más efectivos en la venta de las propiedades. Por último, logran el éxito en cada nuevo proyecto mediante una metodología probada, sistémica y funcional.",
-      "Estos fueron los atributos que dieron lugar a su identidad empezando con la imagen del logo, una abstracción de esos tres conceptos base. A partir de ahí, la identidad refuerza los mismos tres componentes, impulsada por un color dinámico, moderno y joven, y equilibrada por una estructura de contenidos formal y sobria."
+      "disciplines": [
+        "Brand strategy",
+        "Logo design",
+        "Visual identity",
+        "Web design"
       ],
-      "metaTitle": "Linmex — Brand strategy and real estate rebranding | Marker",
-      "metaDescription": "Brand strategy and rebranding for a community of real estate leaders."
+      "description": "Linmex defines itself as a community of real estate leaders constantly seeking opportunities to transform their industry. The rebranding project began with a review of its essence, values and working methodology to create a distinctive identity reflecting its approach to real estate.",
+      "concepts": {
+        "growth": "Growth",
+        "direction": "Direction",
+        "success": "Methodology"
+      },
+      "editorial": {
+        "concept": "Our research identified three defining attributes of Linmex's approach: growth for its investors, direction for its advisors and a methodology oriented toward the success of its developments. These concepts became the foundation of its new symbol.",
+        "identity": "The abstraction of these attributes extends beyond the symbol into a recurring visual device. An energetic, contemporary palette contrasts with a restrained, orderly graphic structure, balancing the brand's dynamism with the formality of the real estate sector."
+      },
+      "aboutProject": [
+        "Linmex is a real estate company in Mérida, Yucatán, that defines itself as a community of leaders committed to finding new opportunities for its industry. Its vision encompasses generating value for investors, collaborators and society through its projects.",
+        "Its existing visual identity no longer represented its way of understanding the business. In addition, graphic similarities with another brand's logo made it difficult to establish a distinctive, recognizable identity.",
+        "The project began with research and positioning strategy aimed at identifying the attributes that distinguish Linmex in its relationships with the various real estate stakeholders.",
+        "We identified three core components: the growth it seeks for investors, the direction and support it provides commercial advisors, and a systematic methodology aimed at promoting the success of each new development.",
+        "These concepts informed a new logo whose graphic construction synthesizes the brand's attributes. A visual system was developed from the symbol, extending the same principles across applications.",
+        "The identity combines dynamic, contemporary color with a formal and orderly composition. The renewal also extended to the website, transferring the brand's strategic and visual foundations to its digital presence."
+      ],
+      "metaTitle": "Linmex — Real Estate Brand Strategy and Rebranding | Marker",
+      "metaDescription": "Positioning strategy, logo redesign, visual identity and web design for Linmex, a real estate company in Mérida, Yucatán."
     },
     "nervo": {
       "category": "Branding",
-      "sector": "Inmobiliario",
+      "sector": "Real estate",
       "client": "Nervo",
-      "cardDescription": "Brand strategy, naming and visual identity for a real estate company",
-      "title": "Identidad de marca para Marker",
-      "description": "Nervo es una inmobiliaria conformada por un equipo de expertos en el sector, comprometido con cada cliente para encontrar la propiedad que mejor se ajuste a lo que necesita, a través del entendimiento de sus requerimientos y una investigación exhaustiva de la oferta.",
-      "weDo": ["Estrategia de posicionamiento", "Diseño de logo", "Identidad corporativa"],
-      "challenge": ["Nervo era una empresa de reciente creación cuando acudieron con nosotros, por lo tanto carecían de nombre e identidad. Por tal motivo, el primer reto fue encontrar un nombre corto que pudiera registrarse. Para lograrlo, iniciamos una investigación de aquellos valores que hacen único y especial a la empresa."],
-      "solution": ["Se inicia con el análisis del principal valor que ofrece la inmobiliaria a sus clientes, la cual consiste en la habilidad de conectar a quien busca adquirir una vivienda con la propiedad perfecta, todo a través del conocimiento del mercado inmobilario, así como de las necesidades de su cliente.",
-      "Este concepto se abstrae a través de una alegoría hacia el nervio humano, que se definen como estructuras conductoras que reciben y envían mensajes entre el cuerpo y el encéfalo. En este caso, la inmobiliaria es como un nervio, porque reciben la información de su cliente y funcionan como conductores de esa data para recibir como resultado la propiedad ideal. Nervio viene de un origen etimológico Nervorum, de ahí se reduce a Nervo.",
-      "Posteriormente este mismo concepto de conexión, es utilizado para dar forma a su logo e identidad corporativa."
+      "cardDescription": "Brand strategy, naming and visual identity for a real estate agency",
+      "disciplines": [
+        "Brand strategy",
+        "Naming",
+        "Logo design",
+        "Visual identity"
       ],
-      "metaTitle": "Nervo — Brand strategy, naming and visual identity | Marker",
-      "metaDescription": "Brand strategy, naming and visual identity for a real estate company."
+      "description": "Nervo is a real estate agency whose value proposition is to understand clients' needs and connect them with opportunities in the market. We developed a brand strategy, name and visual identity around this ability to create connections, moving away from the industry's conventional graphic representations.",
+      "concepts": {
+        "nerve": "Process",
+        "information": "Connectivity",
+        "connection": "Volume / Building"
+      },
+      "editorial": {
+        "concept": "The nervous system offered an analogy for the work of a real estate agency: receiving information, transmitting it and building connections. From this relationship came Nervo, a name that represents the ability to connect a person's needs with the possibilities of the real estate market.",
+        "identity": "The concept of connection behind the name also informed its graphic expression. Rather than depicting houses or buildings literally, the visual identity emphasizes the relationship Nervo establishes between people and the properties they seek."
+      },
+      "aboutProject": [
+        "Nervo is a real estate agency made up of specialists who find properties that meet each client's specific needs through market knowledge and research into available real estate.",
+        "When our collaboration began, the business was in development and needed to establish its brand foundations. The project included positioning strategy, a short, distinctive name and a visual identity.",
+        "Our research revealed that the company's key value lay not merely in knowledge of available properties but in its ability to interpret people's needs and connect both sides.",
+        "This quality led us to explore an analogy with the nervous system, whose function of transmitting information and creating connections parallels the agency's work. In this view, the advisor acts as a link between a person's needs and the opportunities the market offers.",
+        "A reference to the nerve and its Latin root inspired Nervo, a short name that captures this idea without relying on industry-specific descriptive terms. Its meaning creates a brand narrative centered on connection rather than the property itself.",
+        "The same conceptual principle informed the logo and visual identity. The name, symbol and graphic applications share a common origin, linking positioning strategy with the brand's visual expression."
+      ],
+      "metaTitle": "Nervo — Real Estate Brand Strategy and Naming | Marker",
+      "metaDescription": "Positioning strategy, naming and visual identity for Nervo, a real estate agency connecting its clients' needs with market opportunities."
+    },
+    "brosweld": {
+      "category": "Branding",
+      "sector": "Industrial",
+      "client": "Brosweld",
+      "cardDescription": "Visual identity design for a metal fabrication engineering company",
+      "disciplines": [
+        "Logo design",
+        "Visual identity"
+      ],
+      "description": "We developed the visual identity of Brosweld, a company specializing in metal fabrication engineering and custom industrial solutions. The proposal communicates its ability to combine technical expertise, design and manufacturing processes through a graphic language that conveys precision, strength and professionalism.",
+      "concepts": {
+        "union": "Joining",
+        "integral": "Integration",
+        "estructuras": "Structures"
+      },
+      "editorial": {
+        "concept": "The concept is based on three fundamental principles of Brosweld's activity: joining metal elements, integrating knowledge and techniques, and building structures that address specific needs. These principles summarize its value as an engineering company.",
+        "identity": "Each concept is translated into a geometric form that combines with the others to create an abstract industrial symbol. Typography and a color palette reinforce the identity's strength and precision."
+      },
+      "aboutProject": [
+        "Brosweld specializes in metal fabrication engineering, developing solutions for a range of industries. Its value proposition combines technical knowledge, design capability and attention to detail to address each client's specific needs.",
+        "As a newly established business, Brosweld had a commercial name but needed a corporate identity that projected professionalism and adequately communicated the scope of its capabilities.",
+        "The creative process began with an exploration of metal fabrication engineering fundamentals to identify the principles that best represented its services and integrated approach.",
+        "From this analysis we defined three core concepts: joining metals, integrating different techniques and building more complex structures. Beyond an industrial process, they express the ability to transform individual elements into functional solutions.",
+        "We created a graphic representation of each principle and integrated them into one abstract symbol, accompanied by typography and colors appropriate for the company's technical and industrial character.",
+        "The identity system was extended to corporate applications, addressing both brand communication needs and the functional requirements of everyday B2B operations."
+      ],
+      "metaTitle": "Brosweld — Industrial Branding and Visual Identity | Marker",
+      "metaDescription": "Logo design and corporate identity for Brosweld, a company specializing in metal fabrication engineering and B2B industrial solutions."
+    },
+    "camaleones": {
+      "category": "Branding",
+      "sector": "Brewing",
+      "client": "Camaleones",
+      "cardDescription": "Visual identity and packaging design for a craft beer brand",
+      "disciplines": [
+        "Logo design",
+        "Visual identity",
+        "Packaging design"
+      ],
+      "description": "We developed the visual identity of Camaleones, a craft beer brand from Cancún, Quintana Roo. Inspired by the founders' story, we built a graphic proposal around adaptability, perseverance and the freedom to enjoy a good beer in different settings and occasions.",
+      "concepts": {
+        "camaleon": "Chameleon",
+        "retro": "Retro hatching",
+        "ornamento": "Ornamental"
+      },
+      "editorial": {
+        "concept": "The ability to adapt to new environments gave the brand its name and became its conceptual foundation. The chameleon represents both its founders' story and the versatile spirit of a beer not limited to one occasion.",
+        "identity": "The chameleon illustration, retro-inspired hatching and ornamental elements form an artisanal graphic language. Together, they give the brand visual richness and personality, especially in its label design."
+      },
+      "aboutProject": [
+        "Camaleones is a craft brewery founded in Cancún, Quintana Roo, as a result of its founders' ability to reinvent themselves and start a business in the challenging aftermath of the pandemic.",
+        "The project had a meaningful name and a product in development but needed a visual identity to establish a distinctive personality in the craft beer market.",
+        "The story behind its name helped us identify two fundamental values: perseverance and adaptability. They became the starting point for the creative proposal.",
+        "This philosophy also shaped the beer's personality, conceived for people open to discovering new flavors and enjoying different experiences, from a casual meal or an afternoon at the beach to dinner in a restaurant.",
+        "The graphic proposal features the chameleon alongside illustrative devices, retro-inspired hatching and ornamental details that reinforce the craft character of the product.",
+        "From this visual language, we developed a distinctive identity, bringing its visual richness to the labels to support brand recognition and strengthen its retail presence."
+      ],
+      "metaTitle": "Camaleones — Craft Beer Branding and Packaging | Marker",
+      "metaDescription": "Logo design, visual identity and packaging for Camaleones, a craft beer brand from Cancún, Quintana Roo."
+    },
+    "concepto": {
+      "category": "Branding",
+      "sector": "Real estate",
+      "client": "Concepto Master Broker",
+      "cardDescription": "Rebranding for a real estate consulting company",
+      "disciplines": [
+        "Logo design",
+        "Visual identity"
+      ],
+      "description": "We developed a new visual identity for Concepto Master Broker, a company with over 20 years of real estate experience. The aim was to reflect its track record and represent its role as a strategic partner to developers, from project conception through sales.",
+      "concepts": {
+        "idea": "Idea",
+        "realidad": "Reality",
+        "direccion": "Direction"
+      },
+      "editorial": {
+        "concept": "An idea transformed into reality. We used the transition from intangible to tangible to represent how Concepto Master Broker supports real estate developers, helping them structure their ideas and guide their projects.",
+        "identity": "A square that gains volume and becomes a cube represents the realization of an idea. A two-part arrow emerges from its structure, symbolizing the company's two main areas of activity: advising developers and selling through real estate agencies."
+      },
+      "aboutProject": [
+        "Concepto Master Broker is an experienced real estate company specializing in consulting for developers and supporting them in structuring and selling their projects.",
+        "Despite its experience and market recognition, its visual identity did not adequately convey the nature or scope of its services. Using a house as a symbol limited perceptions of the brand, associating it primarily with property sales.",
+        "The challenge was to create an identity that went beyond the figurative representation of a property and communicated the strategic value of real estate consulting.",
+        "The new symbol is based on three sequential principles: idea, reality and direction. A two-dimensional surface represents the developer's initial idea, while its transformation into a cube symbolizes the realization of the project.",
+        "Direction is represented by a two-part arrow referring to the business model's two pillars: developer consulting and sales through real estate agencies.",
+        "A review of the brand's colors improved contrast and legibility, complementing the new identity with a professional image that better reflects the company's experience, approach and breadth of services."
+      ],
+      "metaTitle": "Concepto Master Broker — Real Estate Branding | Marker",
+      "metaDescription": "Rebranding and visual identity design for Concepto Master Broker, a company specializing in real estate consulting and sales."
+    },
+    "johnny-rockets": {
+      "category": "Branding",
+      "sector": "Restaurant industry",
+      "client": "Johnny Rockets",
+      "cardDescription": "Graphic design for vehicle graphics for an international restaurant chain",
+      "disciplines": [
+        "Signage"
+      ],
+      "description": "Known for its aesthetic inspired by American culture of the 1950s and 1960s, Johnny Rockets has a distinctive visual personality. For its location in Mérida, Yucatán, we developed vehicle graphics that bring this language to an advertising medium in constant motion.",
+      "editorial": {
+        "concept": "Unlike conventional advertising media, vehicle graphics must account for the dimensions, proportions and characteristics of each surface. The project began with photographing and measuring the vehicles to create digital templates for a cohesive graphic composition.",
+        "identity": "The combination of brand graphics and photography brings the restaurant's visual experience to the city streets. Each vehicle becomes an extension of Johnny Rockets, designed to attract attention and communicate its offering while retaining the franchise's retro character."
+      },
+      "aboutProject": [
+        "Johnny Rockets is a restaurant chain founded in 1986 in Los Angeles, California, with a personality inspired by mid-20th-century American aesthetics and culture.",
+        "The Plaza Galerías location in Mérida, Yucatán, required graphics for its vehicles. The objective was to use their surfaces for advertising while respecting the franchise's distinctive visual codes.",
+        "The process began by photographing and measuring the vehicles. From this information, we created a digital layout of their exterior surfaces, allowing us to design the graphics around each vehicle's physical characteristics.",
+        "We developed a composition on this template integrating graphics and photography suited to Johnny Rockets' personality, maintaining visual continuity across the different sides of the vehicles.",
+        "The result is a vehicle graphics proposal that preserves the brand's retro, expressive character while turning the vehicles into advertising media that communicate the restaurant's offering as they travel around the city."
+      ],
+      "metaTitle": "Johnny Rockets — Vehicle Graphics Design | Marker",
+      "metaDescription": "Graphic design and visual identity adaptation for Johnny Rockets' vehicle graphics in Mérida, Yucatán."
+    },
+    "emeka": {
+      "category": "Web",
+      "sector": "Real estate",
+      "client": "Emeká",
+      "cardDescription": "Website design and development for a real estate developer",
+      "disciplines": [
+        "UI/UX design",
+        "Web development",
+        "SEO optimization"
+      ],
+      "description": "We designed and developed a new website for Emeká, a real estate developer operating in Mérida and Tulum. The project translated its architectural vision into the digital environment through a contemporary browsing experience, tailored presentations of its developments and a content structure designed to support organic search visibility.",
+      "editorial": {
+        "concept": "We sought to connect Emeká's architectural philosophy with its digital experience. Simplicity, functionality and visual balance became the guiding principles for intuitive navigation that places its real estate developments center stage.",
+        "identity": "We incorporated scroll-linked animations and a tailored visual presentation for each development, adapting the colors of their individual identities within a cohesive corporate website experience."
+      },
+      "aboutProject": [
+        "Emeká is a real estate developer specializing in residential spaces with a human-centered, functional approach. Its projects, primarily in Mérida and Tulum, aim to enhance residents' quality of life through the integration of indoor and outdoor spaces and locally sourced materials.",
+        "Although the company had a website, its design did not adequately reflect the contemporary, restrained character of its projects. It also had limited organic visibility on Google beyond searches for its own name.",
+        "The challenge was to develop a digital platform that represented its architectural philosophy, made its developments easy to explore and laid better foundations for search visibility in the real estate sector.",
+        "We began by restructuring the information architecture and content, prioritizing simple navigation and a hierarchy designed to help both users and search engines understand and explore the site.",
+        "To enrich the browsing experience, we incorporated animations synchronized with user scrolling, creating fluid interactions between graphic elements, architectural images and site content.",
+        "Each development has a customized space incorporating the colors of its own visual identity. Built with Eleventy, the website integrates these individual experiences into a cohesive corporate platform aligned with Emeká's personality."
+      ],
+      "metaTitle": "Emeká — Real Estate Web Design and Development | Marker",
+      "metaDescription": "Web design and development for Emeká, a real estate developer in Mérida and Tulum, with interactive experiences and SEO optimization."
+    },
+    "iotam": {
+      "category": "Web",
+      "sector": "Technology",
+      "client": "Iotam",
+      "cardDescription": "Web design and development for an IoT technology company",
+      "disciplines": [
+        "UI/UX design",
+        "Web development",
+        "3D modeling and animation"
+      ],
+      "description": "We designed and developed the website for IOTAM, a company specializing in hardware and software solutions for the Internet of Things. The project combines interface design, 3D modeling and interactive animation to communicate its technological capabilities through an intuitive, contemporary digital experience.",
+      "editorial": {
+        "concept": "Communicating technical products challenged us to explore new ways of presenting their features and applications. We made IOTAM's own technology components the centerpiece of a digital experience combining information and interactivity.",
+        "identity": "We developed 3D models of its devices and electronic components, with animations synchronized to user scrolling. The interface uses modular, rounded-corner blocks inspired by IOTAM's visual identity and the geometry of its electronic circuits."
+      },
+      "aboutProject": [
+        "IOTAM specializes in designing and manufacturing technology solutions for the Internet of Things (IoT). Its products help businesses optimize resource management, reduce risks and make data-informed decisions.",
+        "The technical nature of its products and services presented a challenge: to structure a digital experience that makes its solutions easier to understand while conveying the company's innovative character.",
+        "The design process began with clearly organizing content and exploring visual resources that would present its technological developments in a more engaging and dynamic way.",
+        "To enrich the experience, we developed 3D models based on the enclosures and electronic components IOTAM manufactures, incorporating them as central elements of the site's visual communication.",
+        "The animation sequences were integrated through scroll-linked programming, allowing users to control the movement of the 3D elements as they explore the site's content.",
+        "The interface design uses modular rounded-corner blocks to establish a visual connection with IOTAM's identity and the geometry of its electronic components. The result is a digital experience balancing informational clarity, interactivity and technological expression."
+      ],
+      "metaTitle": "IOTAM — Web Development and 3D Animation for IoT | Marker",
+      "metaDescription": "Web design and development for IOTAM, an IoT technology company, with 3D modeling, interactive animations and custom UI/UX design."
     }
   },
   "ProjectsList": {
     "filterDiscipline": "Discipline: <strong>{label}</strong>",
     "clearDiscipline": "Clear filter",
-    "filterAll": "Todos los proyectos",
-    "filterCategoryLabel": "Por categoría",
-    "filterSectorLabel": "Por industria",
-    "sortLabel": "Ordenar por",
-    "sortNewest": "Más nuevo",
-    "sortOldest": "Más antiguo",
-    "sortAZ": "A-Z",
-    "empty": "No hay proyectos que coincidan con estos filtros.",
-    "loadMore": "Cargar más proyectos",
-    "openProject": "Abrir proyecto"
+    "filterAll": "All projects",
+    "filterSectorAll": "All industries",
+    "filterCategoryLabel": "By category",
+    "filterSectorLabel": "By industry",
+    "sortLabel": "Sort by",
+    "sortNewest": "Newest",
+    "sortOldest": "Oldest",
+    "sortAZ": "A–Z",
+    "empty": "No projects match these filters.",
+    "loadMore": "Load more projects",
+    "openProject": "Open project"
   },
   "PreFooter": {
-    "title": "Contáctanos."
+    "title": "Get in touch."
   },
   "Footer": {
-    "tagline": "Estudio de branding, marketing y web con base en Mérida, México.",
-    "contactTitle": "Contacto",
-    "time": "Lunes a viernes de 9:00 a 18:00 hrs.",
-    "officeTitle": "Oficina",
-    "address": "Santa Gertrudis Copó. Calle 11 #306 x 12-A, C.P. 97305 Mérida, Yucatán. México.",
+    "tagline": "Branding, web development and digital marketing agency in Mérida, Mexico.",
+    "contactTitle": "Contact",
+    "time": "Monday to Friday, 9:00 AM–6:00 PM",
+    "officeTitle": "Office",
+    "address": "Calle 11 #306 x 12-A, Santa Gertrudis Copó, C.P. 97305, Mérida, Yucatán, Mexico.",
     "newsletterTitle": "Newsletter",
-    "navigationTitle": "Menú",
-    "linkHome": "Inicio",
-    "linkProjects": "Proyectos",
-    "linkServices": "Servicios",
-    "linkAbout": "Nosotros",
+    "navigationTitle": "Menu",
+    "linkHome": "Home",
+    "linkProjects": "Projects",
+    "linkServices": "Services",
+    "linkAbout": "About Us",
     "linkBlog": "Blog",
-    "linkContact": "Contacto",
-    "servicesTitle": "Servicios",
+    "linkContact": "Contact",
+    "servicesTitle": "Services",
     "linkBranding": "Branding",
-    "linkIdentity": "Identidad de marca",
-    "linkWeb": "Desarrollo web",
-    "linkMarketing": "Marketing digital",
-    "rights": "Todos los derechos reservados.",
-    "privacy": "Aviso de privacidad",
-    "terms": "Términos y condiciones",
-    "phoneTitle": "Teléfono",
+    "linkIdentity": "Brand Identity",
+    "linkWeb": "Web Development",
+    "linkMarketing": "Digital Marketing",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Notice",
+    "terms": "Terms and Conditions",
+    "phoneTitle": "Phone",
     "phone": "999 331 4062",
     "phoneCode": "+52",
-    "emailTitle": "Correo electrónico",
+    "emailTitle": "Email",
     "email": "info@marker.com.mx",
-    "businessHours": "Horarios de atención"
+    "businessHours": "Business hours"
   },
   "Newsletter": {
-    "emailLabel": "Regístrate para recibir noticias, consejos y actualizaciones",
-    "emailPlaceholder": "Tu correo electrónico",
-    "submit": "Suscribirme",
-    "loading": "Enviando...",
-    "success": "¡Gracias! Ya estás suscrito a nuestro newsletter.",
-    "errorRequired": "Escribe tu correo electrónico.",
-    "errorInvalid": "Escribe un correo electrónico válido.",
-    "errorGeneric": "No pudimos completar tu suscripción. Inténtalo nuevamente.",
-    "consent": "Acepto recibir contenidos y comunicaciones de Marker Branding.",
-    "errorConsent": "Debes aceptar recibir comunicaciones para suscribirte.",
-    "legal": "Puedes darte de baja en cualquier momento. Consulta nuestra Política de Privacidad para conocer cómo tratamos tus datos."
+    "emailLabel": "Sign up for news, tips and updates",
+    "emailPlaceholder": "Your email",
+    "submit": "Subscribe",
+    "loading": "Sending...",
+    "success": "Thank you! You're now subscribed to our newsletter.",
+    "errorRequired": "Enter your email address.",
+    "errorInvalid": "Enter a valid email address.",
+    "errorGeneric": "We couldn't complete your subscription. Please try again.",
+    "consent": "I agree to receive content and communications from Marker Branding.",
+    "errorConsent": "You must agree to receive communications to subscribe.",
+    "legal": "You can unsubscribe at any time. See our Privacy Notice for information on how we handle your data."
   },
   "ContactThankYou": {
-    "title": "¡Gracias por contactarnos!",
-    "message": "Hemos recibido tu mensaje y te responderemos muy pronto.",
-    "backHome": "Volver al inicio"
+    "title": "Thank you for contacting us!",
+    "message": "We've received your message and will get back to you soon.",
+    "backHome": "Back to home"
   },
   "MarkerKnowledge": {
     "quotationPanel": {
       "empty": {
         "title": "We build value.",
-        "description": "We bring strategy, creativity and technology together to develop solutions aligned with each company’s needs and goals."
+        "description": "We combine strategy, creativity and technology to develop solutions aligned with each business's needs and objectives."
       },
       "integrated": {
-        "title": "A complete view of your brand.",
-        "description": "By bringing our services together, we can create continuity across your strategy, visual identity, digital experience and communications."
+        "title": "A comprehensive vision for your brand.",
+        "description": "By combining our services, we can create continuity across your business's strategy, visual identity, digital experience and communication."
       },
       "branding": {
-        "title": "Beyond a visual identity.",
-        "first": "Research into the market and its competitive landscape.",
-        "second": "Identification of opportunities to stand out.",
+        "title": "Beyond visual identity.",
+        "first": "Market and competitive landscape research.",
+        "second": "Identification of opportunities for differentiation.",
         "third": "Brand development with strategic foundations and a distinctive visual language."
       },
       "web-development": {
         "title": "A digital platform that grows with you.",
-        "first": "Custom design and development without prebuilt templates.",
-        "second": "Control over managing and expanding your content.",
-        "third": "Development focused on performance, security and visibility through SEO and GEO."
+        "first": "Custom design and development, without pre-built templates.",
+        "second": "Freedom to manage and expand your content.",
+        "third": "Development focused on performance, security, SEO and GEO visibility."
       },
       "digital-marketing": {
-        "title": "Communication with clear objectives.",
-        "first": "Strategies aligned with your company’s commercial needs.",
+        "title": "Communication driven by objectives.",
+        "first": "Strategies aligned with your business objectives.",
         "second": "Integration of content, advertising and technology.",
-        "third": "Measurement that helps guide business decisions."
+        "third": "Results measurement to guide decision-making."
       }
     },
     "categories": {
@@ -684,8 +1025,8 @@
     },
     "services": {
       "brand-strategy": {
-        "label": "Brand Strategy",
-        "summary": "We define the foundations that help a brand stand out, connect with its audience, and guide its communications.",
+        "label": "Brand strategy",
+        "summary": "We define the foundations that enable a brand to stand out, connect with its audience and guide its communication.",
         "includes": {
           "research": "Brief and initial research.",
           "competition": "Competitive analysis.",
@@ -695,100 +1036,100 @@
           "document": "Strategy document and presentation."
         },
         "excludes": {
-          "otherServices": "Naming, logo design, visual identity, and campaign implementation."
+          "otherServices": "Naming, logo design, visual identity and campaign implementation."
         }
       },
       "visual-identity": {
         "label": "Logo + Visual Identity",
-        "summary": "We build a distinctive visual language that expresses your brand’s personality consistently.",
+        "summary": "We build a distinctive visual language that represents your brand's personality and enables consistent expression.",
         "includes": {
           "brief": "Creative brief.",
-          "concept": "Visual concept development.",
+          "concept": "Graphic concept development.",
           "logo": "Logo design proposal.",
           "revisions": "Revision rounds.",
           "colors": "Color palette definition.",
-          "type": "Brand typography definition.",
-          "applications": "Standard graphic applications of your choice.",
+          "type": "Corporate typeface selection.",
+          "applications": "Choice of standard graphic applications.",
           "manual": "Basic visual identity guidelines.",
           "files": "Delivery of final digital files."
         },
         "excludes": {
-          "production": "Physical production, printing, and third-party licenses."
+          "production": "Physical production, printing and third-party licenses."
         }
       },
       "naming": {
         "label": "Naming",
-        "summary": "We develop a name that captures the essence of your brand and helps distinguish it in its market.",
+        "summary": "We develop a name that represents your brand's essence and helps distinguish it in its market.",
         "includes": {
           "brief": "Brief and naming criteria.",
           "exploration": "Concept exploration.",
-          "proposals": "Proposals per round.",
+          "proposals": "Name proposals per round.",
           "rounds": "Proposal rounds.",
           "rationale": "Rationale for each proposal.",
-          "impi": "Preliminary search for matches with the Mexican Institute of Industrial Property (IMPI).",
+          "impi": "Preliminary trademark similarity search with IMPI (Mexico).",
           "domain": "Domain availability check."
         },
         "excludes": {
-          "registration": "Trademark registration, domain purchase, and any guarantee of IMPI approval."
+          "registration": "Legal trademark registration, domain purchase and guaranteed IMPI approval."
         }
       },
       "landing-page": {
-        "label": "Landing Page",
+        "label": "Landing page",
         "includes": {
-          "page": "Page with multiple sections.",
+          "page": "One page with multiple sections.",
           "design": "Custom design and development.",
-          "cms": "Sanity content management dashboard.",
+          "cms": "Sanity content management panel.",
           "form": "Contact form.",
           "whatsapp": "WhatsApp integration."
         },
-        "summary": "A custom single-page website with multiple sections, a contact form, and WhatsApp."
+        "summary": "A custom page with multiple sections, a contact form and WhatsApp."
       },
       "corporate-website": {
         "options": {
           "with-catalogs": "With catalogs"
         },
-        "label": "Corporate Website",
+        "label": "Corporate website",
         "notes": {
-          "catalogScope": "Listing, dynamic detail template, Sanity content model, editing tools, and individual SEO and metadata fields.",
-          "advanced": "Configurators, real-time availability, custom calculations, bookings, and advanced features require individual assessment."
+          "catalogScope": "Listing, dynamic detail template, Sanity content model, administration and individual SEO and metadata fields.",
+          "advanced": "Configurators, real-time availability, custom calculations, bookings and advanced features require a separate assessment."
         },
-        "summary": "A custom website composed of the pages and editable sections you choose.",
+        "summary": "A custom website consisting of your selected pages and content-managed sections.",
         "excludes": {
-          "organicServices": "Ongoing article production, keyword research, content strategy, and ongoing organic search services."
+          "organicServices": "Ongoing article production, keyword research, content strategy and ongoing organic search optimization."
         }
       },
       "ecommerce": {
         "label": "E-commerce",
         "excludes": {
-          "users": "Customer accounts and purchase history are quoted as add-on features.",
+          "users": "Customer accounts and order history are quoted as additional features.",
           "loyalty": "Loyalty programs.",
           "erp": "ERP integrations.",
-          "logistics": "Special logistics automations."
+          "logistics": "Special logistics automation."
         },
         "notes": {
-          "details": "Shipping, taxes, variants, and other commercial features are confirmed for each project."
+          "details": "Shipping, taxes, variants and other commercial features are confirmed according to the project."
         },
-        "summary": "A custom store with editable products, a commerce module, and optional features."
+        "summary": "A custom online store with manageable products, a transaction module and optional features."
       },
       "custom-platform": {
-        "label": "Custom Platform",
+        "label": "Custom platform",
         "examples": {
           "portals": "Private portals",
           "memberships": "Memberships",
           "bookings": "Booking systems",
-          "quotes": "Interactive quoting tools",
+          "quotes": "Interactive quote builders",
           "integrations": "Business integrations",
           "ai": "AI assistants",
           "automation": "Process automation"
         },
-        "summary": "A tailored solution for specific workflows, portals, and integrations."
+        "summary": "A custom solution for specific workflows, portals and integrations."
       }
     },
     "complements": {
       "additional-graphic-application": {
-        "label": "Additional Graphic Applications",
+        "label": "Additional graphic applications",
         "notes": {
-          "examples": "Examples are illustrative. The scope of each application determines whether the standard rate applies."
+          "examples": "Examples are for reference. The scope of each application determines whether it can be completed at the standard rate."
         },
         "standard": {
           "card": "Business card",
@@ -815,30 +1156,30 @@
         }
       },
       "corporate-brochure": {
-        "label": "Corporate Brochure",
+        "label": "Corporate brochure",
         "includes": {
-          "pages": "The page scope includes the front and back covers.",
-          "design": "Design aligned with the visual identity developed.",
+          "pages": "The page count includes front and back covers.",
+          "design": "Design aligned with the developed visual identity.",
           "content": "Editorial organization of client-provided content.",
           "revisions": "Revision rounds.",
-          "delivery": "Digital delivery and a print-ready file."
+          "delivery": "Digital delivery and print-ready file."
         },
         "excludes": {
-          "production": "Printing, photography, and specialist copywriting."
+          "production": "Printing, photography and specialized copywriting."
         },
         "notes": {
-          "customScope": "Longer or more complex brochures require individual assessment."
+          "customScope": "Longer or more complex brochures require a custom assessment."
         }
       },
       "extended-brand-guidelines": {
-        "label": "Extended Brand Guidelines",
+        "label": "Extended brand guidelines",
         "includes": {
           "concept": "Conceptual foundations of the identity.",
-          "elements": "System of graphic elements.",
+          "elements": "Graphic element system.",
           "composition": "Composition guidelines.",
-          "typography": "Typographic hierarchies.",
+          "typography": "Typographic hierarchy.",
           "photography": "Photography style.",
-          "digital": "Guidelines for digital media.",
+          "digital": "Digital media guidelines.",
           "implementation": "Implementation examples."
         },
         "excludes": {
@@ -846,13 +1187,13 @@
         }
       },
       "additional-language": {
-        "label": "Additional Language",
+        "label": "Add another language",
         "notes": {
-          "translations": "The client supplies the translations."
+          "translations": "The client provides the translations."
         }
       },
       "special-functionality": {
-        "label": "Special Features",
+        "label": "Special features",
         "examples": {
           "external": "External integrations",
           "animation": "Advanced animations",
@@ -861,18 +1202,18 @@
         }
       },
       "corrective-maintenance": {
-        "label": "Corrective Maintenance",
+        "label": "Corrective maintenance",
         "notes": {
-          "diagnosis": "Each intervention requires diagnosis. The price may increase depending on complexity.",
-          "limits": "This service is offered per intervention. The minimum amount does not guarantee resolution of every issue."
+          "diagnosis": "Each intervention requires a diagnosis. The price may increase depending on complexity.",
+          "limits": "The service is offered per intervention, and the minimum fee does not guarantee resolution of every issue."
         }
       }
     },
     "policies": {
       "general": {
-        "estimate": "The estimate is preliminary and subject to confirmation of scope and commercial terms.",
+        "estimate": "The estimate is preliminary and subject to scope and commercial confirmation.",
         "payment": "The deposit and final payment apply to each contracted stage or service.",
-        "tax": "Base rates exclude VAT."
+        "tax": "Base prices exclude Mexican VAT (IVA)."
       },
       "branding": {
         "basicGuidelines": {
@@ -882,90 +1223,90 @@
           "misuse": "Incorrect uses.",
           "colors": "Colors.",
           "type": "Typefaces.",
-          "applications": "Applications developed."
+          "applications": "Completed applications."
         }
       },
       "web": {
         "standard": {
-          "custom": "Custom development without prebuilt templates.",
-          "ux": "Custom UX/UI design aligned with the brand identity.",
+          "custom": "Custom development without pre-built templates.",
+          "ux": "Custom UX/UI design adapted to your brand identity.",
           "responsive": "Responsive development.",
           "performance": "Performance optimization.",
           "seo": "Initial technical SEO.",
           "geo": "Technical foundations for GEO.",
           "gtm": "Google Tag Manager integration.",
-          "launch": "Setup and launch.",
-          "forms": "Contact forms as defined by the scope.",
+          "launch": "Configuration and launch.",
+          "forms": "Contact forms according to scope.",
           "cms": "Custom content management.",
           "training": "Content management training where applicable."
         },
         "conditions": {
-          "warranty": "The warranty covers defects attributable to the original development.",
+          "warranty": "The warranty covers errors attributable to the original development.",
           "hosting": "The client pays for hosting and the domain.",
-          "content": "The client provides the source material and Marker adapts the copy.",
-          "translations": "The client supplies the translations.",
-          "specialistContent": "Specialist content beyond editorial adaptation requires individual assessment.",
-          "timeline": "Timelines depend on the delivery of materials, reviews, and approvals.",
-          "external": "Third-party services and subscriptions are excluded unless expressly agreed."
+          "content": "The client provides the source information and Marker adapts the copy.",
+          "translations": "The client provides translations.",
+          "specialistContent": "Specialized content beyond editorial adaptation requires a separate assessment.",
+          "timeline": "Timelines depend on the delivery of information, revisions and approvals.",
+          "external": "External service costs and subscriptions are excluded unless expressly agreed."
         },
         "claimsNotGuaranteed": {
-          "rankings": "Search rankings.",
+          "rankings": "Search engine rankings.",
           "business": "Business results.",
           "security": "Absolute security."
         }
       },
       "marketing": {
-        "summary": "Digital Marketing is being redefined and is handled through individual assessment."
+        "summary": "Digital marketing services require a custom assessment."
       }
     },
     "faq": {
       "identity-price": {
         "question": "How much does logo and visual identity design cost?",
-        "answer": "Logo design is booked as part of the visual identity service."
+        "answer": "Logo design is part of the visual identity service. Configure your project in our quote builder to get an estimate."
       },
       "branding-separately": {
-        "question": "Can I book branding services separately?",
-        "answer": "Strategy, naming, and visual identity can be booked separately or combined. Branding add-ons require visual identity."
+        "question": "Can I hire branding services separately?",
+        "answer": "Strategy, naming and visual identity can be commissioned separately or combined. Branding add-ons require the visual identity service."
       },
       "identity-scope": {
         "question": "What does visual identity include?",
-        "answer": "It includes logo design, a visual language, graphic applications, basic guidelines, and final files."
+        "answer": "It includes logo design, visual language definition, graphic applications, basic guidelines and final files."
       },
       "guidelines": {
-        "question": "How do the basic and extended guidelines differ?",
-        "answer": "The basic guidelines document the delivered identity. The extended guidelines cover its concept, visual system, and implementation in greater depth."
+        "question": "How do basic and extended brand guidelines differ?",
+        "answer": "Basic guidelines document the identity delivered. Extended guidelines explore its concept, visual system and implementation criteria in greater detail."
       },
       "naming-scope": {
         "question": "How much does naming cost and what does it include?",
-        "answer": "The service covers exploration, proposals with rationale, and preliminary trademark and domain checks."
+        "answer": "The service includes concept exploration, reasoned proposals and preliminary trademark and domain checks. See your estimated investment in our quote builder."
       },
       "impi": {
         "question": "Does Marker register my trademark with IMPI?",
-        "answer": "Naming includes a preliminary search for matches. Legal registration and IMPI approval fall outside its scope."
+        "answer": "Naming includes a preliminary similarity search. Legal trademark registration and IMPI approval are outside its scope."
       },
       "branding-timeline": {
         "question": "How long does a branding project take?",
-        "answer": "Naming adds one week to the reference timeline for a combined branding project. Timelines are subject to scope confirmation."
+        "answer": "Timelines depend on the scope of your project. Naming adds one week to the reference timeline for a combined branding project."
       },
       "web-types": {
-        "question": "How do a landing page, a corporate website, and an e-commerce site differ?",
-        "answer": "Landing pages, corporate websites, and online stores share a web foundation. A landing includes one page, a corporate site is built from pages and catalogs, and a store adds a commerce module."
+        "question": "How do landing pages, corporate websites and e-commerce sites differ?",
+        "answer": "A landing page consists of a single page; a corporate website consists of pages and catalogs; and an e-commerce site adds an online transaction module."
       },
       "cms": {
         "question": "Can I manage my website content?",
-        "answer": "Web services built with Sanity include a content management dashboard. Training is included where applicable to the scope."
+        "answer": "Web services using Sanity include a content management panel. Training is included where applicable to the scope."
       },
       "technology": {
         "question": "What technologies does Marker use for web development?",
-        "answer": "We primarily use Next.js and Sanity CMS, and Stripe for payments where applicable."
+        "answer": "We use Next.js and Sanity CMS as our primary technologies, and Stripe for payments where applicable."
       },
       "additional-languages": {
-        "question": "Can I add languages to my site?",
-        "answer": "One language is included. Additional languages are quoted per language for landing pages, corporate websites, and e-commerce. The client supplies the translations. Multilingual scope for custom platforms is assessed individually."
+        "question": "Can I add languages to my website?",
+        "answer": "One language is included. Additional languages are quoted individually for landing pages, corporate sites and e-commerce. The client provides translations. Multilingual scope is assessed separately for custom platforms."
       },
       "seo-geo": {
-        "question": "What does the website include for technical SEO and GEO?",
-        "answer": "The web standard includes initial technical SEO and technical foundations for GEO. Rankings and business outcomes depend on factors outside the scope of development."
+        "question": "What technical SEO and GEO features are included?",
+        "answer": "Our web standard includes initial technical SEO and GEO foundations. Search visibility and business results depend on factors beyond the development scope."
       },
       "hosting-domain": {
         "question": "Who pays for hosting and the domain?",
@@ -973,170 +1314,170 @@
       },
       "warranty": {
         "question": "What does the warranty cover?",
-        "answer": "The warranty covers defects attributable to the original development for the period specified in the web policy."
+        "answer": "The warranty covers errors attributable to the original development during the period specified in the web policy."
       },
       "maintenance": {
         "question": "How does corrective maintenance work?",
-        "answer": "Each intervention is assessed after diagnosis. Complexity determines whether the cost exceeds the minimum."
+        "answer": "Each intervention is assessed after a diagnosis. Complexity determines whether the cost exceeds the minimum."
       },
       "payment": {
         "question": "What are the payment terms?",
-        "answer": "Payment is divided between a deposit and a payment upon completion of each contracted stage or service."
+        "answer": "Payment is divided into a deposit and a final payment upon completion of each contracted stage or service."
       },
       "branding-and-web": {
-        "question": "Can I book branding and web development together?",
-        "answer": "Yes, both can be part of the same project. The estimate is confirmed based on the scope and commercial terms."
+        "question": "Can I commission branding and web development together?",
+        "answer": "Yes, they can be combined in one project. The estimate is confirmed based on scope and commercial terms."
       },
       "digital-marketing-assessment": {
         "question": "How is digital marketing quoted?",
-        "answer": "It requires individual assessment and can be indicated as an interest alongside branding or web development."
+        "answer": "The service requires a custom assessment. Specify your marketing objectives in the quote builder, independently or alongside branding and web development."
       }
     },
     "webModules": {
       "web-infrastructure": {
-        "label": "Base web infrastructure",
-        "design": "Visual direction and a shared graphic system.",
-        "technologies": "Next.js and Sanity CMS setup.",
-        "shared": "Navigation, footer, shared components, and responsive foundations.",
-        "foundations": "Technical SEO and GEO foundations and general measurement setup.",
-        "delivery": "Configuration, launch, and existing development warranty."
+        "label": "Core web infrastructure",
+        "design": "Visual direction and overall graphic system.",
+        "technologies": "Next.js and Sanity CMS configuration.",
+        "shared": "Navigation, footer, shared components and responsive foundations.",
+        "foundations": "Technical SEO and GEO foundations and general tracking configuration.",
+        "delivery": "Configuration, launch and applicable development warranty."
       },
       "static-page": {
         "label": "Static page",
-        "scope": "A custom informational structure of conventional scope."
+        "scope": "Custom informational structure with conventional scope."
       },
       "catalog-section": {
         "label": "Catalog section",
-        "scope": "Listing, dynamic detail template, Sanity content model, editing tools, and individual SEO and metadata fields.",
-        "limits": "Unlimited content entry and special features are outside this rate."
+        "scope": "Listing, dynamic detail template, Sanity content model, administration and individual SEO and metadata fields.",
+        "limits": "Unlimited content entry and special features are outside the rate."
       },
       "commerce-module": {
         "label": "E-commerce module",
-        "checkout": "Cart, guest checkout, and Stripe integration.",
-        "orders": "Order processing, basic order administration, pricing, and availability.",
-        "fulfillment": "Purchase confirmations and basic delivery setup."
+        "checkout": "Shopping cart, guest checkout and Stripe integration.",
+        "orders": "Order processing and basic management of orders, prices and availability.",
+        "fulfillment": "Purchase confirmations and basic delivery settings."
       }
     },
     "commerceFeatures": {
       "user-accounts": "User accounts and sign-in",
-      "purchase-history": "Purchase history",
+      "purchase-history": "Order history",
       "discount-codes": "Discount codes",
-      "favorites": "Favorites list",
+      "favorites": "Wishlist",
       "product-reviews": "Product reviews and ratings",
       "loyalty-program": "Points and rewards program",
-      "shipping-integration": "Carrier integrations",
+      "shipping-integration": "Shipping carrier integration",
       "erp-integration": "ERP or external inventory integration",
       "recurring-payments": "Subscriptions and recurring payments",
       "other-features": "Other features"
     }
   },
   "MarkerQuotation": {
-    "metaTitle": "Estimate your project | Marker",
-    "metaDescription": "Configure branding, web development and digital marketing services and see a preliminary estimate for your project.",
+    "metaTitle": "Branding, Web Development and Marketing Quote Builder | Marker",
+    "metaDescription": "Get a quote for brand strategy, visual identity, web development or digital marketing. Configure your services and view your estimated investment.",
     "progress": "Step {step} of {total}",
     "intro": {
-      "label": "Plan your project",
-      "title": "Great brands start with good decisions.",
-      "description": "Discover how we can help you build, strengthen, or transform your brand. Explore our services and estimate the investment for your next project.",
-      "start": "Start my project",
-      "note": "No sign-up required. No commitment.",
+      "label": "Get a project quote",
+      "title": "Great brands begin with good decisions.",
+      "description": "Find out the estimated investment for your next project and discover how we can help you build, strengthen and transform your brand.",
+      "start": "Start my quote",
+      "note": "No registration required. No commitment.",
       "identify": "Identify what you need.",
-      "configure": "Shape your project.",
-      "investment": "Estimate your investment."
+      "configure": "Configure your project.",
+      "investment": "Discover your estimated investment."
     },
     "steps": {
-      "context": "Where is your business today?",
+      "context": "What stage is your business at?",
       "categories": "How can we help?",
-      "branding": "Let’s build a brand that represents you.",
+      "branding": "Let's build a brand that represents you.",
       "web": "What do you need your website to do?",
-      "webExtras": "Let’s help your website reach further.",
+      "webExtras": "Let's help your website reach further.",
       "result": "Your next project is taking shape.",
-      "structure": "What would you like to show on your website?",
+      "structure": "What would you like to showcase on your website?",
       "commerce": "How would you like your store to work?",
       "marketing": "What would you like to achieve with your marketing strategy?"
     },
     "context": {
-      "instructions": "Select one option.",
-      "new": "I’m about to start a new business.",
+      "instructions": "Select an option.",
+      "new": "I'm starting a new business.",
       "growing": "My business is operating and growing.",
       "established": "We are an established business.",
-      "renewing": "We are refreshing our brand or business."
+      "renewing": "We are renewing our brand or business."
     },
     "categories": {
-      "description": "Combine services to shape a project around your business.",
-      "branding": "Define your strategy, develop a name, or create a visual identity.",
-      "web-development": "Build a custom website to showcase, sell, or manage what you offer.",
-      "digital-marketing": "Tell us what you are interested in. This service requires a custom assessment."
+      "description": "Combine services to build a project tailored to your business.",
+      "branding": "Define your strategy, develop a name or create a visual identity.",
+      "web-development": "Build a custom website to showcase, sell or manage your offering.",
+      "digital-marketing": "Tell us what you're interested in. This service requires a custom assessment."
     },
     "branding": {
       "extras": "Visual identity add-ons",
       "special": "Special graphic applications"
     },
     "price": {
-      "custom": "Custom assessment",
+      "custom": "Custom quote required",
       "minimum": "From {amount}",
-      "beforeTax": "Base prices in MXN before VAT.",
+      "beforeTax": "Base rates in MXN before VAT (IVA).",
       "perUnit": "{label} · {price} per unit",
-      "plusTax": "{amount} + VAT",
-      "minimumPlusTax": "From {amount} + VAT"
+      "plusTax": "{amount} + VAT (IVA)",
+      "minimumPlusTax": "From {amount} + VAT (IVA)"
     },
     "webExtras": {
       "included": "{count, plural, one {# language included in the base scope.} other {# languages included in the base scope.}}",
-      "languageScope": "The rate covers conventional implementation. Specialized internationalization may need an assessment."
+      "languageScope": "The rate covers standard implementation. Special internationalization requirements may need a custom assessment."
     },
     "actions": {
       "back": "Back",
       "next": "Continue",
-      "result": "See estimate",
+      "result": "View estimate",
       "contact": "Contact Marker",
       "edit": "Edit my project",
-      "restart": "Start a new project"
+      "restart": "Start over"
     },
     "status": {
       "complete": "Complete estimate",
       "partial": "Partial estimate",
-      "custom-valuation": "Custom assessment"
+      "custom-valuation": "Custom quote required"
     },
     "errors": {
-      "context": "Select your current business stage.",
-      "marketing": "Select at least one digital marketing goal.",
+      "context": "* Select the stage your business is at.",
+      "marketing": "Select at least one digital marketing objective.",
       "categories": "Select at least one area to continue.",
       "branding": "Select at least one branding service.",
       "web": "Select a web development option.",
-      "quantity": "Review the quantities. Use whole numbers greater than or equal to zero.",
-      "overflow": "Reduce the quantities to get a calculable estimate.",
+      "quantity": "Check the quantities. Use whole numbers equal to or greater than zero.",
+      "overflow": "Reduce the quantities to obtain a calculable estimate.",
       "configuration": "Review your project selections before continuing.",
       "webContent": "Select at least one page or catalog section.",
       "commercePage": "Select at least one informational page for your store."
     },
     "summary": {
       "title": "Your project",
-      "pending": "Pending assessment",
+      "pending": "To be assessed",
       "units": "{quantity} × {price}",
-      "subtotal": "Subtotal before VAT",
-      "tax": "VAT",
-      "total": "Total including VAT",
+      "subtotal": "Subtotal before VAT (IVA)",
+      "tax": "VAT (IVA)",
+      "total": "Total including VAT (IVA)",
       "preview": "Estimated investment",
-      "partialNote": "Items pending assessment are excluded from the calculated amount.",
-      "preliminary": "This estimate is preliminary and subject to confirmation of scope and commercial terms.",
-      "timelines": "Estimated timelines",
+      "partialNote": "Items requiring assessment are excluded from the calculated amount.",
+      "preliminary": "This estimate is preliminary and subject to scope and commercial confirmation.",
+      "timelines": "Reference timelines",
       "scopeTime": "Depends on scope",
       "rangeWeeks": "{min} to {max} weeks",
       "weeks": "{count, plural, one {# week} other {# weeks}}",
       "approxWeeks": "{count, plural, one {Approximately # week} other {Approximately # weeks}}",
-      "joint": "We’ll confirm the combined schedule based on the project scope.",
-      "extraTime": "Add-ons and special features may affect the timeline.",
+      "joint": "We will confirm the combined schedule according to the project's requirements.",
+      "extraTime": "Add-ons and features may affect the timeline.",
       "conditions": "Terms",
-      "payment": "{deposit}% deposit and {completion}% on completion of each contracted stage or service.",
+      "payment": "{deposit}% deposit and {completion}% upon completion of each contracted stage or service.",
       "validity": "Reference validity of {days} calendar days."
     },
     "quantity": {
-      "decrease": "Decrease quantity for {label}",
-      "increase": "Increase quantity for {label}"
+      "decrease": "Decrease quantity of {label}",
+      "increase": "Increase quantity of {label}"
     },
     "portfolio": {
       "title": "Related projects",
-      "newTab": "View project in a new tab"
+      "newTab": "View project"
     },
     "result": {
       "examples": "Scope examples",
@@ -1146,94 +1487,115 @@
       "included": "Included deliverables",
       "excluded": "Outside the base scope",
       "extras": "Selected add-ons",
-      "terms": "Timelines and terms",
+      "terms": "Timeline and terms",
       "webConditions": "Web development terms",
-      "assessment": "We’ll review your scope with you to estimate the investment.",
+      "assessment": "We will review the scope with you to estimate the investment.",
       "quantity": "{label} · {count, number}"
     },
     "lead": {
-      "previewNotice": "Development preview. No email will be sent and this request will not be recorded.",
+      "previewNotice": "Development preview. No emails will be sent and this request will not be recorded.",
       "previewPrivacy": "Privacy notice pending configuration.",
       "previewSuccess": "Simulation complete. No email was sent.",
-      "title": "Keep your proposal.",
-      "description": "Get your project details by email. We’ll also share your request with our team so we can guide you through the next steps.",
+      "title": "Send the proposal to your email.",
+      "description": "Receive the details of your quote by email.",
       "submit": "Email me my proposal",
-      "email": "Email address",
+      "email": "Email",
       "name": "Name (optional)",
       "company": "Company (optional)",
-      "start": "When would you like to start?",
+      "start": "When would you like to get started?",
       "budget": "How does this proposal fit your budget?",
-      "notes": "Anything else you’d like to share? (optional)",
+      "notes": "Is there anything else you'd like to share? (optional)",
       "optional": "Select (optional)",
-      "privacy": "We’ll use your information to send the proposal and respond to your request.",
-      "privacyLink": "Privacy notice (opens in a new tab)",
-      "consent": "I’d like to receive marketing communications from Marker. (Optional)",
+      "privacy": "We will use your information to send the proposal and respond to your request.",
+      "privacyLink": "Privacy Notice (opens in a new tab)",
+      "consent": "I would like to receive commercial communications from Marker. (Optional)",
       "startOptions": {
         "soon": "As soon as possible",
         "nextMonth": "Within the next month",
         "twoThreeMonths": "In two or three months",
-        "exploring": "I’m exploring my options for now"
+        "exploring": "I'm currently exploring options"
       },
       "budgetOptions": {
-        "expected": "It’s within my expected budget",
-        "phased": "I’d like to work in phases",
-        "higher": "It’s above my expected budget",
-        "evaluating": "I’m still evaluating my investment"
+        "expected": "It's within my expected budget",
+        "phased": "I'd like to complete the project in stages",
+        "higher": "It's higher than I expected",
+        "evaluating": "I'm still evaluating my investment"
       },
       "confirmTitle": "Your next project is one step closer.",
-      "confirmBoth": "Your proposal was accepted for sending and your request was shared with our team. Check the email address you provided.",
-      "confirmProspect": "Your proposal was accepted for sending. The notification to our team is still pending and you can retry it here.",
-      "internalOnly": "Our team’s notification was accepted for sending. Your email hasn’t been accepted yet and you can retry it here.",
-      "failedBoth": "Sending hasn’t been confirmed yet. You can retry this request.",
+      "confirmBoth": "We accepted your sending request and shared the details with our team. Check the email address you provided.",
+      "confirmProspect": "Your proposal was accepted for delivery. Our team notification is still pending, and you can retry it here.",
+      "internalOnly": "Our team received the delivery request. Your email has not yet been accepted for delivery, and you can retry it here.",
+      "failedBoth": "Delivery has not yet been confirmed. You can retry this request.",
       "reference": "Reference {id}",
-      "unavailable": "Email sending is currently unavailable. You can review your estimate or contact Marker.",
+      "unavailable": "Email delivery is not currently available. You can review your estimate or contact Marker.",
       "sending": "Sending request…",
-      "retry": "Retry sending",
-      "review": "Review the updated estimate",
+      "retry": "Retry delivery",
+      "review": "Review updated estimate",
       "explore": "Explore projects (opens in a new tab)",
       "updatedCatalog": "We updated your estimate using the current catalog. Review the amounts before requesting your proposal.",
       "errors": {
-        "previewError": "Simulated error. Review this form state.",
-        "catalogChanged": "The catalog has changed. Review the updated estimate before requesting delivery.",
-        "network": "We couldn’t confirm your request. You can retry it.",
-        "invalid": "Check your email address and request details.",
-        "inProgress": "This request is still being processed. Try again in a moment.",
+        "previewError": "Simulated error. Review this visual form state.",
+        "catalogChanged": "The catalog has changed. Review your updated estimate before requesting delivery.",
+        "network": "We couldn't confirm the request. You can retry it.",
+        "invalid": "Check your email and request information.",
+        "inProgress": "This request is still being processed. Try again shortly.",
         "rateLimit": "The temporary request limit has been reached. Try again later.",
-        "unavailable": "Email is unavailable for now. Your estimate is still available."
+        "unavailable": "Email service is currently unavailable. Your estimate remains visible."
       },
       "confirmEmail": "Email provided: {email}"
     },
     "mail": {
       "reference": "Proposal reference",
       "issued": "Issue date",
-      "expires": "Valid through",
+      "expires": "Valid until",
       "language": "Request language",
-      "version": "Catalog version",
-      "yes": "Yes",
-      "no": "No",
-      "consentNotice": "Privacy notice shown",
-      "consentAt": "Consent record timestamp",
+      "version": "Marker Knowledge version",
+      "yes": "Authorized",
+      "no": "Not authorized",
+      "consentNotice": "Notice displayed",
+      "consentAt": "Date and time consent was recorded",
       "internalCatalogs": "Internal catalogs",
-      "subject": "Your preliminary proposal from Marker",
-      "internalSubject": "New proposal request",
+      "subject": "Your project estimate | Marker",
+      "internalSubject": "New quote request",
       "brochurePages": "Requested brochure pages: {count, number}",
-      "brochureComplex": "Brochure with a custom scope pending assessment.",
-      "multilingual": "Multilingual platform scope"
+      "brochureComplex": "Brochure with special scope subject to assessment.",
+      "multilingual": "Platform multilingual scope",
+      "requestDate": "Request date",
+      "internalHeading": "New business opportunity",
+      "internalPreheader": "Requested services, estimated investment and context for follow-up.",
+      "preheader": "Review your estimated investment, scope and project timelines.",
+      "greeting": "Hi, {name}.",
+      "introduction": "Thank you for considering Marker. We have prepared this estimate based on the services and features you selected for your project.",
+      "closingTitle": "Let's talk about your project.",
+      "closingDescription": "We'd like to learn more about your business and help you define the next step.",
+      "portfolio": "Explore our portfolio",
+      "privacy": "Privacy Notice",
+      "reason": "You received this email because you requested a project estimate using Marker's quote builder.",
+      "quantity": "Quantity",
+      "commerceFeatures": "E-commerce features",
+      "structureTotals": "Internal structure totals",
+      "contactDetails": "Prospect details",
+      "contextHeading": "Business context",
+      "notProvided": "Not provided",
+      "languageName": {
+        "en": "English",
+        "es": "Spanish"
+      }
     },
     "commerce": {
-      "description": "Customize your customers’ shopping experience and the features your business needs.",
+      "description": "Customize your customers' shopping experience and the features your business needs.",
       "requires": "Requires {feature}."
     },
     "webContent": {
-      "description": "Build a website tailored to your business. Choose the pages and content you need to estimate your investment.",
-      "pageGroup": "Informational pages",
+      "description": "Build a website tailored to your business. Select the pages and content you need to discover your estimated investment.",
+      "pageGroup": "Informational sections",
       "catalogGroup": "Catalog sections",
-      "catalogDescription": "Catalog sections include a content management system for adding, editing, and publishing new entries without building a page from scratch each time.",
+      "catalogDescription": "Catalog sections include a content management system that allows you to add, edit and publish content without building a new page from scratch each time.",
       "otherPages": "Other informational pages",
       "otherCatalogs": "Other catalogs",
       "blogHint": "Recommended for SEO and GEO.",
-      "requiredProducts": "Required for the store to work.",
-      "reviewDraft": "We kept your compatible answers. Configure web development again to review the investment under the new model.",
+      "requiredProducts": "Required for the online store to function.",
+      "reviewDraft": "We retained your compatible answers. Reconfigure web development to review the investment under the new model.",
       "pages": {
         "home": "Home",
         "about": "About us",
@@ -1243,84 +1605,85 @@
       "catalogs": {
         "services": "Services · listing and detail page",
         "products": "Products · listing and detail page",
-        "projects": "Projects or case studies · listing and detail page",
+        "projects": "Projects / case studies · listing and detail page",
         "properties": "Properties or developments · listing and detail page",
         "blog": "Blog · listing and article page"
       }
     },
     "marketing": {
-      "description": "Tell us which goals you’d like to achieve. Our team can guide you and shape a proposal around your business needs.",
-      "instructions": "Select at least one goal.",
-      "needs": "Your digital marketing goals",
+      "description": "Tell us which objectives you want to achieve. Our team can guide you and define a proposal based on your business needs.",
+      "instructions": "Select at least one objective.",
+      "needs": "Your digital marketing objectives",
       "goals": {
         "leads": "Generate leads and business opportunities.",
-        "ads": "Launch digital advertising.",
+        "ads": "Run digital advertising.",
         "organic": "Improve organic visibility through SEO and GEO.",
         "content": "Develop a content strategy.",
         "positioning": "Strengthen my brand positioning.",
-        "measurement": "Measure and improve my results.",
-        "advice": "I need advice on defining a strategy."
+        "measurement": "Measure and optimize my results.",
+        "advice": "I need guidance to define a strategy."
       }
     }
   },
   "Legal": {
-    "draft": "Draft subject to Marker’s review.",
+    "draft": "Draft subject to review by Marker.",
     "updated": "Draft last updated",
     "privacy": {
-      "title": "Privacy notice",
-      "description": "Draft describing personal data processing on the Marker website.",
+      "title": "Privacy Notice",
+      "description": "Draft notice on the handling of personal data on the Marker website.",
       "sections": [
         {
-          "title": "Controller and contact",
-          "body": "Marker is the trade name used on this website. The published contact address is Periférico Norte, Calle 11 #306 x 12-A, Santa Gertrudis Copó, postal code 97305, Mérida, Yucatán, Mexico. The controller’s legal identity and address for purposes of this notice will be confirmed before the final version is published."
+          "title": "Data controller and contact",
+          "body": "Marker is the trade name under which this website is presented. The published contact address is Periférico Norte, Calle 11 #306 x 12-A, Santa Gertrudis Copó, C.P. 97305, Mérida, Yucatán, Mexico. The legal identity of the data controller and its address for notice purposes will be confirmed before the final version is published."
         },
         {
           "title": "Data and primary purposes",
-          "body": "The contact form requests identification and contact details, city, company, service of interest, budget and comments as applicable. The quotation tool lets you configure an estimate. When email delivery is enabled it requests your email address and accepts optional name, company and commercial responses. These details are used to respond to inquiries, prepare and send proposals, and follow up. The forms do not require sensitive personal data. Please avoid including it in free-text fields."
+          "body": "The contact form requests identification and contact information, city, company, service of interest, budget and comments where applicable. The quote builder allows users to configure an estimate and, when sending is enabled, requests an email address and accepts optional name, company and commercial responses. This data is used to respond to requests, prepare and send proposals and follow up. The forms do not require sensitive personal data. Avoid including it in open text fields."
         },
         {
-          "title": "Newsletter and marketing communications",
-          "body": "The newsletter requests an email address and consent to subscribe. The quotation tool offers a separate, initially unchecked option to authorize marketing communications. Requesting a proposal does not subscribe you, and you can receive it without agreeing to that secondary purpose."
+          "title": "Newsletter and commercial communications",
+          "body": "The newsletter requests an email address and subscription consent. The quote builder separately offers the option to authorize commercial communications, initially unchecked. Requesting a proposal does not constitute a subscription, and you can receive it without accepting that secondary purpose."
         },
         {
-          "title": "Providers and retention",
-          "body": "Resend handles form and proposal emails when configured. HubSpot handles newsletter subscriptions when configured. The site integrates Google Maps to display the location on the Contact page. Provider agreements and roles, applicable transfers, and retention criteria and periods remain under review. The quote draft can be stored temporarily in the browser tab without storing the form’s personal details."
+          "title": "Providers and data retention",
+          "body": "Resend is involved in sending forms and proposals when configured. HubSpot is involved in newsletter subscriptions when configured. The website integrates Google Maps to show the location on the Contact page. Provider agreements and roles, applicable transfers, and retention criteria and periods remain subject to review. The quote builder draft may be stored temporarily in the browser tab without storing personal form data."
         },
         {
-          "title": "ARCO rights and withdrawal",
-          "body": "You can request access, rectification, cancellation or objection regarding the processing of your data, limit secondary uses, or request withdrawal of consent. For initial guidance, email info@marker.com.mx and indicate what you would like to request. The formal channel, identity verification and procedure will be confirmed in the final notice."
+          "title": "ARCO rights and withdrawal of consent",
+          "body": "You may request access, rectification, cancellation or opposition to the processing of your data, restrict secondary uses or request withdrawal of consent. For initial guidance, email info@marker.com.mx and specify your request. The formal channel, identity verification and procedure will be confirmed in the final notice."
         },
         {
           "title": "Cookies, analytics and changes",
-          "body": "The quotation tool uses session storage to preserve the draft. Loading Google Tag Manager requires configuration and analytics authorization and is disabled by default. Marketing consent does not enable analytics. The final notice will explain how to manage preferences and how changes to the notice will be communicated."
+          "body": "The quote builder uses session storage to retain the draft. Loading Google Tag Manager requires configuration and analytics authorization and is disabled by default. Commercial consent does not activate analytics. The final version will describe how to manage preferences and communicate changes to the notice."
         }
       ]
     },
     "terms": {
-      "title": "Terms and conditions",
-      "description": "Draft terms of use for Marker’s website and quotation tool.",
+      "title": "Terms and Conditions",
+      "description": "Draft terms of use for Marker's website and quote builder.",
       "sections": [
         {
-          "title": "Use of the site",
-          "body": "This site presents Marker’s services and lets you explore a project estimate. Published information provides a starting point for discussing the scope and needs of a project."
+          "title": "Use of the website",
+          "body": "This website presents Marker's services and allows you to explore a project estimate. The published information serves as a reference for discussing project scope and requirements."
         },
         {
           "title": "Estimates and taxes",
-          "body": "Prices are expressed in Mexican pesos (MXN) before VAT, except where a VAT-inclusive total is expressly shown. Estimates are preliminary and have a reference validity of 30 calendar days. Items pending assessment are confirmed separately."
+          "body": "Rates are expressed in Mexican pesos (MXN) before VAT (IVA), except when the total including VAT is expressly indicated. Estimates are preliminary and have a reference validity of 30 calendar days. Items awaiting assessment are confirmed separately."
         },
         {
-          "title": "Scope, timing and engagement",
-          "body": "Marker and the client confirm scope, features, investment and timing in the applicable commercial proposal or agreement. Quotation timelines are estimates and depend on scope. Using the tool or requesting an estimate does not create a contract or constitute a definitive contractual offer."
+          "title": "Scope, timelines and contracting",
+          "body": "Marker and the client confirm the scope, features, investment and timelines in the applicable commercial proposal or agreement. Quote builder timelines are estimates and depend on scope. Using the quote builder or requesting delivery of an estimate does not constitute engagement of services or a definitive contractual offer."
         },
         {
           "title": "Intellectual property and links",
-          "body": "Text, images, marks and other content may be protected by rights held by Marker or their respective owners. Access to the site does not grant a reuse license. External links lead to sites governed by their own terms and notices."
+          "body": "Text, images, trademarks and other content may be protected by rights held by Marker or their respective owners. Access to the website does not grant a license for reuse. External links lead to websites subject to their own terms and notices."
         },
         {
           "title": "Updates and contact",
-          "body": "The version available on this page identifies its last update. For questions about the site, services or an estimate, email info@marker.com.mx."
+          "body": "The version available on this page indicates its update date. For questions about the website, services or an estimate, email info@marker.com.mx."
         }
       ]
     }
   }
 }
+

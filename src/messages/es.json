@@ -1,24 +1,24 @@
 {
   "Seo": {
     "home": {
-      "title": "Marker | Agencia de branding, desarrollo web y marketing digital",
-      "description": "Agencia en Mérida, México. Integramos estrategia de marca, identidad visual, desarrollo web y marketing digital."
+      "title": "Agencia de branding, desarrollo web y marketing digital | Marker",
+      "description": "Agencia de branding, desarrollo web a la medida y marketing digital en Mérida, México. Estrategia, creatividad y tecnología para impulsar tu empresa."
     },
     "about": {
-      "title": "Nosotros | Marker",
-      "description": "Conoce al equipo multidisciplinario de Marker y cómo trabajamos para construir marcas, sitios web y estrategias de comunicación."
+      "title": "Agencia de branding y estrategia de marca en Mérida | Marker",
+      "description": "Conoce a Marker, agencia multidisciplinaria en Mérida, México, especializada en estrategia de marca, identidad visual, desarrollo web y marketing digital."
     },
     "projects": {
-      "title": "Proyectos de branding y desarrollo web | Marker",
-      "description": "Explora el portafolio de Marker y encuentra proyectos de estrategia de marca, identidad visual, desarrollo web y comunicación."
+      "title": "Portafolio de branding, diseño web y marketing digital | Marker",
+      "description": "Explora proyectos de estrategia de marca, naming, identidad visual, desarrollo web y marketing digital realizados por Marker en distintos sectores."
     },
     "contact": {
-      "title": "Contacto | Marker",
-      "description": "Ponte en contacto con Marker para conversar sobre tu proyecto de branding, desarrollo web o marketing digital."
+      "title": "Contacto y cotizaciones de branding, web y marketing | Marker",
+      "description": "Contacta a Marker, agencia en Mérida, Yucatán. Conversemos sobre tu proyecto de branding, identidad visual, desarrollo web o marketing digital."
     },
     "web": {
-      "title": "Desarrollo web a la medida | Marker",
-      "description": "Diseñamos y desarrollamos sitios web a la medida, desde landing pages hasta sitios corporativos y tiendas en línea."
+      "title": "Desarrollo web a la medida con SEO y GEO | Marker",
+      "description": "Diseño y desarrollo web a la medida con Next.js y Sanity en México: sitios corporativos, landing pages y tiendas en línea, con fundamentos SEO y GEO."
     },
     "thankYou": {
       "title": "Gracias por contactarnos | Marker",
@@ -37,31 +37,31 @@
   "Home": {
     "heroTitle": "Agencia de branding, desarrollo web y marketing digital",
     "heroSubtitle": "Hacemos visible el valor de tu marca.",
-    "heroDescription": "Integramos estrategia, creatividad y tecnología para construir marcas que se diferencian, experiencias digitales que conectan y nuevas oportunidades de crecimiento.",
+    "heroDescription": "Integramos estrategia, creatividad y tecnología para construir marcas que se diferencian, crear experiencias digitales que conectan y generar oportunidades de crecimiento.",
     "heroPrimaryCta": "Más información",
     "heroSecondaryCta": "Ver proyectos",
     "servicesTitle": "Nuestros servicios",
     "introTitle": "Enfoque",
     "introH2": "Creemos que las mejores soluciones comienzan por comprender los desafíos de cada negocio. Cuestionamos lo establecido y exploramos nuevas posibilidades desde la estrategia, la creatividad y la tecnología.",
-    "introP": "Más que desarrollar proyectos, buscamos construir soluciones que aporten valor a la operación y competitividad de las empresas.",
+    "introP": "Más que desarrollar proyectos, buscamos crear soluciones que aporten valor a la operación y competitividad de las empresas.",
     "recentProjectsPrefix": "Portafolio",
     "recentProjectsTitle": "Proyectos destacados",
     "recentProjectsCta": "Ver portafolio",
     "openProject": "Abrir proyecto"
   },
-  "ServiceWeb":{
+  "ServiceWeb": {
     "heroTitle": "Desarrollo web",
     "heroSubtitle": "¿Listo para escalar tu negocio?",
-    "introValueTitle": "Te garantizamos que obtendrás el mejor sitio web del mercado actual",
-    "introValueDescription": "Y lo sabemos con certeza porque te ofrecemos"
+    "introValueTitle": "Un sitio web a la medida, diseñado para impulsar tu negocio",
+    "introValueDescription": "Estas son las ventajas que te ofrecemos"
   },
   "About": {
-    "heroTitle": "Agencia creativa de branding y marketing",
+    "heroTitle": "Agencia especializada en branding y marketing digital",
     "heroSubtitle": "En Marker encontrarás a un equipo multidisciplinario.",
     "heroDescription": "Trabajamos de la mano con emprendedores y empresas en México para dar vida a nuevas ideas de negocio, fortalecer marcas consolidadas y explorar nuevas posibilidades de crecimiento.",
-    "heroPrimaryCta": "Más de nosotros",
-    "whatWeDoTitle": "Quiénes somos & qué hacemos",
-    "whatWeDoDescription": "Marker nace en 2019 con la visión de ayudar a las empresas a descubrir su potencial y construir marcas capaces de diferenciarse. Nuestra experiencia en distintos sectores nos ha permitido ampliar nuestra perspectiva, evolucionar nuestras capacidades e integrar nuevas disciplinas y tecnologías para ofrecer soluciones cada vez más completas, alineadas con los desafíos y las necesidades de nuestros clientes.",
+    "heroPrimaryCta": "Conoce más de nosotros",
+    "whatWeDoTitle": "Quiénes somos y qué hacemos",
+    "whatWeDoDescription": "Marker nace en 2019 con la visión de ayudar a las empresas a descubrir su potencial y construir marcas capaces de diferenciarse. Nuestra experiencia en distintos sectores nos ha permitido ampliar nuestra perspectiva, evolucionar nuestras capacidades e integrar disciplinas y tecnologías para ofrecer soluciones cada vez más completas, alineadas con los desafíos de nuestros clientes.",
     "coldNumbers": {
       "years": {
         "title": "Años de trayectoria",
@@ -79,13 +79,13 @@
     "motivationTitle": "Motivación",
     "motivationSubtitle": "Qué nos motiva",
     "motivationDescription": [
-      "Los retos… y el branding lo es. Nos motiva encarar cada proyecto de forma independiente e integral porque ninguna marca es igual. Su visión, valores, productos, servicios, operación y forma de hacer las cosas son parte de la ecuación para alcanzar un resultado exitoso."
+      "Los retos… y el branding lo es. Nos motiva encarar cada proyecto de forma independiente e integral, porque ninguna marca es igual. Su visión, valores, productos, servicios, operación y forma de hacer las cosas son parte de la ecuación para alcanzar un resultado exitoso."
     ],
     "motivationParagraph1": "Cada empresa tiene su propia historia, visión, aspiraciones y manera de hacer las cosas. Nos interesa conocer lo que sucede detrás de cada marca, formular las preguntas correctas y trabajar junto a nuestros clientes para descubrir posibilidades que quizá aún no han explorado.",
     "motivationParagraph2": "Ayudamos a nuevas marcas a encontrar su lugar en el mercado y trazar un camino claro para su construcción y evolución. Acompañamos también a marcas establecidas en sus procesos de crecimiento, lanzamiento de nuevos productos y proyectos de rebranding.",
     "motivationImageAlt": "Nuestra motivación como agencia de branding",
     "teamTitle": "Marker es liderado por",
-    "team":{
+    "team": {
       "miguel": {
         "name": "Miguel Espinosa",
         "position": "Director Creativo - Cofundador",
@@ -103,52 +103,50 @@
       }
     }
   },
-  "Contact":{
+  "Contact": {
     "heroTitle": "Contáctanos, estamos para ayudarte",
-    "heroSubtitle": "Estrategias de posicionamiento de marca.",
+    "heroSubtitle": "Hablemos de tu próximo proyecto.",
     "heroCta1": "Contáctanos",
     "heroCta2": "Cotizar proyecto",
     "titleContactData": "Datos de contacto",
     "faqSubtitle": "Preguntas frecuentes",
-    "faqTitle": "Si tu pregunta no se responde aquí, no dudes en contactarnos a través de los medios indicados más arriba.",
+    "faqTitle": "Si no encuentras la respuesta que buscas, contáctanos por cualquiera de los medios indicados.",
     "faq": [
       {
         "id": "01",
         "header": "¿Qué tipo de sitios web desarrollan?",
-        "content":
-        [
-          "Desarrollamos sitios web a medida enfocados en rendimiento, experiencia de usuario y posicionamiento.",
+        "content": [
+          "Desarrollamos sitios web a la medida, enfocados en rendimiento, experiencia de usuario y posicionamiento.",
           "Cada proyecto se diseña y desarrolla de acuerdo con las necesidades específicas de la marca."
         ]
       },
       {
         "id": "02",
         "header": "¿Trabajan con WordPress?",
-        "content": "Nuestro enfoque principal es desarrollo a medida con tecnologías modernas."
+        "content": "Nuestro enfoque es el desarrollo a la medida con tecnologías como Next.js y Sanity, sin depender de plantillas prediseñadas."
       },
       {
         "id": "03",
-        "header": "¿Trabajan con WordPress?",
-        "content": "Nuestro enfoque principal es desarrollo a medida con tecnologías modernas."
+        "header": "¿Puedo contratar los servicios de branding por separado?",
+        "content": "Sí. Puedes contratar estrategia de marca, naming e identidad visual por separado o combinarlos en un proyecto integral."
       },
       {
         "id": "04",
-        "header": "¿Trabajan con WordPress?",
-        "content": "Nuestro enfoque principal es desarrollo a medida con tecnologías modernas."
+        "header": "¿Pueden trabajar con empresas fuera de Mérida?",
+        "content": "Sí. Podemos trabajar de manera remota con empresas de distintas ciudades de México y del extranjero."
       },
       {
         "id": "05",
-        "header": "¿Trabajan con WordPress?",
-        "content": "Nuestro enfoque principal es desarrollo a medida con tecnologías modernas."
+        "header": "¿Cómo puedo conocer el costo de un proyecto?",
+        "content": "Utiliza nuestro cotizador para configurar los servicios que necesitas en sencillos pasos y conocer una inversión estimada."
       },
       {
         "id": "06",
-        "header": "¿Trabajan con WordPress?",
-        "content": "Nuestro enfoque principal es desarrollo a medida con tecnologías modernas."
+        "header": "¿Cómo iniciamos un proyecto?",
+        "content": "Conversemos sobre las necesidades de tu empresa para definir el alcance y presentar una propuesta acorde con tus objetivos."
       }
     ]
   },
-
   "ContactForm": {
     "fields": {
       "name": "Nombre",
@@ -161,7 +159,6 @@
       "budget": "Presupuesto",
       "comments": "Comentarios"
     },
-
     "services": {
       "branding": "Branding (Estrategia + Logo + Identidad)",
       "identity": "Logo + Identidad",
@@ -169,11 +166,9 @@
       "ecommerce": "Ecommerce",
       "marketing": "Marketing + Publicidad"
     },
-
     "select": "Selecciona una opción",
     "selectBudget": "Selecciona un presupuesto",
     "selectServiceFirst": "Selecciona primero un servicio",
-
     "budgets": {
       "15k-25k": "$15,000 – $25,000 MXN",
       "25k-40k": "$25,000 – $40,000 MXN",
@@ -191,12 +186,10 @@
       "180k-250k": "$180,000 – $250,000 MXN",
       "250k+": "Más de $250,000 MXN"
     },
-
     "privacy": {
       "before": "He leído y acepto la",
       "link": "Política de Privacidad"
     },
-
     "submit": "Enviar",
     "sending": "Enviando...",
     "success": "Gracias. Hemos recibido tu información y nos pondremos en contacto contigo.",
@@ -205,26 +198,33 @@
       "generic": "No pudimos enviar tu información. Inténtalo nuevamente."
     }
   },
-  
   "HorizontalScroll": {
     "title": {
       "h2": "Exploramos y construimos marcas",
-      "p": "Una breve descripción del bloque…"
+      "p": "Integramos estrategia, diseño y tecnología para impulsar tu marca."
     },
     "items": {
-      "item1": { "title": "Branding", "description": "Texto 1" },
-      "item2": { "title": "Web", "description": "Texto 2" },
-      "item3": { "title": "Marketing", "description": "Texto 3" }
+      "item1": {
+        "title": "Branding",
+        "description": "Construimos marcas diferenciadas a partir de fundamentos estratégicos."
+      },
+      "item2": {
+        "title": "Web",
+        "description": "Creamos experiencias digitales a la medida de tu empresa."
+      },
+      "item3": {
+        "title": "Marketing",
+        "description": "Conectamos tu marca con sus audiencias y objetivos comerciales."
+      }
     }
   },
-  
   "Services": {
     "sectionTitle": "Servicios",
     "sectionSubtitle": "Ofrecemos valor real",
     "items": {
       "branding": {
         "title": "Branding + Estrategia de marca",
-        "excerpt": "Investigamos el contexto de cada negocio, su entorno competitivo y las necesidades de sus públicos para descubrir oportunidades de diferenciación y definir estrategias de posicionamiento que orienten sus decisiones de marca y  su comunicación.",
+        "excerpt": "Investigamos el contexto de cada negocio, su entorno competitivo y las necesidades de sus públicos para descubrir oportunidades de diferenciación y definir estrategias de posicionamiento que orienten sus decisiones de marca y su comunicación.",
         "cta": "Ver servicio"
       },
       "identity": {
@@ -233,7 +233,7 @@
         "cta": "Ver servicio"
       },
       "web": {
-        "title": "Desarrollo web + SEO",
+        "title": "Desarrollo web + SEO/GEO",
         "excerpt": "Diseñamos y desarrollamos plataformas web a la medida que integran identidad de marca, gestión de contenidos, funcionalidades y automatizaciones, con tecnologías orientadas al rendimiento, la seguridad y la visibilidad en buscadores e inteligencia artificial.",
         "cta": "Ver servicio"
       },
@@ -247,59 +247,62 @@
   "Clients": {
     "clientsTitle": "Nuestros clientes",
     "clientsSubtitle": "Marcas con las que hemos trabajado",
-    "items":{
-      "nonacsa":{
+    "items": {
+      "nonacsa": {
         "company": "Nonacsa, una empresa especializada en sistemas de acero para la industria"
       },
-      "altozano":{
+      "altozano": {
         "company": "Altozano, una marca de desarrollos inmobiliarios en varias ubicaciones en México"
       },
-      "nestea":{
-        "company": "Nestea, una marca de concentrados de té de limón"
+      "nestea": {
+        "company": "Nestea, una marca de bebidas y concentrados de té de limón"
       },
-      "chapur":{
-        "company": "Gran Chapur, un corporativo yucateco de retail con más de 75 años"
+      "chapur": {
+        "company": "Gran Chapur, un grupo yucateco del sector retail con más de 75 años de trayectoria"
       },
-      "deliciosa":{
+      "deliciosa": {
         "company": "Concentrados Deliciosa, una marca de concentrados de horchata, horchata de coco, jamaica y tamarindo con más de 50 años en México"
       },
-      "rivero":{
-        "company": "Avena Rivero, una marca de avena en hojuela y avena en polvo para licuados."
+      "rivero": {
+        "company": "Avena Rivero, una marca de avena en hojuelas y en polvo para licuados"
       },
-      "proalmex":{
-        "company": "Proalmex, un corporativo de la industria alimenticia en México desde 1972 "
+      "proalmex": {
+        "company": "Proalmex, un corporativo de la industria alimentaria en México desde 1972"
       },
-      "iotam":{
-        "company": "Iotam, una empresa líder especializada en la fabricación y diseño de soluciones de hardware IoT de última generación"
+      "iotam": {
+        "company": "IOTAM, una empresa especializada en el diseño y fabricación de hardware y soluciones tecnológicas para el Internet de las Cosas (IoT)"
       },
-      "suhissa":{
+      "suhissa": {
         "company": "Suhissa, una empresa que brinda tecnologías para una medición precisa de los procesos de agua de uso industrial, comercial y municipal"
       },
-      "emeka":{
-        "company": "Emeká, un desarrollador inmobiliario en el sureste mexicano"
+      "concepto": {
+        "company": "Concepto Master Broker, una empresa especializada en consultoría y comercialización de proyectos inmobiliarios"
       },
-      "linmex":{
-        "company": "Linmex, un desarrollador inmobiliario enfocaso en inversión inmobiliaria"
+      "emeka": {
+        "company": "Emeká, un desarrollador inmobiliario que crea espacios habitacionales con una visión humana y funcional"
       },
-      "grandmarina":{
+      "linmex": {
+        "company": "Linmex, un desarrollador inmobiliario enfocado en oportunidades de inversión inmobiliaria"
+      },
+      "grandmarina": {
         "company": "Grand Marina Kinuh, un complejo turístico en Telchac Puerto conformado por una marina, villas y un restaurante"
       },
-      "sany":{
-        "company": "Sany, una marca de ingeniería y venta de maquinaria vial y pesada en México, de origen Chino"
+      "sany": {
+        "company": "Sany, una marca de origen chino especializada en maquinaria pesada y para construcción vial en México"
       },
-      "fotoideas":{
+      "fotoideas": {
         "company": "Fotoideas, una empresa dedicada a la impresión de productos personalizados en México"
       },
-      "mg":{
-        "company": "MG Promotora de Vivienda es una empresa de desarrollo inmobiliario en Yucatán, con más de 2000 viviendas entregadas y 18 años de experiencia."
+      "mg": {
+        "company": "MG Promotora de Vivienda, una desarrolladora inmobiliaria en Yucatán con más de 2,000 viviendas entregadas y 18 años de experiencia"
       },
-      "valiplas":{
-        "company": "Valiplas, una marca comercial mexicana de artículos de plástico para el hogar, limpieza y cocina."
+      "valiplas": {
+        "company": "Valiplas, una marca mexicana de artículos de plástico para el hogar, limpieza y cocina"
       },
-      "futfastcoins":{
-        "company": "Valiplas, una marca comercial mexicana de artículos de plástico para el hogar, limpieza y cocina."
+      "futfastcoins": {
+        "company": "Fut Fast Coins, una plataforma de servicios digitales para jugadores de EA Sports FC"
       },
-      "luxperpetua":{
+      "luxperpetua": {
         "company": "Lux Perpetua, un centro de arte contemporáneo en Mérida, Yucatán, dedicado a exposiciones, artistas nacionales e internacionales y proyectos culturales"
       }
     }
@@ -330,8 +333,8 @@
     }
   },
   "Projects": {
-    "heroTitle": "Proyectos de Branding, Marketing y Desarrollo Web",
-    "heroSubtitle": "Diseñamos con estrategia, para lograr un impacto real.",
+    "heroTitle": "Proyectos de branding, marketing y desarrollo web",
+    "heroSubtitle": "Diseñamos con estrategia para lograr un impacto real.",
     "section": "Proyectos",
     "titleDescription": "Antecedentes de la marca",
     "titleWeDo": "Qué hicimos",
@@ -364,7 +367,7 @@
       "cardDescription": "Rebranding para una empresa del sector tecnológico hidráulico",
       "disciplines": [
         "Estrategia de marca",
-        "Diseño de logo",
+        "Diseño de logotipo",
         "Identidad visual"
       ],
       "description": "Desarrollamos una estrategia de marca y una nueva identidad visual para Suhissa, empresa especializada en ingeniería hidráulica, con el objetivo de comunicar su perfil tecnológico y consolidar su posicionamiento dentro del sector industrial.",
@@ -416,7 +419,7 @@
         "La ilustración se complementa con una tipografía de carácter alegre, buen peso visual y formas que dialogan con el trazo del personaje. La relación entre ambos elementos permite conservar la expresividad de la marca sin comprometer su legibilidad.",
         "El resultado es una identidad visual más definida y versátil, que conserva el espíritu original de Ravelo’s y lo expresa mediante un lenguaje gráfico propio, concebido para acompañar la experiencia del restaurante dentro y fuera de sus sucursales."
       ],
-      "metaTitle": "Ravelos — Diseño de logotipo e identidad visual | Marker",
+      "metaTitle": "Ravelo’s — Rebranding para restaurante | Marker",
       "metaDescription": "Rebranding de Ravelo’s, restaurante de carnitas michoacanas en Mérida, Yucatán. Rediseño de logotipo, personaje de marca e identidad visual por Marker."
     },
     "armarius": {
@@ -447,7 +450,7 @@
         "La propuesta parte de una estilización de los caracteres del logotipo y de la construcción de un símbolo basado en la letra A. Su composición integra referencias a las tres principales líneas de productos de Armarius: cocinas integrales, clósets y puertas. El descriptivo de la marca también se actualizó para comunicar con mayor claridad estas especialidades.",
         "A partir de la nueva firma se desarrollaron las principales aplicaciones gráficas de la empresa, construyendo una identidad que conserva la sencillez de su versión original, pero incorpora elementos propios que le permiten expresarse con mayor personalidad y consistencia."
       ],
-      "metaTitle": "Armarius — Diseño de logotipo e identidad visual | Marker",
+      "metaTitle": "Armarius — Rebranding y diseño web | Marker",
       "metaDescription": "Rebranding, diseño de logotipo, identidad visual y diseño web para Armarius, fábrica de cocinas integrales, clósets y puertas en Mérida, Yucatán."
     },
     "anchor-apparel": {
@@ -477,8 +480,8 @@
         "La solución surgió al explorar una de las fortalezas de la empresa: su capacidad de ofrecer productos de calidad acompañados de un servicio amigable. Mediante una reinterpretación de las formas del ancla, incorporamos una sonrisa que añade al símbolo una dimensión humana y expresa la satisfacción como parte de la personalidad de la marca.",
         "La nueva identidad se extendió a los materiales gráficos necesarios para su actividad comercial y a un manual de uso de marca, estableciendo las bases para mantener una comunicación visual consistente en futuras aplicaciones."
       ],
-      "metaTitle": "Anchor Apparel — Diseño de logotipo e identidad visual | Marker",
-      "metaDescription": "Rebranding y diseño de identidad visual para Anchor Apparel, empresa mexicana especializada en la fabricación y exportación de prendas de vestir hacia Estados Unidos."
+      "metaTitle": "Anchor Apparel — Rebranding textil | Marker",
+      "metaDescription": "Rebranding e identidad visual para Anchor Apparel, empresa mexicana dedicada a la fabricación y exportación de prendas de vestir hacia Estados Unidos."
     },
     "avica": {
       "category": "Branding",
@@ -509,7 +512,7 @@
         "Esta idea se tradujo en una composición gráfica de líneas superpuestas que, al integrarse, construyen la silueta de una casa. La disposición ascendente de sus elementos incorpora también una referencia al crecimiento, aportando un segundo significado al símbolo.",
         "La sencillez del conjunto permitió establecer una identidad visual con un carácter definido, vinculada tanto a la actividad inmobiliaria como a los procesos que hacen posible cada proyecto. La colaboración con Avica se extendió posteriormente al diseño de su sitio web."
       ],
-      "metaTitle": "Avica — Naming, diseño de logotipo e identidad visual | Marker",
+      "metaTitle": "Avica — Naming e identidad visual inmobiliaria | Marker",
       "metaDescription": "Creación de nombre, diseño de logotipo, identidad visual y diseño web para Avica, desarrolladora inmobiliaria de Mérida, Yucatán."
     },
     "fitpadel": {
@@ -541,8 +544,8 @@
         "La identidad visual toma como referencia los colores azul y verde de las canchas Adidas e incorpora un elemento gráfico inspirado en su geometría rectangular. Al modificar su perspectiva, la forma adquiere una sensación de movimiento que responde al carácter dinámico de la marca.",
         "Este recurso se convierte en un elemento recurrente del sistema visual. Su interacción con fotografías, textos y distintos planos de composición permite construir una identidad flexible y enérgica, concebida para conectar con las nuevas generaciones de jugadores."
       ],
-      "metaTitle": "Fitpádel — Estrategia de marca, naming e identidad visual | Marker",
-      "metaDescription": "Proyecto de branding para Fitpádel: estrategia de posicionamiento, naming, diseño de logotipo e identidad visual para una marca enfocada en acercar el pádel a nuevas generaciones."
+      "metaTitle": "Fitpádel — Estrategia de marca y naming deportivo | Marker",
+      "metaDescription": "Estrategia de posicionamiento, naming e identidad visual para Fitpádel, un club de pádel enfocado en acercar el deporte a nuevas generaciones."
     },
     "fotoideas": {
       "category": "Branding",
@@ -571,8 +574,8 @@
         "Para construir el símbolo se recurrió a tres referencias visuales directamente relacionadas con el servicio: una cámara fotográfica, una pantalla como representación de la plataforma digital y un marcador de ubicación asociado a la entrega del producto.",
         "La integración de estos conceptos en una sola composición gráfica permitió establecer una identidad vinculada a la experiencia del usuario, cuyo significado responde tanto a la naturaleza del negocio como a la manera en que las personas interactúan con él."
       ],
-      "metaTitle": "Fotoideas — Diseño de logotipo e identidad visual | Marker",
-      "metaDescription": "Diseño de logotipo e identidad visual para Fotoideas, plataforma mexicana de impresión fotográfica y personalización de productos en línea con entrega a domicilio."
+      "metaTitle": "Fotoideas — Identidad visual para impresión digital | Marker",
+      "metaDescription": "Diseño de logotipo e identidad visual para Fotoideas, plataforma mexicana de impresión fotográfica y personalización de productos con entrega a domicilio."
     },
     "grand-marina-kinuh": {
       "category": "Branding",
@@ -596,8 +599,8 @@
         "La definición de perfiles de audiencia permitió profundizar en las motivaciones, intereses y expectativas de sus potenciales visitantes, estableciendo criterios para construir mensajes más pertinentes y seleccionar los canales adecuados para comunicarlos.",
         "En el ámbito visual, la identidad existente conservaba elementos que resultaban adecuados para la marca. Por ello, la intervención se concentró en refinar determinados trazos de su símbolo, manteniendo su esencia gráfica. La prioridad del proyecto fue establecer una base estratégica que diera sentido y coherencia a su comunicación."
       ],
-      "metaTitle": "Grand Marina Kinuh — Estrategia de marca e identidad visual | Marker",
-      "metaDescription": "Estrategia de posicionamiento, arquitectura de marca, análisis de audiencias y renovación de identidad visual para Grand Marina Kinuh, destino náutico en Telchac Puerto, Yucatán."
+      "metaTitle": "Grand Marina Kinuh — Estrategia de marca náutica | Marker",
+      "metaDescription": "Estrategia de posicionamiento, arquitectura de marca e identidad visual para Grand Marina Kinuh, destino náutico en Telchac Puerto, Yucatán."
     },
     "haustiere": {
       "category": "Branding",
@@ -626,72 +629,70 @@
         "La propuesta gráfica utiliza el corazón como símbolo universal del afecto e incorpora, mediante un juego de formas, el rostro de una mascota. La ambigüedad intencional de sus rasgos permite que pueda interpretarse como un perro o un gato, sin restringir el significado de la marca.",
         "El símbolo se complementa con una tipografía legible y de trazos suaves, en consonancia con su carácter amigable. A partir de estos elementos se desarrollaron aplicaciones gráficas y artículos promocionales que extienden la personalidad de Haustiere a sus distintos puntos de contacto."
       ],
-      "metaTitle": "Haustiere — Diseño de logotipo e identidad visual | Marker",
-      "metaDescription": "Diseño de logotipo e identidad visual para Haustiere, marca especializada en nutrición, cuidado y bienestar de mascotas."
+      "metaTitle": "Haustiere — Identidad visual para marca de mascotas | Marker",
+      "metaDescription": "Diseño de logotipo e identidad visual para Haustiere, marca especializada en nutrición, cuidado y bienestar de perros y gatos."
     },
-
     "barreiro": {
       "category": "Branding",
       "sector": "Ferretería",
       "client": "Barreiro",
-      "cardDescription": "Diseño de identidad visual para una marca dedicada al desarrollo de productos para el hogar",
+      "cardDescription": "Diseño de identidad visual para una ferretería con servicio a domicilio",
       "disciplines": [
         "Diseño de logotipo",
         "Identidad visual"
       ],
-      "description": "Haustiere es una marca dedicada al cuidado, la nutrición y el bienestar de las mascotas. Para el desarrollo de su identidad visual buscamos ir más allá de la representación de sus productos, construyendo un lenguaje gráfico alrededor del vínculo afectivo que existe entre las personas y los animales que forman parte de sus vidas.",
+      "description": "Desarrollamos la identidad visual de Barreiro, una ferretería de origen familiar que busca diferenciarse mediante un servicio profesional, cercano y conveniente. La propuesta gráfica combina elementos representativos del sector ferretero con el concepto de entrega a domicilio, uno de los principales atributos de su modelo de negocio.",
       "concepts": {
         "tuerca": "Tuerca",
         "direccion": "Dirección",
         "domicilio": "A domicilio"
       },
       "editorial": {
-        "concept": "En lugar de limitar la identidad a una especie animal o a una categoría de productos, decidimos partir de un sentimiento compartido por quienes tienen una mascota: el cariño. El corazón, como representación universal de este vínculo, se convirtió en el punto de partida para construir el nuevo símbolo de Haustiere.",
-        "identity": "Un juego de formas permite descubrir el rostro de una mascota dentro de la silueta de un corazón, sin definir si se trata de un perro o un gato. La suavidad de sus trazos encuentra continuidad en la tipografía y en el resto de las aplicaciones, dando lugar a una identidad de carácter afectivo y amigable."
+        "concept": "Buscamos construir una identidad que comunicara tanto la naturaleza del negocio como su principal diferenciador. La tuerca, como elemento representativo del sector ferretero, se convierte en el punto de partida para integrar los conceptos de dirección y entrega a domicilio.",
+        "identity": "La geometría de una tuerca se combina con el concepto visual de una flecha, dando lugar a un símbolo que reúne la actividad comercial de Barreiro y el valor añadido de llevar sus productos hasta donde el cliente los necesita."
       },
       "aboutProject": [
-        "Haustiere es una empresa enfocada en el cuidado y la nutrición de las mascotas, especialmente perros y gatos. Su oferta incluye productos alimenticios de distintas marcas, acompañados de una filosofía orientada a promover la salud y el bienestar de los animales.",
-        "En sus inicios, la empresa contaba con un nombre comercial, pero carecía de una identidad visual definida que le permitiera comunicar su propuesta y establecer una relación con su público.",
-        "El análisis de sus objetivos a corto y mediano plazo planteó la conveniencia de desarrollar una identidad con un significado amplio, evitando asociar la marca exclusivamente con la venta de alimentos o con un servicio específico.",
-        "Encontramos un punto de partida en aquello que motiva a las personas a procurar el bienestar de sus mascotas: el amor y el cariño que sienten por ellas. Esta perspectiva permitió orientar la conceptualización hacia un territorio emocional, más allá de las características funcionales de sus productos.",
-        "La propuesta gráfica utiliza el corazón como símbolo universal del afecto e incorpora, mediante un juego de formas, el rostro de una mascota. La ambigüedad intencional de sus rasgos permite que pueda interpretarse como un perro o un gato, sin restringir el significado de la marca.",
-        "El símbolo se complementa con una tipografía legible y de trazos suaves, en consonancia con su carácter amigable. A partir de estos elementos se desarrollaron aplicaciones gráficas y artículos promocionales que extienden la personalidad de Haustiere a sus distintos puntos de contacto."
+        "Barreiro es una ferretería de origen familiar dedicada a la comercialización de artículos para la construcción, el bricolaje y el mantenimiento del hogar, complementando su oferta con un servicio de entrega a domicilio.",
+        "Al tratarse de un negocio de reciente creación, necesitaba establecer las bases de una marca con personalidad propia y desarrollar una identidad visual que le permitiera diferenciarse de otras ferreterías de su entorno.",
+        "El proceso comenzó con un análisis del público objetivo, sus motivaciones de compra y los atributos que podrían favorecer su preferencia por Barreiro. La calidad del servicio y la comodidad de recibir los productos a domicilio fueron aspectos relevantes para orientar la propuesta.",
+        "Durante la exploración conceptual retomamos la relación histórica de las ferreterías con los artículos de hierro y metal, identificando en la tuerca un elemento reconocible y estrechamente vinculado con esta actividad comercial.",
+        "A este elemento incorporamos el concepto de dirección, representado mediante una flecha que hace referencia al desplazamiento y a la entrega de productos a domicilio. La integración de ambas ideas permite comunicar la esencia del negocio a través de un mismo símbolo.",
+        "A partir del logotipo desarrollamos un sistema de identidad visual orientado a fortalecer el reconocimiento de Barreiro y comunicar una personalidad profesional, accesible y cercana a las necesidades de sus clientes."
       ],
-      "metaTitle": "Haustiere — Diseño de logotipo e identidad visual | Marker",
-      "metaDescription": "Diseño de logotipo e identidad visual para Haustiere, marca especializada en nutrición, cuidado y bienestar de mascotas."
+      "metaTitle": "Barreiro — Identidad visual para ferretería | Marker",
+      "metaDescription": "Diseño de logotipo e identidad visual para Barreiro, una ferretería especializada en productos para la construcción y el hogar con servicio a domicilio."
     },
-
     "eje-central": {
       "category": "Branding",
       "sector": "Arquitectura",
       "client": "Eje Central",
-      "cardDescription": "Diseño de identidad visual para una marca dedicada al desarrollo de productos para el hogar",
+      "cardDescription": "Naming e identidad visual para un despacho de arquitectura especializado en desarrollos habitacionales",
       "disciplines": [
+        "Naming",
         "Diseño de logotipo",
         "Identidad visual"
       ],
-      "description": "Haustiere es una marca dedicada al cuidado, la nutrición y el bienestar de las mascotas. Para el desarrollo de su identidad visual buscamos ir más allá de la representación de sus productos, construyendo un lenguaje gráfico alrededor del vínculo afectivo que existe entre las personas y los animales que forman parte de sus vidas.",
+      "description": "Desarrollamos el nombre y la identidad visual de Eje Central, un despacho de arquitectura especializado en proyectos de vivienda vertical y horizontal. La propuesta nace de la integración de tres perspectivas profesionales que definen su filosofía de trabajo: calidad arquitectónica, eficiencia constructiva y viabilidad financiera.",
       "concepts": {
         "proyeccion": "Proyección",
         "edificacion": "Edificación",
         "iniciales": "Iniciales"
       },
       "editorial": {
-        "concept": "En lugar de limitar la identidad a una especie animal o a una categoría de productos, decidimos partir de un sentimiento compartido por quienes tienen una mascota: el cariño. El corazón, como representación universal de este vínculo, se convirtió en el punto de partida para construir el nuevo símbolo de Haustiere.",
-        "identity": "Un juego de formas permite descubrir el rostro de una mascota dentro de la silueta de un corazón, sin definir si se trata de un perro o un gato. La suavidad de sus trazos encuentra continuidad en la tipografía y en el resto de las aplicaciones, dando lugar a una identidad de carácter afectivo y amigable."
+        "concept": "Tres disciplinas, una visión compartida. El nombre Eje Central surge de la convergencia de las especialidades de sus socios fundadores, quienes integran sus conocimientos en arquitectura, construcción y finanzas como fundamento para el desarrollo de cada proyecto.",
+        "identity": "Mediante una composición de formas geométricas simples, el símbolo integra referencias a la proyección arquitectónica y la edificación, al tiempo que configura las iniciales E y C. El resultado es una expresión visual sobria y contemporánea, congruente con el estilo arquitectónico del despacho."
       },
       "aboutProject": [
-        "Haustiere es una empresa enfocada en el cuidado y la nutrición de las mascotas, especialmente perros y gatos. Su oferta incluye productos alimenticios de distintas marcas, acompañados de una filosofía orientada a promover la salud y el bienestar de los animales.",
-        "En sus inicios, la empresa contaba con un nombre comercial, pero carecía de una identidad visual definida que le permitiera comunicar su propuesta y establecer una relación con su público.",
-        "El análisis de sus objetivos a corto y mediano plazo planteó la conveniencia de desarrollar una identidad con un significado amplio, evitando asociar la marca exclusivamente con la venta de alimentos o con un servicio específico.",
-        "Encontramos un punto de partida en aquello que motiva a las personas a procurar el bienestar de sus mascotas: el amor y el cariño que sienten por ellas. Esta perspectiva permitió orientar la conceptualización hacia un territorio emocional, más allá de las características funcionales de sus productos.",
-        "La propuesta gráfica utiliza el corazón como símbolo universal del afecto e incorpora, mediante un juego de formas, el rostro de una mascota. La ambigüedad intencional de sus rasgos permite que pueda interpretarse como un perro o un gato, sin restringir el significado de la marca.",
-        "El símbolo se complementa con una tipografía legible y de trazos suaves, en consonancia con su carácter amigable. A partir de estos elementos se desarrollaron aplicaciones gráficas y artículos promocionales que extienden la personalidad de Haustiere a sus distintos puntos de contacto."
+        "Eje Central es un despacho de arquitectura conformado por un equipo multidisciplinario y especializado en el diseño de desarrollos habitacionales de vivienda vertical y horizontal. Su filosofía busca equilibrar la calidad arquitectónica con la eficiencia constructiva y la viabilidad financiera de cada proyecto.",
+        "Al tratarse de un despacho de reciente creación, el proyecto de branding partió desde cero, abarcando la definición de un nombre comercial y la construcción de un sistema de identidad visual alineado con la visión de sus socios fundadores.",
+        "A través de las primeras sesiones de trabajo identificamos un atributo esencial del despacho: la complementariedad de las tres especialidades profesionales de sus socios. Cada una aporta una perspectiva distinta que, al integrarse con las demás, permite abordar los proyectos arquitectónicos de manera integral.",
+        "De esta premisa surge el nombre Eje Central, una expresión que sintetiza los principios fundamentales del despacho y representa el punto de convergencia desde el cual se concibe cada nuevo proyecto.",
+        "Para el desarrollo del logotipo recurrimos a la abstracción geométrica, integrando referencias a la proyección y la edificación en una composición que permite reconocer las iniciales E y C del nombre.",
+        "El lenguaje gráfico se extiende a un sistema de identidad visual sobrio, minimalista y contemporáneo, cuya composición y estética reflejan la filosofía de diseño arquitectónico del despacho."
       ],
-      "metaTitle": "Haustiere — Diseño de logotipo e identidad visual | Marker",
-      "metaDescription": "Diseño de logotipo e identidad visual para Haustiere, marca especializada en nutrición, cuidado y bienestar de mascotas."
+      "metaTitle": "Eje Central — Naming y branding para arquitectura | Marker",
+      "metaDescription": "Desarrollo de naming, logotipo e identidad visual para Eje Central, un despacho de arquitectura especializado en desarrollos habitacionales."
     },
-
     "linmex": {
       "category": "Branding",
       "sector": "Inmobiliario",
@@ -753,106 +754,100 @@
         "De la referencia al nervio y a su raíz latina surge Nervo, un nombre breve que sintetiza esta idea sin recurrir a términos descriptivos propios del sector. Su significado permite construir una narrativa de marca centrada en la conexión, más que en el producto inmobiliario por sí mismo.",
         "El mismo principio conceptual se trasladó al diseño del logotipo y al desarrollo de su identidad visual. De esta manera, el nombre, el símbolo y las aplicaciones gráficas comparten un origen común, estableciendo una relación coherente entre la estrategia de posicionamiento y la expresión visual de la marca."
       ],
-      "metaTitle": "Nervo — Estrategia de marca, naming e identidad visual | Marker",
-      "metaDescription": "Proyecto de branding para Nervo inmobiliaria: estrategia de posicionamiento, creación de nombre, diseño de logotipo e identidad visual basados en el concepto de conexión."
+      "metaTitle": "Nervo — Estrategia de marca y naming inmobiliario | Marker",
+      "metaDescription": "Estrategia de posicionamiento, naming e identidad visual para Nervo, inmobiliaria que conecta las necesidades de sus clientes con las oportunidades del mercado."
     },
-
     "brosweld": {
       "category": "Branding",
       "sector": "Industrial",
       "client": "Brosweld",
-      "cardDescription": "Diseño de identidad visual para una marca dedicada al cuidado y nutrición de mascotas",
+      "cardDescription": "Diseño de identidad visual para una empresa de ingeniería metalmecánica",
       "disciplines": [
         "Diseño de logotipo",
         "Identidad visual"
       ],
-      "description": "Haustiere es una marca dedicada al cuidado, la nutrición y el bienestar de las mascotas. Para el desarrollo de su identidad visual buscamos ir más allá de la representación de sus productos, construyendo un lenguaje gráfico alrededor del vínculo afectivo que existe entre las personas y los animales que forman parte de sus vidas.",
+      "description": "Desarrollamos la identidad visual de Brosweld, empresa especializada en ingeniería metalmecánica y soluciones industriales a la medida. La propuesta busca comunicar su capacidad para integrar conocimientos técnicos, diseño y procesos de fabricación mediante un lenguaje gráfico que proyecta precisión, solidez y profesionalismo.",
       "concepts": {
-        "heart": "Rostro",
-        "pet": "Hocico",
-        "affection": "Nariz"
+        "union": "Unión",
+        "integral": "Integral",
+        "estructuras": "Estructuras"
       },
       "editorial": {
-        "concept": "En lugar de limitar la identidad a una especie animal o a una categoría de productos, decidimos partir de un sentimiento compartido por quienes tienen una mascota: el cariño. El corazón, como representación universal de este vínculo, se convirtió en el punto de partida para construir el nuevo símbolo de Haustiere.",
-        "identity": "Un juego de formas permite descubrir el rostro de una mascota dentro de la silueta de un corazón, sin definir si se trata de un perro o un gato. La suavidad de sus trazos encuentra continuidad en la tipografía y en el resto de las aplicaciones, dando lugar a una identidad de carácter afectivo y amigable."
+        "concept": "La conceptualización parte de tres principios fundamentales de la actividad de Brosweld: la unión de elementos metálicos, la integración de conocimientos y técnicas, y la construcción de estructuras capaces de resolver necesidades específicas. Estos principios sintetizan el valor de su propuesta como empresa de ingeniería.",
+        "identity": "Cada uno de los tres conceptos se traduce en una forma geométrica que, al integrarse con las demás, da origen a un símbolo abstracto de carácter industrial. Su composición se complementa con una tipografía y una paleta cromática que refuerzan la solidez y precisión de la identidad."
       },
       "aboutProject": [
-        "Haustiere es una empresa enfocada en el cuidado y la nutrición de las mascotas, especialmente perros y gatos. Su oferta incluye productos alimenticios de distintas marcas, acompañados de una filosofía orientada a promover la salud y el bienestar de los animales.",
-        "En sus inicios, la empresa contaba con un nombre comercial, pero carecía de una identidad visual definida que le permitiera comunicar su propuesta y establecer una relación con su público.",
-        "El análisis de sus objetivos a corto y mediano plazo planteó la conveniencia de desarrollar una identidad con un significado amplio, evitando asociar la marca exclusivamente con la venta de alimentos o con un servicio específico.",
-        "Encontramos un punto de partida en aquello que motiva a las personas a procurar el bienestar de sus mascotas: el amor y el cariño que sienten por ellas. Esta perspectiva permitió orientar la conceptualización hacia un territorio emocional, más allá de las características funcionales de sus productos.",
-        "La propuesta gráfica utiliza el corazón como símbolo universal del afecto e incorpora, mediante un juego de formas, el rostro de una mascota. La ambigüedad intencional de sus rasgos permite que pueda interpretarse como un perro o un gato, sin restringir el significado de la marca.",
-        "El símbolo se complementa con una tipografía legible y de trazos suaves, en consonancia con su carácter amigable. A partir de estos elementos se desarrollaron aplicaciones gráficas y artículos promocionales que extienden la personalidad de Haustiere a sus distintos puntos de contacto."
+        "Brosweld es una empresa especializada en ingeniería metalmecánica que desarrolla soluciones para distintos sectores empresariales. Su propuesta de valor combina conocimientos técnicos, capacidad de diseño y atención al detalle para responder a las necesidades particulares de cada cliente.",
+        "Como empresa de reciente creación, Brosweld contaba con un nombre comercial, pero necesitaba una identidad corporativa que proyectara profesionalismo y comunicara adecuadamente el alcance de sus capacidades.",
+        "El proceso creativo comenzó con una exploración de los fundamentos de la ingeniería metalmecánica, buscando identificar los principios que mejor representaran la naturaleza de sus servicios y su enfoque integral.",
+        "A partir de este análisis definimos tres conceptos esenciales: la unión de los metales, la integración de distintas técnicas y la construcción de estructuras de mayor complejidad. Más allá de representar un proceso industrial, estos conceptos expresan la capacidad de transformar elementos individuales en soluciones funcionales.",
+        "Desarrollamos una representación gráfica para cada uno de estos principios y los integramos en un solo símbolo abstracto, acompañado de una tipografía y una selección cromática acordes con el carácter técnico e industrial de la empresa.",
+        "El sistema de identidad se extendió a distintas aplicaciones corporativas, atendiendo tanto a las necesidades de comunicación de la marca como a los requerimientos funcionales de su operación diaria en un entorno B2B."
       ],
-      "metaTitle": "Haustiere — Diseño de logotipo e identidad visual | Marker",
-      "metaDescription": "Diseño de logotipo e identidad visual para Haustiere, marca especializada en nutrición, cuidado y bienestar de mascotas."
+      "metaTitle": "Brosweld — Branding e identidad visual industrial | Marker",
+      "metaDescription": "Diseño de logotipo e identidad corporativa para Brosweld, empresa especializada en ingeniería metalmecánica y soluciones industriales B2B."
     },
-
     "camaleones": {
       "category": "Branding",
       "sector": "Cervecero",
       "client": "Camaleones",
-      "cardDescription": "Diseño de identidad visual para una marca dedicada al cuidado y nutrición de mascotas",
+      "cardDescription": "Diseño de identidad visual y packaging para una marca de cerveza artesanal",
       "disciplines": [
         "Diseño de logotipo",
-        "Identidad visual"
+        "Identidad visual",
+        "Diseño de packaging"
       ],
-      "description": "Haustiere es una marca dedicada al cuidado, la nutrición y el bienestar de las mascotas. Para el desarrollo de su identidad visual buscamos ir más allá de la representación de sus productos, construyendo un lenguaje gráfico alrededor del vínculo afectivo que existe entre las personas y los animales que forman parte de sus vidas.",
+      "description": "Desarrollamos la identidad visual de Camaleones, una marca de cerveza artesanal originaria de Cancún, Quintana Roo. Inspirados en la historia de sus fundadores, construimos una propuesta gráfica alrededor de la adaptabilidad, la perseverancia y la libertad de disfrutar una buena cerveza en diferentes momentos y ambientes.",
       "concepts": {
         "camaleon": "Camaleón",
         "retro": "Achurado retro",
         "ornamento": "Ornamental"
       },
       "editorial": {
-        "concept": "En lugar de limitar la identidad a una especie animal o a una categoría de productos, decidimos partir de un sentimiento compartido por quienes tienen una mascota: el cariño. El corazón, como representación universal de este vínculo, se convirtió en el punto de partida para construir el nuevo símbolo de Haustiere.",
-        "identity": "Un juego de formas permite descubrir el rostro de una mascota dentro de la silueta de un corazón, sin definir si se trata de un perro o un gato. La suavidad de sus trazos encuentra continuidad en la tipografía y en el resto de las aplicaciones, dando lugar a una identidad de carácter afectivo y amigable."
+        "concept": "La capacidad de adaptarse a nuevos entornos dio origen al nombre de la marca y se convirtió en el eje de su conceptualización. El camaleón representa tanto la historia de sus creadores como el espíritu versátil de una cerveza que no se limita a una sola ocasión de consumo.",
+        "identity": "La ilustración del camaleón, los achurados de inspiración retro y los recursos ornamentales conforman un lenguaje gráfico de carácter artesanal. La combinación de estos elementos aporta personalidad y riqueza visual a la marca, con especial protagonismo en el diseño de sus etiquetas."
       },
       "aboutProject": [
-        "Haustiere es una empresa enfocada en el cuidado y la nutrición de las mascotas, especialmente perros y gatos. Su oferta incluye productos alimenticios de distintas marcas, acompañados de una filosofía orientada a promover la salud y el bienestar de los animales.",
-        "En sus inicios, la empresa contaba con un nombre comercial, pero carecía de una identidad visual definida que le permitiera comunicar su propuesta y establecer una relación con su público.",
-        "El análisis de sus objetivos a corto y mediano plazo planteó la conveniencia de desarrollar una identidad con un significado amplio, evitando asociar la marca exclusivamente con la venta de alimentos o con un servicio específico.",
-        "Encontramos un punto de partida en aquello que motiva a las personas a procurar el bienestar de sus mascotas: el amor y el cariño que sienten por ellas. Esta perspectiva permitió orientar la conceptualización hacia un territorio emocional, más allá de las características funcionales de sus productos.",
-        "La propuesta gráfica utiliza el corazón como símbolo universal del afecto e incorpora, mediante un juego de formas, el rostro de una mascota. La ambigüedad intencional de sus rasgos permite que pueda interpretarse como un perro o un gato, sin restringir el significado de la marca.",
-        "El símbolo se complementa con una tipografía legible y de trazos suaves, en consonancia con su carácter amigable. A partir de estos elementos se desarrollaron aplicaciones gráficas y artículos promocionales que extienden la personalidad de Haustiere a sus distintos puntos de contacto."
+        "Camaleones es una cervecería artesanal que nació en Cancún, Quintana Roo, como resultado de la capacidad de sus fundadores para reinventarse y emprender ante las circunstancias adversas que dejó la pandemia.",
+        "El proyecto contaba con un nombre de carácter significativo y un producto en desarrollo, pero necesitaba una identidad visual que le permitiera construir una personalidad propia y diferenciarse dentro del mercado de las cervezas artesanales.",
+        "La historia detrás de su nombre nos permitió identificar dos valores fundamentales para la construcción de la marca: la perseverancia y la adaptabilidad. Ambos se convirtieron en el punto de partida de la propuesta creativa.",
+        "Esta filosofía también se trasladó a la personalidad de la cerveza, concebida para personas abiertas a descubrir nuevos sabores y disfrutar de diferentes experiencias, desde una comida informal o una tarde en la playa hasta una cena en un restaurante.",
+        "La propuesta gráfica toma al camaleón como elemento protagonista y lo complementa con recursos ilustrativos, achurados de inspiración retro y detalles ornamentales que refuerzan el carácter artesanal del producto.",
+        "A partir de este lenguaje visual desarrollamos una identidad con personalidad propia, trasladando su riqueza gráfica al diseño de las etiquetas para favorecer el reconocimiento de la marca y fortalecer su presencia en los puntos de venta."
       ],
-      "metaTitle": "Haustiere — Diseño de logotipo e identidad visual | Marker",
-      "metaDescription": "Diseño de logotipo e identidad visual para Haustiere, marca especializada en nutrición, cuidado y bienestar de mascotas."
+      "metaTitle": "Camaleones — Branding y packaging de cerveza artesanal | Marker",
+      "metaDescription": "Diseño de logotipo, identidad visual y packaging para Camaleones, una marca de cerveza artesanal de Cancún, Quintana Roo."
     },
-
     "concepto": {
       "category": "Branding",
       "sector": "Inmobiliario",
       "client": "Concepto Master Broker",
-      "cardDescription": "Diseño de identidad visual para una marca dedicada al cuidado y nutrición de mascotas",
+      "cardDescription": "Rebranding para una empresa especializada en consultoría inmobiliaria",
       "disciplines": [
         "Diseño de logotipo",
         "Identidad visual"
       ],
-      "description": "Haustiere es una marca dedicada al cuidado, la nutrición y el bienestar de las mascotas. Para el desarrollo de su identidad visual buscamos ir más allá de la representación de sus productos, construyendo un lenguaje gráfico alrededor del vínculo afectivo que existe entre las personas y los animales que forman parte de sus vidas.",
+      "description": "Desarrollamos una nueva identidad visual para Concepto Master Broker, empresa con más de 20 años de experiencia en el sector inmobiliario. El objetivo fue proyectar su trayectoria y representar su papel como aliado estratégico de los desarrolladores, desde la conceptualización de un proyecto hasta su comercialización.",
       "concepts": {
         "idea": "Idea",
         "realidad": "Realidad",
         "direccion": "Dirección"
       },
       "editorial": {
-        "concept": "En lugar de limitar la identidad a una especie animal o a una categoría de productos, decidimos partir de un sentimiento compartido por quienes tienen una mascota: el cariño. El corazón, como representación universal de este vínculo, se convirtió en el punto de partida para construir el nuevo símbolo de Haustiere.",
-        "identity": "Un juego de formas permite descubrir el rostro de una mascota dentro de la silueta de un corazón, sin definir si se trata de un perro o un gato. La suavidad de sus trazos encuentra continuidad en la tipografía y en el resto de las aplicaciones, dando lugar a una identidad de carácter afectivo y amigable."
+        "concept": "Una idea que se transforma en realidad. Partimos de la transición entre lo intangible y lo tangible para representar el proceso mediante el cual Concepto Master Broker acompaña a los desarrolladores inmobiliarios, ayudándoles a estructurar sus ideas y orientar sus proyectos.",
+        "identity": "Un cuadrado que adquiere volumen y se convierte en un cubo representa la materialización de una idea. De su estructura emerge una flecha dividida en dos partes, que simboliza los dos ejes de actuación de la empresa: la asesoría al desarrollador y la comercialización a través de agencias inmobiliarias."
       },
       "aboutProject": [
-        "Haustiere es una empresa enfocada en el cuidado y la nutrición de las mascotas, especialmente perros y gatos. Su oferta incluye productos alimenticios de distintas marcas, acompañados de una filosofía orientada a promover la salud y el bienestar de los animales.",
-        "En sus inicios, la empresa contaba con un nombre comercial, pero carecía de una identidad visual definida que le permitiera comunicar su propuesta y establecer una relación con su público.",
-        "El análisis de sus objetivos a corto y mediano plazo planteó la conveniencia de desarrollar una identidad con un significado amplio, evitando asociar la marca exclusivamente con la venta de alimentos o con un servicio específico.",
-        "Encontramos un punto de partida en aquello que motiva a las personas a procurar el bienestar de sus mascotas: el amor y el cariño que sienten por ellas. Esta perspectiva permitió orientar la conceptualización hacia un territorio emocional, más allá de las características funcionales de sus productos.",
-        "La propuesta gráfica utiliza el corazón como símbolo universal del afecto e incorpora, mediante un juego de formas, el rostro de una mascota. La ambigüedad intencional de sus rasgos permite que pueda interpretarse como un perro o un gato, sin restringir el significado de la marca.",
-        "El símbolo se complementa con una tipografía legible y de trazos suaves, en consonancia con su carácter amigable. A partir de estos elementos se desarrollaron aplicaciones gráficas y artículos promocionales que extienden la personalidad de Haustiere a sus distintos puntos de contacto."
+        "Concepto Master Broker es una empresa con amplia trayectoria en el sector inmobiliario, especializada en brindar consultoría a desarrolladores y acompañarlos en la estructuración y comercialización de sus proyectos.",
+        "A pesar de su experiencia y reconocimiento en el mercado, su identidad visual no comunicaba adecuadamente la naturaleza ni el alcance de sus servicios. El uso de una casa como símbolo limitaba la percepción de la marca, asociándola principalmente con la venta de inmuebles.",
+        "El reto consistió en desarrollar una identidad que trascendiera la representación figurativa de un inmueble y comunicara el valor estratégico de la consultoría inmobiliaria.",
+        "La conceptualización del nuevo símbolo parte de una secuencia de tres principios: idea, realidad y dirección. Una superficie bidimensional representa la idea inicial del desarrollador, mientras que su transformación en un cubo simboliza la materialización del proyecto.",
+        "La dirección se representa mediante una flecha dividida en dos partes, haciendo referencia a los dos pilares del modelo de negocio: la asesoría al desarrollador y la comercialización a través de agencias inmobiliarias.",
+        "La nueva identidad se complementa con una revisión de su lenguaje cromático, orientada a mejorar el contraste y la legibilidad, dando lugar a una imagen de carácter profesional que refleja mejor la experiencia, el enfoque y la amplitud de sus servicios."
       ],
-      "metaTitle": "Haustiere — Diseño de logotipo e identidad visual | Marker",
-      "metaDescription": "Diseño de logotipo e identidad visual para Haustiere, marca especializada en nutrición, cuidado y bienestar de mascotas."
+      "metaTitle": "Concepto Master Broker — Branding inmobiliario | Marker",
+      "metaDescription": "Proyecto de rebranding y diseño de identidad visual para Concepto Master Broker, empresa especializada en consultoría y comercialización inmobiliaria."
     },
-
-
-
-
     "johnny-rockets": {
       "category": "Branding",
       "sector": "Restaurantero",
@@ -876,42 +871,58 @@
       "metaTitle": "Johnny Rockets — Diseño de rotulación vehicular | Marker",
       "metaDescription": "Diseño gráfico y adaptación de identidad visual para la rotulación de vehículos de Johnny Rockets en Mérida, Yucatán."
     },
-
-  
-
-
-
-
-
-
-
     "emeka": {
       "category": "Web",
       "sector": "Inmobiliario",
       "client": "Emeká",
-      "cardDescription": "Desarrollo de sitio web para un desarrollador inmobiliario",
-      "title": "Sitio web para Nonacsa",
-      "description": "EMEKÁ es un desarrollador inmobiliario especializado en la construcción de edificios con un enfoque humano y funcional, preocupados por la calidad de vida de sus habitantes. Para sus proyectos, ubicados principalmente en Mérida y Tulum, usan materiales de la región, como parte de su respeto a la naturaleza y a la convivencia con ella, buscando una integración entre el interior y el exterior.",
-      "weDo": ["Diseño web", "Desarrollo en Eleventy"],
-      "challenge": ["Emeká ya contaba con un sitio web previo, sin embargo no lograba representar adecuadamente su estilo de diseño y construcción moderno, así como una visión formal y sobria. Pero el principal problema es que no lograban posicionamiento orgánico en Google, salvo que fueran buscados con el nombre de la empresa. El reto era hacerlos aparecer en las búsquedas con términos como desarrollador inmobiliario o similares."],
-      "solution": ["Nuestra solución inició desde la estructura de los contenidos, buscando que fuera lo más sencillo y simple posible para el usuario al momento de navegar. No obstante, la interactividad tenía que sentirse moderna, fuera de lo común a lo que encuentras en otros sitios de la competencia. Para ello, usamos código que se centra en crear animaciones dependientes del movimiento del scroll, logrando con ello que el usuario tenga control de los elementos moviéndose en pantalla. Por último, desarrollamos una sección para sus proyectos, desde donde cada desarrollo es presentado con sus propios colores e identidad, a fin de brindar este concepto de que cada proyecto es único y diferente."],
-      "metaTitle": "Emeká — Desarrollo de sitio web corporativo | Marker",
-      "metaDescription": "Diseño y desarrollo de un sitio web corporativo para Emeká, un desarrollador inmobiliario."
+      "cardDescription": "Diseño y desarrollo de sitio web para un desarrollador inmobiliario",
+      "disciplines": [
+        "Diseño UI/UX",
+        "Desarrollo web",
+        "Optimización SEO"
+      ],
+      "description": "Diseñamos y desarrollamos un nuevo sitio web para Emeká, desarrollador inmobiliario con presencia en Mérida y Tulum. El proyecto buscó trasladar su visión arquitectónica al entorno digital, mediante una experiencia de navegación contemporánea, una presentación personalizada de sus desarrollos y una estructura de contenidos orientada al posicionamiento orgánico.",
+      "editorial": {
+        "concept": "Buscamos establecer una conexión entre la filosofía arquitectónica de Emeká y su experiencia digital. La simplicidad, la funcionalidad y el equilibrio visual se convirtieron en los principios para diseñar una navegación intuitiva que otorgara protagonismo a sus proyectos inmobiliarios.",
+        "identity": "Incorporamos animaciones vinculadas al desplazamiento del usuario y una presentación visual personalizada para cada desarrollo, adaptando los colores de sus respectivas identidades a una experiencia digital integrada dentro del sitio corporativo."
+      },
+      "aboutProject": [
+        "Emeká es un desarrollador inmobiliario especializado en la creación de espacios habitacionales con un enfoque humano y funcional. Sus proyectos, ubicados principalmente en Mérida y Tulum, buscan favorecer la calidad de vida de sus habitantes mediante la integración de espacios interiores y exteriores y el uso de materiales de la región.",
+        "Aunque la empresa ya contaba con un sitio web, su diseño no reflejaba adecuadamente el carácter contemporáneo y sobrio de sus proyectos. Además, presentaba una visibilidad orgánica limitada en Google, principalmente fuera de las búsquedas relacionadas con su nombre comercial.",
+        "El reto consistió en desarrollar una nueva plataforma digital que representara su filosofía arquitectónica, facilitara la exploración de sus desarrollos y estableciera mejores bases para su posicionamiento en búsquedas relacionadas con el sector inmobiliario.",
+        "Comenzamos por reorganizar la arquitectura de información y la estructura de contenidos, priorizando una navegación sencilla y una jerarquía que facilitara tanto la exploración del usuario como la comprensión de los contenidos por parte de los motores de búsqueda.",
+        "Para enriquecer la experiencia de navegación, incorporamos animaciones sincronizadas con el desplazamiento del usuario, generando una interacción fluida entre los elementos gráficos, las imágenes arquitectónicas y los contenidos del sitio.",
+        "Cada desarrollo inmobiliario cuenta con un espacio personalizado que incorpora los colores de su propia identidad visual. El sitio, desarrollado con Eleventy, integra estas experiencias individuales dentro de una plataforma corporativa coherente y alineada con la personalidad de Emeká."
+      ],
+      "metaTitle": "Emeká — Diseño y desarrollo web inmobiliario | Marker",
+      "metaDescription": "Diseño y desarrollo web para Emeká, desarrollador inmobiliario en Mérida y Tulum, con experiencia interactiva y optimización SEO."
     },
     "iotam": {
       "category": "Web",
       "sector": "Tecnología",
       "client": "Iotam",
-      "cardDescription": "Rebranding para una empresa del sector tecnológico hidráulico",
-      "title": "Identidad de marca para Marker",
-      "description": "Suhissa es una empresa líder a nivel nacional en la implementación de tecnologías para la medición de flujos, con 15 años de servicio continuo, encargada de la asesoría y elaboración de proyectos de ingeniería hidráulica, integrando productos y servicios para brindar soluciones innovadoras en el manejo de las aguas nacionales y procesos industriales.",
-      "weDo": ["Rediseño de logo", "Identidad corporativa"],
-      "challenge": "A pesar de ser una empresa enfocada a brindar soluciones tecnológicas para el sector industrial a nivel nacional, con un alcance importante y clientes que son referencia en sus respectivos mercados, Suhissa seguía recibiendo llamadas de particulares por error, buscando piezas a granel para sus instalaciones en casa, servicio que no era parte de su oferta. La razón de que se diera esta confusión, radicaba principalmente en que su mensaje no era del todo claro, era general y ambiguo. Era necesario una reestructuración en su comunicación, tanto en el fondo como en la forma.",
-      "solution": "Al comienzo del proceso de investigación, el logo original - una representación figurativa de una gota - nunca formó parte de aquello que sufriría alguna modificación o actualización, sin embargo, conforme se avanzaba en la estrategia, resultaba cada vez mas evidente que este no representaba aquello que hacían de Suhissa especial. Su aporte no era el agua, sino la medición de esta a través de tecnología en software y hardware, así como válvulas y precisión telemétrica. El problema fue más evidente cuando decidimos usar su logo original sobre un garrafón de agua o una lavandería, a modo de ejemplo de como no estaba enfocado en lo que ellos realmente hacían, pues ese logo podría funcionar bien en los dos ejemplos anteriores. Lo importante era representar en primer lugar a la tecnología detrás para la medición del agua, por tal motivo se abstraen conceptos como los sistemas de medición (código) y telemetría, el mundo como medio donde se mide, la sonrisa de un buen servicio ofrecido, fortaleza detectada durante el proceso de investigación, y como elemento secundario pero aún relevante, la gota de agua. Con estos 4 elementos se crea un nuevo logo, desde donde se extiende para dar lugar a una identidad moderna, tecnológica y sobre todo, industrial.",
-      "metaTitle": "Marker - Proyecto de branding",
-      "metaDescription": "Proyecto de identidad y sistema visual para Marker."
+      "cardDescription": "Diseño y desarrollo web para una empresa de soluciones tecnológicas IoT",
+      "disciplines": [
+        "Diseño UI/UX",
+        "Desarrollo web",
+        "Modelado y animación 3D"
+      ],
+      "description": "Diseñamos y desarrollamos el sitio web de IOTAM, empresa especializada en soluciones de hardware y software para el Internet de las Cosas. La propuesta integra diseño de interfaces, modelado tridimensional y animaciones interactivas para comunicar sus capacidades tecnológicas mediante una experiencia digital intuitiva y contemporánea.",
+      "editorial": {
+        "concept": "El reto de comunicar productos de carácter técnico nos llevó a explorar nuevas formas de presentar sus características y aplicaciones. Utilizamos los propios componentes tecnológicos de IOTAM como protagonistas de una experiencia digital que combina información e interactividad.",
+        "identity": "Desarrollamos modelos tridimensionales de sus dispositivos y componentes electrónicos, cuyas animaciones se sincronizan con el desplazamiento del usuario. La interfaz se complementa con una estructura modular de bordes redondeados, inspirada en la identidad visual de IOTAM y en la geometría de sus circuitos electrónicos."
+      },
+      "aboutProject": [
+        "IOTAM es una empresa especializada en el diseño y fabricación de soluciones tecnológicas para el Internet de las Cosas (IoT). Sus productos permiten a las empresas optimizar la gestión de recursos, reducir riesgos y tomar decisiones fundamentadas en datos.",
+        "La naturaleza técnica de sus productos y servicios planteaba el reto de estructurar una experiencia digital que facilitara la comprensión de sus soluciones, al tiempo que proyectara el carácter innovador de la empresa.",
+        "El proceso de diseño partió de una organización clara de los contenidos y de la búsqueda de recursos visuales que permitieran presentar sus desarrollos tecnológicos de una manera más atractiva y dinámica.",
+        "Para enriquecer la experiencia desarrollamos modelos tridimensionales basados en los gabinetes y componentes electrónicos fabricados por IOTAM, incorporándolos como elementos centrales de la comunicación visual del sitio.",
+        "Las secuencias de animación se integraron mediante programación vinculada al desplazamiento del usuario, permitiéndole controlar el movimiento de los elementos tridimensionales mientras explora los contenidos de la página.",
+        "El diseño de la interfaz se resolvió mediante una composición modular de bloques con bordes redondeados, estableciendo una conexión visual con la identidad de IOTAM y la geometría de sus componentes electrónicos. El resultado es una experiencia digital que equilibra claridad informativa, interactividad y expresión tecnológica."
+      ],
+      "metaTitle": "IOTAM — Desarrollo web y animación 3D para IoT | Marker",
+      "metaDescription": "Diseño y desarrollo web para IOTAM, empresa de tecnologías IoT, con modelado 3D, animaciones interactivas y diseño UI/UX a la medida."
     }
-    
   },
   "ProjectsList": {
     "filterDiscipline": "Disciplina: <strong>{label}</strong>",
@@ -932,11 +943,11 @@
     "title": "Contáctanos."
   },
   "Footer": {
-    "tagline": "Estudio de branding, marketing y web con base en Mérida, México.",
+    "tagline": "Agencia de branding, desarrollo web y marketing digital en Mérida, México.",
     "contactTitle": "Contacto",
     "time": "Lunes a viernes de 9:00 a 18:00 hrs.",
     "officeTitle": "Oficina",
-    "address": "Santa Gertrudis Copó. Calle 11 #306 x 12-A, C.P. 97305 Mérida, Yucatán. México.",
+    "address": "Calle 11 #306 x 12-A, Santa Gertrudis Copó, C.P. 97305, Mérida, Yucatán, México.",
     "newsletterTitle": "Newsletter",
     "navigationTitle": "Menú",
     "linkHome": "Inicio",
@@ -1245,13 +1256,13 @@
         }
       },
       "marketing": {
-        "summary": "Marketing Digital está en redefinición y se atiende mediante valoración personalizada."
+        "summary": "Los servicios de marketing digital requieren una valoración personalizada."
       }
     },
     "faq": {
       "identity-price": {
         "question": "¿Cuánto cuesta diseñar un logotipo y su identidad visual?",
-        "answer": "El diseño del logotipo se contrata como parte del servicio de identidad visual."
+        "answer": "El diseño de logotipo forma parte del servicio de identidad visual. Configura tu proyecto en el cotizador para conocer la inversión estimada."
       },
       "branding-separately": {
         "question": "¿Puedo contratar servicios de Branding por separado?",
@@ -1267,7 +1278,7 @@
       },
       "naming-scope": {
         "question": "¿Cuánto cuesta el naming y qué incluye?",
-        "answer": "El servicio abarca exploración, propuestas justificadas y consultas preliminares de marca y dominio."
+        "answer": "El servicio incluye exploración conceptual, propuestas justificadas y consultas preliminares de marca y dominio. Consulta la inversión estimada en nuestro cotizador."
       },
       "impi": {
         "question": "¿Marker registra mi marca ante el IMPI?",
@@ -1275,11 +1286,11 @@
       },
       "branding-timeline": {
         "question": "¿Cuánto tarda un proyecto de Branding?",
-        "answer": "El naming añade una semana al plazo de referencia de un proyecto combinado de Branding. Los tiempos están sujetos a confirmación de alcance."
+        "answer": "Los plazos dependen del alcance de tu proyecto. El naming añade una semana al plazo de referencia de un proyecto combinado de branding."
       },
       "web-types": {
         "question": "¿En qué se distinguen una landing page, un sitio corporativo y un e-commerce?",
-        "answer": "Landing, corporativo y e-commerce comparten una infraestructura web. La landing incluye una página, el corporativo se configura por páginas y catálogos y la tienda suma un módulo transaccional."
+        "answer": "Una landing page se organiza en una sola página; un sitio corporativo, en páginas y catálogos; y un e-commerce añade un módulo de comercio electrónico."
       },
       "cms": {
         "question": "¿Puedo administrar el contenido de mi sitio?",
@@ -1319,7 +1330,7 @@
       },
       "digital-marketing-assessment": {
         "question": "¿Cómo se cotiza Marketing Digital?",
-        "answer": "Requiere valoración personalizada y puede indicarse como interés junto con Branding o Desarrollo Web."
+        "answer": "El servicio requiere valoración personalizada. Indica tus objetivos de marketing en el cotizador, de forma independiente o junto con branding y desarrollo web."
       }
     },
     "webModules": {
@@ -1361,14 +1372,14 @@
     }
   },
   "MarkerQuotation": {
-    "metaTitle": "Cotiza tu proyecto | Marker",
-    "metaDescription": "Configura tus servicios de branding, desarrollo web y marketing digital y consulta la inversión estimada para tu proyecto.",
+    "metaTitle": "Cotizador de branding, desarrollo web y marketing | Marker",
+    "metaDescription": "Cotiza tu proyecto de estrategia de marca, identidad visual, desarrollo web o marketing digital. Configura tus servicios y consulta la inversión estimada.",
     "progress": "Paso {step} de {total}",
     "intro": {
       "label": "Cotiza tu proyecto",
       "title": "Las grandes marcas comienzan con buenas decisiones.",
-      "description": "Conoce la inversión estimada para tu próximo proyecto y descubre cómo podemos ayudarte a construir, fortalecer y transformar tu marca",
-      "start": "Iniciar con mi cotización",
+      "description": "Conoce la inversión estimada para tu próximo proyecto y descubre cómo podemos ayudarte a construir, fortalecer y transformar tu marca.",
+      "start": "Iniciar mi cotización",
       "note": "Sin registro obligatorio. Sin compromiso.",
       "identify": "Identifica lo que necesitas.",
       "configure": "Configura tu proyecto.",
@@ -1538,17 +1549,38 @@
       "issued": "Fecha de emisión",
       "expires": "Vigencia hasta",
       "language": "Idioma de la solicitud",
-      "version": "Versión del catálogo",
-      "yes": "Sí",
-      "no": "No",
+      "version": "Versión de Marker Knowledge",
+      "yes": "Autorizado",
+      "no": "No autorizado",
       "consentNotice": "Aviso presentado",
       "consentAt": "Fecha y hora del consentimiento registrado",
       "internalCatalogs": "Catálogos internos",
-      "subject": "Tu propuesta preliminar de Marker",
-      "internalSubject": "Nueva solicitud de propuesta",
+      "subject": "Tu estimación de proyecto | Marker",
+      "internalSubject": "Nueva solicitud de cotización",
       "brochurePages": "Páginas solicitadas para el brochure: {count, number}",
       "brochureComplex": "Brochure con alcance especial sujeto a valoración.",
-      "multilingual": "Alcance multilingüe de la plataforma"
+      "multilingual": "Alcance multilingüe de la plataforma",
+      "requestDate": "Fecha de solicitud",
+      "internalHeading": "Nueva oportunidad comercial",
+      "internalPreheader": "Servicios solicitados, inversión estimada y contexto para dar seguimiento.",
+      "preheader": "Consulta la inversión estimada, el alcance y los tiempos de tu proyecto.",
+      "greeting": "Hola, {name}.",
+      "introduction": "Gracias por considerar a Marker. Hemos preparado esta estimación con base en los servicios y características que seleccionaste para tu proyecto.",
+      "closingTitle": "Hablemos de tu proyecto.",
+      "closingDescription": "Nos gustaría conocer más sobre tu empresa y ayudarte a definir el siguiente paso.",
+      "portfolio": "Explorar el portafolio",
+      "privacy": "Aviso de privacidad",
+      "reason": "Recibiste este correo porque solicitaste una estimación de proyecto en el cotizador de Marker.",
+      "quantity": "Cantidad",
+      "commerceFeatures": "Funcionalidades de comercio electrónico",
+      "structureTotals": "Totales internos de estructura",
+      "contactDetails": "Datos del prospecto",
+      "contextHeading": "Contexto comercial",
+      "notProvided": "Sin proporcionar",
+      "languageName": {
+        "en": "Inglés",
+        "es": "Español"
+      }
     },
     "commerce": {
       "description": "Personaliza la experiencia de compra de tus clientes y las funcionalidades que necesita tu negocio.",
@@ -1561,7 +1593,7 @@
       "catalogDescription": "Las secciones tipo catálogo cuentan con un sistema de administración que te permite agregar, editar y publicar nuevos contenidos sin desarrollar una página desde cero cada vez.",
       "otherPages": "Otras páginas informativas",
       "otherCatalogs": "Otros catálogos",
-      "blogHint": "Recomendado SEO y GEO.",
+      "blogHint": "Recomendado para SEO y GEO.",
       "requiredProducts": "Necesario para el funcionamiento de la tienda.",
       "reviewDraft": "Conservamos tus respuestas compatibles. Vuelve a configurar el desarrollo web para revisar la inversión con el nuevo modelo.",
       "pages": {
@@ -1654,3 +1686,4 @@
     }
   }
 }
+

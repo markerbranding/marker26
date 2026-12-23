@@ -1,4 +1,5 @@
 import {pageMetadata} from "@/app/globals/lib/localizedMetadata";
+import {publicPaths} from "@/app/globals/lib/siteSeo";
 import "./page.scss";
 import PageBackgroundSetter from "@/app/globals/components/background/PageBackgroundSetter";
 import { getTranslations } from "next-intl/server";
@@ -12,7 +13,7 @@ type PageProps = {
   }>;
 };
 
-export const generateMetadata = pageMetadata("web", "/services/web");
+export const generateMetadata = pageMetadata("web", publicPaths.web);
 
 export default async function WebServicePage({ params }: PageProps) {
 
