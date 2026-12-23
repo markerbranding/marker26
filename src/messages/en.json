@@ -114,36 +114,80 @@
     "faq": [
       {
         "id": "01",
-        "header": "What types of websites do you develop?",
-        "content": [
-          "We build custom websites focused on performance, user experience and search visibility.",
-          "Each project is designed and developed around the specific needs of the brand."
-        ]
+        "header": "What services does Marker offer?",
+        "content": "We are an agency specializing in branding, web development and digital marketing. We bring together strategy, creativity and technology to build brands, develop custom digital platforms and strengthen businesses’ positioning and competitiveness."
       },
       {
         "id": "02",
-        "header": "Do you work with WordPress?",
-        "content": "We focus on custom development using technologies like Next.js and Sanity, without relying on pre-built templates."
+        "header": "Where are you based?",
+        "content": "We are based in Mérida, Yucatán, and work with businesses throughout Mexico. We develop projects remotely through meetings, presentations and progress reviews, while staying in close contact with our clients throughout the process."
       },
       {
         "id": "03",
-        "header": "Can I hire branding services separately?",
-        "content": "Yes. You can commission brand strategy, naming and visual identity separately or combine them in a comprehensive project."
+        "header": "What types of businesses do you work with?",
+        "content": "We work with new businesses and established brands looking to strengthen their positioning, launch new products, evolve their identity or improve their digital presence. We have experience across industries and business models, including B2B and B2C markets."
       },
       {
         "id": "04",
-        "header": "Can you work with businesses outside Mérida?",
-        "content": "Yes. We can work remotely with businesses in other cities across Mexico and internationally."
+        "header": "Can I hire your services separately?",
+        "content": "Yes. Our services can be hired individually or as part of a broader strategy. We assess each company’s needs and recommend solutions that fit its goals and current stage."
       },
       {
         "id": "05",
-        "header": "How can I find out how much a project costs?",
-        "content": "Use our quote builder to configure the services you need in a few simple steps and get an estimated investment."
+        "header": "What sets Marker apart from other agencies?",
+        "content": "Bringing branding, web development and digital marketing together in one team gives us a broader perspective on each project. We start by researching and understanding your business so we can create strategic, creative and technical solutions tailored to it."
       },
       {
         "id": "06",
-        "header": "How do we start a project?",
-        "content": "Let's discuss your business needs so we can define the scope and prepare a proposal aligned with your objectives."
+        "header": "How much do Marker’s services cost?",
+        "content": "The investment depends on the scope, complexity and needs of each project. Our online quote builder lets you select the services you need, customize the scope and get an estimate in a few steps. We can then use that information to prepare a proposal tailored to your business."
+      },
+      {
+        "id": "07",
+        "header": "Can you work with our marketing department?",
+        "content": "Yes. We coordinate with in-house marketing, communications, technology and sales teams. We complement their capabilities and align our proposals with each company’s objectives and guidelines."
+      },
+      {
+        "id": "08",
+        "header": "What does Marker’s process look like?",
+        "content": "We adapt our approach to each business and the services it hires. A structured process keeps communication clear, makes progress easier to track and gives clients a chance to participate at every stage.",
+        "steps": [
+          {
+            "title": "Initial meeting and assessment",
+            "description": "We meet in person or online to understand your business, identify its needs, clarify your goals and determine how we can help."
+          },
+          {
+            "title": "Project proposal",
+            "description": "We prepare a tailored proposal outlining the scope, project stages, deliverables, estimated timeline, progress meetings and required investment."
+          },
+          {
+            "title": "Research and analysis",
+            "description": "Once the proposal is approved, we take a closer look at your business, market, competitors and audiences to establish the project’s strategic foundations."
+          },
+          {
+            "title": "Development and execution",
+            "description": "We turn our research findings into creative and technical solutions, sharing progress and reviewing the work at agreed stages."
+          },
+          {
+            "title": "Final presentation and delivery",
+            "description": "We present the results and make the adjustments covered by the agreed scope. Once the work is approved, we deliver or implement it."
+          }
+        ]
+      },
+      {
+        "id": "09",
+        "header": "How long does a project take?",
+        "content": "Timelines vary with the services, requirements and stages involved. Before we start, we provide an estimated schedule covering development, presentations, revisions and delivery."
+      },
+      {
+        "id": "10",
+        "header": "Do you offer ongoing support after a project ends?",
+        "content": "Yes. You can hire support, website maintenance, digital marketing, content updates and online visibility services as your brand and platforms evolve."
+      },
+      {
+        "id": "11",
+        "header": "How can I start a project with Marker?",
+        "content": "You can contact us through our website or WhatsApp, or request a meeting. We want to learn about your business, understand what you need and explore how we can help before preparing a proposal."
       }
     ]
   },

@@ -15,6 +15,7 @@ export type AccordionItem = {
   id: number | string;
   header: string;
   content: string | string[];
+  steps?: {title: string; description: string}[];
 };
 
 type Props = {
@@ -225,6 +226,18 @@ function AccordionRow({
                 {paragraph}
               </p>
             )
+          )}
+          {!!item.steps?.length && (
+            <ol className="accordion__steps">
+              {item.steps.map(({title, description}) => (
+                <li key={title}>
+                  <p>
+                    <strong>{title}</strong>
+                    {description}
+                  </p>
+                </li>
+              ))}
+            </ol>
           )}
         </div>
       </div>

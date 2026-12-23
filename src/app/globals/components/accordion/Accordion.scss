@@ -92,9 +92,30 @@
   padding-top: 0px;
   padding-right: 0;
   padding-left: 0;
-}
 
-.accordion__content p {
+  p {
     font-size: var(--size-md);
     margin: 0;
+  }
+
+  .accordion__steps {
+    display: grid;
+    gap: 1rem;
+    list-style: decimal-leading-zero outside;
+    margin: 1rem 0 0;
+    padding-inline-start: 2em;
+
+    li {
+      &::marker {
+        font-weight: 700;
+      }
+
+      p {
+        strong {
+          display: block;
+          font-weight: 700;
+        }
+      }
+    }
+  }
 }

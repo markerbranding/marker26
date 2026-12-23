@@ -114,36 +114,80 @@
     "faq": [
       {
         "id": "01",
-        "header": "¿Qué tipo de sitios web desarrollan?",
-        "content": [
-          "Desarrollamos sitios web a la medida, enfocados en rendimiento, experiencia de usuario y posicionamiento.",
-          "Cada proyecto se diseña y desarrolla de acuerdo con las necesidades específicas de la marca."
-        ]
+        "header": "¿Qué servicios ofrece Marker?",
+        "content": "Somos una agencia especializada en branding, desarrollo web y marketing digital. Integramos estrategia, creatividad y tecnología para construir marcas, desarrollar plataformas digitales a la medida y fortalecer el posicionamiento y la competitividad de las empresas."
       },
       {
         "id": "02",
-        "header": "¿Trabajan con WordPress?",
-        "content": "Nuestro enfoque es el desarrollo a la medida con tecnologías como Next.js y Sanity, sin depender de plantillas prediseñadas."
+        "header": "¿Dónde se encuentran?",
+        "content": "Tenemos nuestra sede en Mérida, Yucatán y colaboramos con empresas en todo México. Nuestra metodología de trabajo nos permite desarrollar proyectos a distancia mediante reuniones, presentaciones y seguimiento de avances, manteniendo una comunicación cercana con nuestros clientes durante todo el proceso."
       },
       {
         "id": "03",
-        "header": "¿Puedo contratar los servicios de branding por separado?",
-        "content": "Sí. Puedes contratar estrategia de marca, naming e identidad visual por separado o combinarlos en un proyecto integral."
+        "header": "¿Con qué tipo de empresas trabajan?",
+        "content": "Colaboramos tanto con empresas de nueva creación como con marcas consolidadas que buscan fortalecer su posicionamiento, lanzar nuevos productos, evolucionar su identidad o mejorar su presencia digital. Contamos con experiencia en diferentes sectores y modelos de negocio, incluyendo mercados B2B y B2C."
       },
       {
         "id": "04",
-        "header": "¿Pueden trabajar con empresas fuera de Mérida?",
-        "content": "Sí. Podemos trabajar de manera remota con empresas de distintas ciudades de México y del extranjero."
+        "header": "¿Puedo contratar sus servicios de manera independiente?",
+        "content": "Sí. Nuestros servicios pueden contratarse de manera independiente o como parte de una estrategia integral. Analizamos las necesidades de cada empresa para recomendar las soluciones que mejor respondan a sus objetivos y al momento en el que se encuentra su negocio."
       },
       {
         "id": "05",
-        "header": "¿Cómo puedo conocer el costo de un proyecto?",
-        "content": "Utiliza nuestro cotizador para configurar los servicios que necesitas en sencillos pasos y conocer una inversión estimada."
+        "header": "¿Qué distingue a Marker de otras agencias?",
+        "content": "Nuestra capacidad de integrar branding, desarrollo tecnológico y marketing digital dentro de un mismo equipo nos permite abordar los proyectos desde una perspectiva más amplia. Partimos de la investigación y el conocimiento de cada negocio para construir soluciones estratégicas, creativas y tecnológicas a la medida."
       },
       {
         "id": "06",
-        "header": "¿Cómo iniciamos un proyecto?",
-        "content": "Conversemos sobre las necesidades de tu empresa para definir el alcance y presentar una propuesta acorde con tus objetivos."
+        "header": "¿Cuánto cuesta contratar los servicios de Marker?",
+        "content": "La inversión depende del alcance, la complejidad y las necesidades de cada proyecto. Para facilitar este proceso, contamos con un cotizador online que te permite seleccionar los servicios que necesitas, personalizar su alcance y obtener una estimación de la inversión en unos sencillos pasos. A partir de esta información, podemos elaborar una propuesta de trabajo adaptada a tu empresa."
+      },
+      {
+        "id": "07",
+        "header": "¿Pueden colaborar con nuestro departamento de marketing?",
+        "content": "Sí. Trabajamos de manera coordinada con equipos internos de marketing, comunicación, tecnología y ventas, complementando sus capacidades y alineando nuestras propuestas con los objetivos y lineamientos de cada empresa."
+      },
+      {
+        "id": "08",
+        "header": "¿Cómo es el proceso de trabajo de Marker?",
+        "content": "Nuestra metodología se adapta a las necesidades de cada empresa y al servicio contratado. Establecemos un proceso de trabajo estructurado que facilita la comunicación, el seguimiento de avances y la participación de nuestros clientes en cada etapa.",
+        "steps": [
+          {
+            "title": "Reunión inicial y diagnóstico",
+            "description": "Realizamos una reunión presencial o virtual para conocer el contexto de tu empresa, identificar sus necesidades, comprender sus objetivos y determinar cómo podemos ayudarte."
+          },
+          {
+            "title": "Propuesta de trabajo",
+            "description": "Elaboramos una propuesta personalizada en la que definimos el alcance del proyecto, las etapas de trabajo, los entregables, los tiempos estimados, las reuniones de seguimiento y la inversión requerida."
+          },
+          {
+            "title": "Investigación y análisis",
+            "description": "Una vez aprobada la propuesta, profundizamos en el conocimiento de tu negocio, su mercado, entorno competitivo y públicos para establecer las bases estratégicas del proyecto."
+          },
+          {
+            "title": "Desarrollo y ejecución",
+            "description": "Transformamos los hallazgos de la investigación en soluciones creativas y tecnológicas, realizando presentaciones de avances y revisiones de acuerdo con las etapas establecidas."
+          },
+          {
+            "title": "Presentación y entrega final",
+            "description": "Presentamos los resultados del proyecto, realizamos los ajustes contemplados en el alcance contratado y, una vez aprobados, procedemos a su entrega o implementación final."
+          }
+        ]
+      },
+      {
+        "id": "09",
+        "header": "¿Cuánto tiempo toma desarrollar un proyecto?",
+        "content": "Los tiempos varían según el servicio contratado, sus requerimientos y las etapas de trabajo. Antes de iniciar, establecemos un calendario estimado que contempla los tiempos de desarrollo, presentación, revisión y entrega."
+      },
+      {
+        "id": "10",
+        "header": "¿Ofrecen servicios de acompañamiento después de finalizar un proyecto?",
+        "content": "Sí. Contamos con servicios de soporte, mantenimiento web, marketing digital, actualización de contenidos y posicionamiento digital que pueden contratarse para acompañar la evolución de las marcas y sus plataformas."
+      },
+      {
+        "id": "11",
+        "header": "¿Cómo puedo iniciar un proyecto con Marker?",
+        "content": "Puedes ponerte en contacto con nosotros a través de nuestro sitio web, WhatsApp o solicitar una reunión. Nos interesa conocer tu empresa, comprender tus necesidades y explorar de qué manera podemos ayudarte antes de elaborar una propuesta de trabajo."
       }
     ]
   },
