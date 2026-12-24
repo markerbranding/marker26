@@ -1,0 +1,42 @@
+.service-editorial {
+  background-color: var(--color-initial);
+
+  .service-editorial__section {
+    padding-block: clamp(2.5rem, 6vw, 6rem);
+    padding-inline: var(--inline);
+    border-bottom: 1px solid var(--color-gray);
+
+    h1,
+    h2,
+    h3,
+    p,
+    li {
+      color: var(--color-primary);
+    }
+
+    p {
+      max-width: 67ch;
+    }
+
+    a.underline {
+      color: var(--color-secondary-dark);
+    }
+
+    .column__1,
+    .column__2 .col__right {
+      > :last-child {
+        margin-bottom: 0;
+      }
+    }
+
+    ul {
+      display: grid;
+      gap: 0.5rem;
+      padding-inline-start: 1.25em;
+    }
+
+    .btn {
+      margin-block: 1rem;
+    }
+  }
+}

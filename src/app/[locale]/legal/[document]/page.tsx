@@ -1,4 +1,4 @@
-import {localizedAlternates} from "@/app/globals/lib/localizedMetadata";
+import {localizedPageMetadata} from "@/app/globals/lib/localizedMetadata";
 import {noIndex} from "@/app/globals/lib/siteSeo";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -23,9 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const key = legalDocument(document);
   const t = await getTranslations({ locale, namespace: "Legal" });
   return {
-    title: `${t(`${key}.title`)} | Marker`,
-    description: t(`${key}.description`),
-    alternates: localizedAlternates(locale, `/legal/${key}`),
+    ...localizedPageMetadata(locale, `/legal/${key}`, `${t(`${key}.title`)} | Marker`, t(`${key}.description`)),
     robots: noIndex,
   };
 }

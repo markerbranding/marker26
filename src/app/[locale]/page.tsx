@@ -1,6 +1,7 @@
 // src/app/[locale]/page.tsx (o donde esté tu Home)
 import {pageMetadata} from "@/app/globals/lib/localizedMetadata";
-import {publicPaths} from "@/app/globals/lib/siteSeo";
+import {localizedUrl, publicPaths, siteOrigin} from "@/app/globals/lib/siteSeo";
+import {defaultLocale} from "i18n";
 import "./page.scss";
 import PageBackgroundSetter from "@/app/globals/components/background/PageBackgroundSetter";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -19,6 +20,15 @@ import RecentProjectsHomeClient from "./components/RecentProjectsHome.client";
 import HorizontalScroll from "@/app/globals/components/layout/HorizontalScroll";
 //import { homeHorizontalScroll } from "@/app/globals/data/horizontalScroll.data";
 import ScrollFrames from "./components/ScrollFrames";
+
+const organization = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": `${siteOrigin}/#organization`,
+  name: "Marker",
+  url: localizedUrl(defaultLocale, publicPaths.home),
+  logo: `${siteOrigin}/logo_marker.svg`,
+};
 
 export const generateMetadata = pageMetadata("home", publicPaths.home);
 
@@ -66,6 +76,10 @@ export default async function HomePage({
 
   return (
     <main id="Home">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{__html: JSON.stringify(organization).replace(/</g, "\\u003c")}}
+      />
       
       <PageBackgroundSetter color="var(--color-initial)" navMode="light" />
 

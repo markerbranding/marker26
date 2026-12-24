@@ -1,4 +1,4 @@
-import {localizedAlternates} from "@/app/globals/lib/localizedMetadata";
+import {localizedPageMetadata} from "@/app/globals/lib/localizedMetadata";
 import {publicPaths} from "@/app/globals/lib/siteSeo";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -14,11 +14,7 @@ type Props = { params: Promise<{ locale: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "MarkerQuotation" });
-  return {
-    title: t("metaTitle"),
-    description: t("metaDescription"),
-    alternates: localizedAlternates(locale, publicPaths.quote),
-  };
+  return localizedPageMetadata(locale, publicPaths.quote, t("metaTitle"), t("metaDescription"));
 }
 
 export default async function QuotePage({ params }: Props) {

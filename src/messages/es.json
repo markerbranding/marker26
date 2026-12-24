@@ -20,9 +20,144 @@
       "title": "Desarrollo web a la medida con SEO y GEO | Marker",
       "description": "Diseño y desarrollo web a la medida con Next.js y Sanity en México: sitios corporativos, landing pages y tiendas en línea, con fundamentos SEO y GEO."
     },
+    "services": {
+      "title": "Servicios de branding, desarrollo web y marketing | Marker",
+      "description": "Estrategia de marca, desarrollo web y marketing digital en Mérida, Yucatán. Conoce cómo trabajamos con empresas en México."
+    },
+    "branding": {
+      "title": "Agencia de branding y estrategia de marca en Mérida | Marker",
+      "description": "Desarrollamos estrategia de marca, naming, logotipos e identidad visual desde Mérida, Yucatán, para empresas en México."
+    },
+    "marketing": {
+      "title": "Agencia de marketing digital en Mérida | Marker",
+      "description": "Estrategia digital, contenidos, publicidad y captación B2B para empresas en México. Conoce los servicios de Marker en Mérida, Yucatán."
+    },
     "thankYou": {
       "title": "Gracias por contactarnos | Marker",
       "description": "Confirmación de que Marker recibió tu mensaje."
+    }
+  },
+  "ServicePages": {
+    "title": "Branding, desarrollo web y marketing digital",
+    "intro": "Integramos estrategia, creatividad y tecnología para ayudar a las empresas a construir marcas competitivas, fortalecer su presencia digital y conectar con las audiencias que impulsan su crecimiento. Desde Mérida, Yucatán, colaboramos con empresas en todo México.",
+    "overview": {
+      "branding": {
+        "title": "Branding e identidad visual",
+        "description": "Desarrollamos estrategias de posicionamiento, nombres de marca, logotipos y sistemas de identidad visual que comunican el valor de cada negocio y lo distinguen de su competencia."
+      },
+      "web": {
+        "title": "Desarrollo web y SEO/GEO",
+        "description": "Diseñamos y desarrollamos sitios web a la medida, integrando tecnología, experiencia de usuario y optimización para motores de búsqueda y plataformas de inteligencia artificial."
+      },
+      "marketing": {
+        "title": "Marketing digital",
+        "description": "Desarrollamos estrategias de comunicación y captación de clientes alineadas con el posicionamiento de la marca y los objetivos comerciales de cada empresa."
+      }
+    },
+    "branding": {
+      "title": "Agencia de branding y estrategia de marca",
+      "intro": "Construimos marcas con una dirección clara, una identidad diferenciada y una propuesta de valor relevante para sus audiencias.",
+      "sections": [
+        {
+          "title": "Marcas diseñadas desde la estrategia",
+          "paragraphs": [
+            "Una marca competitiva comienza por comprender su mercado, identificar oportunidades de diferenciación y definir cómo desea posicionarse. En Marker integramos investigación, estrategia y creatividad para construir marcas coherentes con los objetivos de cada negocio."
+          ]
+        },
+        {
+          "title": "Nuestros servicios de branding",
+          "items": [
+            "Estrategia de marca y posicionamiento.",
+            "Investigación y análisis competitivo.",
+            "Definición de públicos y propuesta de valor.",
+            "Naming.",
+            "Diseño de logotipo.",
+            "Sistemas de identidad visual.",
+            "Aplicaciones de marca y manuales de identidad."
+          ]
+        },
+        {
+          "title": "Branding para empresas que buscan crecer",
+          "paragraphs": [
+            "Trabajamos con empresas que están creando una nueva marca, lanzando productos o servicios, evolucionando su posicionamiento o renovando una identidad que ya no representa su propuesta de valor."
+          ]
+        }
+      ]
+    },
+    "web": {
+      "sections": [
+        {
+          "title": "Sitios web diseñados a la medida de tu negocio",
+          "paragraphs": [
+            "Desarrollamos sitios web que integran estrategia de marca, diseño y tecnología. Cada proyecto parte de las necesidades específicas de la empresa, sus objetivos comerciales y la experiencia que buscamos ofrecer a sus usuarios.",
+            "Diseñamos y construimos cada sitio de manera personalizada, utilizando tecnologías modernas y sistemas de administración adaptados a cada proyecto."
+          ]
+        },
+        {
+          "title": "Tecnología, experiencia de usuario y posicionamiento",
+          "paragraphs": [
+            "Nuestros sitios web están desarrollados para ofrecer una navegación clara, buen rendimiento, seguridad y una estructura de contenidos preparada para fortalecer su visibilidad digital."
+          ]
+        },
+        {
+          "title": "Nuestras soluciones de desarrollo web",
+          "items": [
+            "Sitios web corporativos.",
+            "Landing pages para captación de clientes.",
+            "Catálogos digitales y plataformas personalizadas.",
+            "Sistemas de administración de contenidos.",
+            "Integración de formularios, CRM y herramientas de analítica.",
+            "Desarrollo con Next.js y Sanity.",
+            "Optimización SEO técnica y de contenidos.",
+            "Preparación para búsquedas mediante inteligencia artificial (GEO)."
+          ]
+        },
+        {
+          "title": "Un sitio web como herramienta comercial",
+          "paragraphs": [
+            "Integramos diseño, contenidos, tecnología y medición para que el sitio web contribuya a comunicar el valor de la empresa, atraer prospectos y facilitar su conversión en oportunidades comerciales."
+          ]
+        }
+      ]
+    },
+    "marketing": {
+      "title": "Agencia de marketing digital",
+      "intro": "Desarrollamos estrategias digitales que conectan la comunicación de tu marca con sus objetivos comerciales, fortaleciendo su posicionamiento y generando oportunidades de negocio.",
+      "sections": [
+        {
+          "title": "Estrategias de marketing conectadas con tu negocio",
+          "paragraphs": [
+            "Cada empresa requiere una estrategia diferente. Analizamos sus objetivos, audiencias y canales de comunicación para definir las acciones más adecuadas, integrando contenidos, publicidad digital, tecnología y medición de resultados."
+          ]
+        },
+        {
+          "title": "Nuestros servicios de marketing digital",
+          "items": [
+            "Planeación estratégica de marketing digital.",
+            "Creación y gestión de contenidos.",
+            "Campañas publicitarias en Meta Ads.",
+            "Campañas en Google Ads.",
+            "Estrategias de captación de clientes B2B.",
+            "Producción de contenidos audiovisuales.",
+            "SEO y GEO.",
+            "Analítica y seguimiento de conversiones."
+          ]
+        },
+        {
+          "title": "Un sistema digital integrado",
+          "paragraphs": [
+            "Buscamos conectar las campañas publicitarias con los activos digitales de la empresa, incluyendo sitios web, landing pages, formularios, cotizadores y herramientas de seguimiento comercial. Esto permite evaluar el rendimiento y optimizar las estrategias de manera continua."
+          ]
+        }
+      ]
+    },
+    "relatedProjects": "Proyectos relacionados",
+    "allServices": "Ver todos los servicios",
+    "cta": {
+      "title": "Platiquemos de tu proyecto",
+      "description": "Conozcamos las necesidades de tu empresa y encontremos la solución más adecuada para alcanzar sus objetivos.",
+      "contact": "Contactar a Marker",
+      "quote": "Cotizar mi proyecto"
     }
   },
   "Nav": {

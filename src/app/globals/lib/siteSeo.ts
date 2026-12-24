@@ -1,13 +1,16 @@
 import {defaultLocale, locales} from "i18n";
 
-export const siteOrigin = "https://marker.com.mx";
+export const siteOrigin = "https://www.marker.mx";
 
 export const publicPaths = {
   home: "",
   about: "/about",
   projects: "/projects",
   contact: "/contact",
+  services: "/services",
+  branding: "/services/branding",
   web: "/services/web",
+  marketing: "/services/marketing",
   quote: "/quote",
 } as const;
 
@@ -23,3 +26,5 @@ export function languageAlternates(path: string) {
 }
 
 export const noIndex = {index: false, follow: true} as const;
+
+export const privacyPath = "/legal/privacy";

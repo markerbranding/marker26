@@ -20,9 +20,144 @@
       "title": "Custom Web Development with SEO & GEO | Marker",
       "description": "Custom web design and development with Next.js and Sanity in Mexico: corporate websites, landing pages and online stores, with SEO and GEO foundations."
     },
+    "services": {
+      "title": "Branding, Web Development and Marketing Services | Marker",
+      "description": "Explore Marker’s branding, custom web development and digital marketing services. Based in Mérida, Yucatán, we work with businesses across Mexico."
+    },
+    "branding": {
+      "title": "Branding and Brand Strategy Agency in Mérida | Marker",
+      "description": "Brand strategy, naming, logo design and visual identity for businesses in Mexico, from Marker’s team in Mérida, Yucatán."
+    },
+    "marketing": {
+      "title": "Digital Marketing Agency in Mérida | Marker",
+      "description": "Digital strategy, content, advertising and B2B lead generation for businesses in Mexico. Meet Marker’s team in Mérida, Yucatán."
+    },
     "thankYou": {
       "title": "Thank You for Contacting Us | Marker",
       "description": "Confirmation that Marker received your message."
+    }
+  },
+  "ServicePages": {
+    "title": "Branding, web development and digital marketing",
+    "intro": "We bring strategy, creativity and technology together to help businesses build competitive brands, strengthen their digital presence and connect with the audiences that drive their growth. Based in Mérida, Yucatán, we work with companies across Mexico.",
+    "overview": {
+      "branding": {
+        "title": "Branding and visual identity",
+        "description": "We develop positioning strategies, brand names, logos and visual identity systems that communicate what makes each business valuable and distinctive."
+      },
+      "web": {
+        "title": "Web development and SEO/GEO",
+        "description": "We design and build custom websites that combine technology, user experience and optimization for search engines and AI platforms."
+      },
+      "marketing": {
+        "title": "Digital marketing",
+        "description": "We develop communication and lead generation strategies that align with your brand positioning and business goals."
+      }
+    },
+    "branding": {
+      "title": "Branding and brand strategy agency",
+      "intro": "We build brands with a clear direction, a distinctive identity and a value proposition that matters to their audiences.",
+      "sections": [
+        {
+          "title": "Brands built on strategy",
+          "paragraphs": [
+            "A competitive brand starts with understanding its market, identifying ways to stand out and deciding how it wants to be positioned. At Marker, we combine research, strategy and creative work to build brands that support each company’s goals."
+          ]
+        },
+        {
+          "title": "Our branding services",
+          "items": [
+            "Brand strategy and positioning.",
+            "Research and competitive analysis.",
+            "Audience definition and value proposition.",
+            "Brand naming.",
+            "Logo design.",
+            "Visual identity systems.",
+            "Brand applications and guidelines."
+          ]
+        },
+        {
+          "title": "Branding for businesses ready to grow",
+          "paragraphs": [
+            "We work with companies building a new brand, launching products or services, refining their positioning or updating an identity that no longer reflects what they offer."
+          ]
+        }
+      ]
+    },
+    "web": {
+      "sections": [
+        {
+          "title": "Websites designed around your business",
+          "paragraphs": [
+            "We build websites that bring together brand strategy, design and technology. Each project starts with the company’s needs, business goals and the experience it wants to offer users.",
+            "We design and build each site from the ground up, using modern technologies and content management systems tailored to the project."
+          ]
+        },
+        {
+          "title": "Technology, user experience and search visibility",
+          "paragraphs": [
+            "We build for clear navigation, performance and security, with a content structure that supports discoverability."
+          ]
+        },
+        {
+          "title": "Our web development solutions",
+          "items": [
+            "Corporate websites.",
+            "Landing pages for lead generation.",
+            "Digital catalogs and custom platforms.",
+            "Content management systems.",
+            "Form, CRM and analytics integrations.",
+            "Development with Next.js and Sanity.",
+            "Technical and content SEO.",
+            "Optimization for AI-powered search (GEO)."
+          ]
+        },
+        {
+          "title": "A website that supports your business",
+          "paragraphs": [
+            "We bring design, content, technology and measurement together so your website can explain what you offer, attract prospects and help turn interest into business opportunities."
+          ]
+        }
+      ]
+    },
+    "marketing": {
+      "title": "Digital marketing agency",
+      "intro": "We develop digital strategies that connect your brand communications with your business goals, strengthen your positioning and create opportunities to reach new customers.",
+      "sections": [
+        {
+          "title": "Marketing strategies built around your business",
+          "paragraphs": [
+            "Every business needs a different strategy. We look at your goals, audiences and channels to decide where to focus, combining content, digital advertising, technology and measurement."
+          ]
+        },
+        {
+          "title": "Our digital marketing services",
+          "items": [
+            "Digital marketing strategy and planning.",
+            "Content creation and management.",
+            "Meta Ads campaigns.",
+            "Google Ads campaigns.",
+            "B2B lead generation strategies.",
+            "Audio and video content production.",
+            "SEO and GEO.",
+            "Analytics and conversion tracking."
+          ]
+        },
+        {
+          "title": "An integrated digital system",
+          "paragraphs": [
+            "We connect campaigns with your websites, landing pages, forms, quote tools and sales tracking. This lets you evaluate performance and refine your strategy over time."
+          ]
+        }
+      ]
+    },
+    "relatedProjects": "Related projects",
+    "allServices": "Explore all services",
+    "cta": {
+      "title": "Let’s talk about your project",
+      "description": "Tell us what your business needs so we can find the best way to help you achieve your goals.",
+      "contact": "Contact Marker",
+      "quote": "Get a project estimate"
     }
   },
   "Nav": {

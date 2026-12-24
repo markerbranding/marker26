@@ -169,7 +169,6 @@ export default function Footer() {
                     })}
                   </Link>
                 </li>
-                {/* 
                 <li>
                   <Link href={`${basePath}/services`} className="underline">
                     {t("linkServices", {
@@ -177,7 +176,6 @@ export default function Footer() {
                     })}
                   </Link>
                 </li>
-                */}
                 <li>
                   <Link href={`${basePath}/about`} className="underline">
                     {t("linkAbout", {
@@ -214,7 +212,7 @@ export default function Footer() {
               <ul className="footer__list" role="list">
                 <li>
                   <Link
-                  href={`${basePath}/services/branding`} style={{pointerEvents: "none"}}>
+                  href={`${basePath}/services/branding`} className="underline">
                     {t("linkBranding", {
                       defaultValue: "Branding"
                     })}
@@ -222,15 +220,7 @@ export default function Footer() {
                 </li>
 
                 <li>
-                  <Link href={`${basePath}/services/identity`} style={{pointerEvents: "none"}}>
-                    {t("linkIdentity", {
-                      defaultValue: "Identity"
-                    })}
-                  </Link>
-                </li>
-
-                <li>
-                  <Link href={`${basePath}/services/web`} style={{pointerEvents: "none"}}>
+                  <Link href={`${basePath}/services/web`} className="underline">
                     {t("linkWeb", {
                       defaultValue: "Web Development"
                     })}
@@ -238,7 +228,7 @@ export default function Footer() {
                 </li>
 
                 <li>
-                  <Link href={`${basePath}/services/marketing`} style={{pointerEvents: "none"}}>
+                  <Link href={`${basePath}/services/marketing`} className="underline">
                     {t("linkMarketing", {
                       defaultValue: "Marketing digital"
                     })}

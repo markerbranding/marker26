@@ -816,7 +816,6 @@ export const projects: ProjectBase[] = [
   },
   {
     slug: "brosweld",
-    indexable: false,
     color: "#273037",
     color2: "#28b791",
     bgColorGif: "#fff",
@@ -865,7 +864,6 @@ export const projects: ProjectBase[] = [
 
   {
     slug: "camaleones",
-    indexable: false,
     color: "#26221d",
     color2: "#b26d09",
     bgColorGif: "#fff",
@@ -915,7 +913,6 @@ export const projects: ProjectBase[] = [
 
   {
     slug: "concepto",
-    indexable: false,
     color: "#161e24",
     color2: "#A16A38",
     bgColorGif: "#fff",
@@ -965,7 +962,6 @@ export const projects: ProjectBase[] = [
 
   {
     slug: "barreiro",
-    indexable: false,
     color: "#001c4c",
     color2: "#FF8030",
     bgColorGif: "#fff",
@@ -1009,7 +1005,6 @@ export const projects: ProjectBase[] = [
 
   {
     slug: "eje-central",
-    indexable: false,
     color: "#272727",
     color2: "#DD3E26",
     bgColorGif: "#fff",
